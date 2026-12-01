@@ -12478,6 +12478,12 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [NIST SP 800-213 IoT device cybersecurity governance](NIST_SP_800_213_IOT_DEVICE_CYBERSECURITY_GOVERNANCE.md)
 - [NIST IR 8270 commercial satellite cybersecurity governance](NIST_IR_8270_COMMERCIAL_SATELLITE_CYBERSECURITY_GOVERNANCE.md)
 
+## 2026-12-01 NIS2 implementing regulation, ENISA EUCS and Cyber Solidarity Act cards (Batch 157)
+
+- [NIS2 implementing regulation 2024/2690 governance](EU_NIS2_IMPLEMENTING_REGULATION_2024_2690_GOVERNANCE.md)
+- [ENISA EUCS cloud services certification scheme governance](ENISA_EUCS_CLOUD_SERVICES_CERTIFICATION_SCHEME_GOVERNANCE.md)
+- [EU Cyber Solidarity Act 2025/38 governance](EU_CYBER_SOLIDARITY_ACT_2025_38_GOVERNANCE.md)
+
 - [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
 
 ## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
