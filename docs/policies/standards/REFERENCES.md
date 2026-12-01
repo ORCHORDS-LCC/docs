@@ -67,6 +67,9 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [IEC 62443-4-2:2019](https://webstore.iec.ch/en/publication/34421) | Published edition | Technical security requirements for IACS components |
 | [IEC PAS 62443-2-2:2025](https://webstore.iec.ch/en/publication/63886) | Published publicly available specification | IACS security protection scheme |
 | [ISO/IEC 27000:2026](https://www.iso.org/standard/84257.html) | Published edition | Overview and vocabulary of the information security management system family |
+| [IEC 81001-5-1:2021](https://webstore.iec.ch/en/publication/63293) | Published edition; a corrected version of December 2025 incorporates Interpretation Sheet 1 | Security life cycle activities for health software and health software systems |
+| [ISO 14971:2019](https://www.iso.org/standard/72704.html) | Published edition; confirmed by systematic review in 2025 | Application of risk management to medical devices |
+| [IEC 62304:2006 + Amd 1:2015](https://webstore.iec.ch/en/publication/6792) | Published edition with amendment | Medical device software life cycle processes |
 | [ISO/IEC 27004:2016](https://www.iso.org/standard/64120.html) | Published edition; a DIS 27004 replacement is in development | Monitoring, measurement, analysis and evaluation of information security |
 | [ISO/IEC TS 27008:2019](https://www.iso.org/standard/67397.html) | Published technical specification; a replacement is in development | Assessment of information security controls |
 | [NIST SP 800-160 Vol. 2 Rev. 1](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final) | Published | Cyber resiliency engineering |
