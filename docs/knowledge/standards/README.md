@@ -12454,6 +12454,14 @@ Standards-conformance and governance guidance for published frameworks and catal
 
 - [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
 
+## 2026-12-01 IEC 62443 risk assessment, component requirements and protection scheme cards (Batch 153)
+
+- [IEC 62443-3-2 Security risk assessment for system design governance](IEC_62443_3_2_RISK_ASSESSMENT_GOVERNANCE.md)
+- [IEC 62443-4-2 Technical security requirements for IACS components governance](IEC_62443_4_2_COMPONENT_REQUIREMENTS_GOVERNANCE.md)
+- [IEC PAS 62443-2-2 IACS security protection scheme governance](IEC_PAS_62443_2_2_PROTECTION_SCHEME_GOVERNANCE.md)
+
+- [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
+
 ## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
 
 - [CISA 2026 SBOM Minimum Elements governance](CISA_2026_SBOM_MINIMUM_ELEMENTS_GOVERNANCE.md)
