@@ -12472,6 +12472,12 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ISO 13849-1 Safety of machinery safety-related control systems governance](ISO_13849_1_SAFETY_RELATED_CONTROL_SYSTEMS_GOVERNANCE.md)
 - [IEC 62061 Machinery functional safety governance](IEC_62061_MACHINERY_FUNCTIONAL_SAFETY_GOVERNANCE.md)
 
+## 2026-12-01 medical device security, risk management and software lifecycle cards (Batch 158)
+
+- [IEC 81001-5-1 medical device software security lifecycle governance](IEC_81001_5_1_MEDICAL_DEVICE_SECURITY_GOVERNANCE.md)
+- [ISO 14971 medical device risk management governance](ISO_14971_MEDICAL_DEVICE_RISK_MANAGEMENT_GOVERNANCE.md)
+- [IEC 62304 medical device software lifecycle governance](IEC_62304_MEDICAL_DEVICE_SOFTWARE_GOVERNANCE.md)
+
 ## 2026-12-01 NIST cyber resiliency, IoT device and commercial satellite cards (Batch 156)
 
 - [NIST SP 800-160 Vol. 2 Rev. 1 cyber resiliency governance](NIST_SP_800_160_VOL2_R1_CYBER_RESILIENCY_GOVERNANCE.md)
