@@ -64,6 +64,9 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [CISA 2026 SBOM Minimum Elements](https://www.cisa.gov/sites/default/files/2026-07/2026_cisa_sbom_minimum_elements_508c.pdf) | Published 29 July 2026 | Minimum software bill of materials data elements |
 | [Regulation (EU) 2024/1689 (EU AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) | In force; phased application | AI risk tiers, provider obligations and the application timeline |
 | [IEC 62443-3-2:2020](https://webstore.iec.ch/en/publication/30727) | Published edition | IACS security risk assessment, partitioning and target security levels |
+| [ISO/IEC 42005:2025](https://www.iso.org/standard/44545.html) | Published edition | AI system impact assessment |
+| [ISO/IEC 42006:2025](https://www.iso.org/standard/44546.html) | Published edition | Bodies auditing and certifying AI management systems |
+| [General-Purpose AI Code of Practice](https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai) | Published code of practice, voluntary signatories | Transparency, copyright, safety and security commitments for general-purpose AI models |
 | [IEC 62443-4-2:2019](https://webstore.iec.ch/en/publication/34421) | Published edition | Technical security requirements for IACS components |
 | [IEC PAS 62443-2-2:2025](https://webstore.iec.ch/en/publication/63886) | Published publicly available specification | IACS security protection scheme |
 | [ISO/IEC 27000:2026](https://www.iso.org/standard/84257.html) | Published edition | Overview and vocabulary of the information security management system family |
