@@ -12460,6 +12460,12 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [IEC 62443-4-2 Technical security requirements for IACS components governance](IEC_62443_4_2_COMPONENT_REQUIREMENTS_GOVERNANCE.md)
 - [IEC PAS 62443-2-2 IACS security protection scheme governance](IEC_PAS_62443_2_2_PROTECTION_SCHEME_GOVERNANCE.md)
 
+## 2026-12-01 ISO/IEC 27000 overview, 27004 measurement and TS 27008 control assessment cards (Batch 154)
+
+- [ISO/IEC 27000 ISMS overview and vocabulary governance](ISO_IEC_27000_VOCABULARY_GOVERNANCE.md)
+- [ISO/IEC 27004 Information security management measurement governance](ISO_IEC_27004_MEASUREMENT_GOVERNANCE.md)
+- [ISO/IEC TS 27008 Control assessment governance](ISO_IEC_TS_27008_CONTROL_ASSESSMENT_GOVERNANCE.md)
+
 - [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
 
 ## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
