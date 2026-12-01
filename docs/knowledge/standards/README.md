@@ -12466,6 +12466,12 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ISO/IEC 27004 Information security management measurement governance](ISO_IEC_27004_MEASUREMENT_GOVERNANCE.md)
 - [ISO/IEC TS 27008 Control assessment governance](ISO_IEC_TS_27008_CONTROL_ASSESSMENT_GOVERNANCE.md)
 
+## 2026-12-01 functional safety cards for IEC 61511, ISO 13849-1 and IEC 62061 (Batch 155)
+
+- [IEC 61511 Functional safety of safety instrumented systems governance](IEC_61511_FUNCTIONAL_SAFETY_SIS_GOVERNANCE.md)
+- [ISO 13849-1 Safety of machinery safety-related control systems governance](ISO_13849_1_SAFETY_RELATED_CONTROL_SYSTEMS_GOVERNANCE.md)
+- [IEC 62061 Machinery functional safety governance](IEC_62061_MACHINERY_FUNCTIONAL_SAFETY_GOVERNANCE.md)
+
 - [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
 
 ## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
