@@ -12450,6 +12450,10 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ISO 55002:2018 — Asset management — Management systems — Guidelines](compliance/iso-55002-2018.md)
 - [ISO/IEC 38500:2024 — Information technology — Governance of IT for the organization](compliance/iso-iec-38500-2024.md)
 
+## 2026-12-01 EU AI Act risk classification and provider obligations governance card (Batch 152)
+
+- [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
+
 ## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
 
 - [CISA 2026 SBOM Minimum Elements governance](CISA_2026_SBOM_MINIMUM_ELEMENTS_GOVERNANCE.md)
