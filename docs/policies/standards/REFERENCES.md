@@ -69,6 +69,9 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [ISO/IEC 27000:2026](https://www.iso.org/standard/84257.html) | Published edition | Overview and vocabulary of the information security management system family |
 | [ISO/IEC 27004:2016](https://www.iso.org/standard/64120.html) | Published edition; a DIS 27004 replacement is in development | Monitoring, measurement, analysis and evaluation of information security |
 | [ISO/IEC TS 27008:2019](https://www.iso.org/standard/67397.html) | Published technical specification; a replacement is in development | Assessment of information security controls |
+| [NIST SP 800-160 Vol. 2 Rev. 1](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final) | Published | Cyber resiliency engineering |
+| [NIST SP 800-213](https://csrc.nist.gov/pubs/sp/800/213/final) | Published | IoT device cybersecurity requirements for federal government use |
+| [NIST IR 8270](https://csrc.nist.gov/pubs/ir/8270/final) | Published | Cybersecurity of commercial satellite operations |
 
 ## Reference-management rules
 

@@ -12472,6 +12472,12 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ISO 13849-1 Safety of machinery safety-related control systems governance](ISO_13849_1_SAFETY_RELATED_CONTROL_SYSTEMS_GOVERNANCE.md)
 - [IEC 62061 Machinery functional safety governance](IEC_62061_MACHINERY_FUNCTIONAL_SAFETY_GOVERNANCE.md)
 
+## 2026-12-01 NIST cyber resiliency, IoT device and commercial satellite cards (Batch 156)
+
+- [NIST SP 800-160 Vol. 2 Rev. 1 cyber resiliency governance](NIST_SP_800_160_VOL2_R1_CYBER_RESILIENCY_GOVERNANCE.md)
+- [NIST SP 800-213 IoT device cybersecurity governance](NIST_SP_800_213_IOT_DEVICE_CYBERSECURITY_GOVERNANCE.md)
+- [NIST IR 8270 commercial satellite cybersecurity governance](NIST_IR_8270_COMMERCIAL_SATELLITE_CYBERSECURITY_GOVERNANCE.md)
+
 - [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
 
 ## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
