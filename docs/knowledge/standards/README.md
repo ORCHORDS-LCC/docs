@@ -12450,6 +12450,10 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ISO 55002:2018 — Asset management — Management systems — Guidelines](compliance/iso-55002-2018.md)
 - [ISO/IEC 38500:2024 — Information technology — Governance of IT for the organization](compliance/iso-iec-38500-2024.md)
 
+## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
+
+- [CISA 2026 SBOM Minimum Elements governance](CISA_2026_SBOM_MINIMUM_ELEMENTS_GOVERNANCE.md)
+
 ## 2026-12-01 IEC 62443-4-1 secure product development lifecycle governance card (Batch 150)
 
 - [IEC 62443-4-1:2018 Secure product development lifecycle requirements governance](IEC_62443_4_1_SECURE_DEVELOPMENT_LIFECYCLE_GOVERNANCE.md)
