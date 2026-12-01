@@ -12484,6 +12484,12 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ENISA EUCS cloud services certification scheme governance](ENISA_EUCS_CLOUD_SERVICES_CERTIFICATION_SCHEME_GOVERNANCE.md)
 - [EU Cyber Solidarity Act 2025/38 governance](EU_CYBER_SOLIDARITY_ACT_2025_38_GOVERNANCE.md)
 
+## 2026-12-01 AI impact assessment, AIMS audit bodies and GPAI Code of Practice cards (Batch 159)
+
+- [ISO/IEC 42005:2025 AI system impact assessment governance](ISO_IEC_42005_2025_AI_SYSTEM_IMPACT_ASSESSMENT_GOVERNANCE.md)
+- [ISO/IEC 42006:2025 AIMS audit and certification body governance](ISO_IEC_42006_2025_AIMS_AUDIT_AND_CERTIFICATION_BODY_GOVERNANCE.md)
+- [EU General-Purpose AI Code of Practice governance](EU_GENERAL_PURPOSE_AI_CODE_OF_PRACTICE_GOVERNANCE.md)
+
 - [EU AI Act risk classification and provider obligations governance](EU_AI_ACT_RISK_CLASSIFICATION_AND_PROVIDER_OBLIGATIONS_GOVERNANCE.md)
 
 ## 2026-12-01 CISA 2026 SBOM minimum elements governance card (Batch 151)
