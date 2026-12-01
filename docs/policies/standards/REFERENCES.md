@@ -72,6 +72,9 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [NIST SP 800-160 Vol. 2 Rev. 1](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final) | Published | Cyber resiliency engineering |
 | [NIST SP 800-213](https://csrc.nist.gov/pubs/sp/800/213/final) | Published | IoT device cybersecurity requirements for federal government use |
 | [NIST IR 8270](https://csrc.nist.gov/pubs/ir/8270/final) | Published | Cybersecurity of commercial satellite operations |
+| [Commission Implementing Regulation (EU) 2024/2690](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2690) | In force | Technical and methodological requirements and significant-incident criteria under NIS2 |
+| [ENISA candidate EUCS scheme v1.0](https://certification.enisa.europa.eu/publications/candidate-eucs-scheme-v10_en) | Candidate scheme | Cloud services cybersecurity certification scheme |
+| [Regulation (EU) 2025/38 (Cyber Solidarity Act)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0038) | In force | Cybersecurity of the Union and of essential entities |
 
 ## Reference-management rules
 
