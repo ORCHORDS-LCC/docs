@@ -17,7 +17,7 @@ This mapping shows which external references inform policy areas. It does not as
 | Governance and enterprise risk | NIST CSF 2.0; NIST SP 800-53 Rev. 5 |
 | Control assessment | NIST SP 800-53A Rev. 5 |
 | Internal audit | IIA Global Internal Audit Standards |
-| Quality management | ISO 9001:2015 + Amendment 1:2024; 2026 edition tracked as under publication |
+| Quality management | ISO 9001:2026 |
 | Complaint handling | ISO 10002:2018 |
 | Security architecture | NIST SP 800-207; NIST SP 800-160 Vol. 1 Rev. 1 |
 | Identity and authentication | NIST SP 800-63-4; NIST SP 800-53 Rev. 5 |
@@ -27,7 +27,7 @@ This mapping shows which external references inform policy areas. It does not as
 | Patch management | NIST SP 800-40 Rev. 4; CISA KEV; CIS Controls v8.1 |
 | Configuration management | NIST SP 800-128; NIST SP 800-53 Rev. 5 |
 | Incident response | NIST SP 800-61 Rev. 3; CSF 2.0 |
-| Privacy | NIST Privacy Framework 1.0; NIST SP 800-53 Rev. 5 |
+| Privacy | NIST Privacy Framework 1.1; NIST SP 800-53 Rev. 5 |
 | Supply-chain and suppliers | NIST SP 800-161 Rev. 1 Update 1; NIST SP 1326 |
 | Secure software development | NIST SSDF 1.1; OWASP ASVS 5.0.0 |
 | Software supply chain | SLSA 1.2; OpenSSF OSPS Baseline |

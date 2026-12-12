@@ -61,8 +61,8 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116) | Published RFC | Vulnerability-reporting discovery |
 | [Semantic Versioning 2.0.0](https://semver.org/) | Stable | Semantic versioning where applicable |
 | [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) + [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) | Normative terminology | Requirement words |
-| [IEC 62443-3-3:2013 with the 2014 corrigendum](https://www.isa.org/getmedia/d73509e9-b626-4709-a406-be6fc7616b79/ISA-62443-3-3_Preview.pdf) | Published edition | Industrial automation and control system security requirements and security levels |
-| [IEC 62443-4-1:2018](https://www.isa.org/getmedia/99afef02-46b1-4d75-9b46-4c4531fd1c34/isa-62443-4-1-toc.pdf) | Published edition | Secure product development lifecycle requirements |
+| [IEC 62443-3-3:2013 with the 2014 corrigendum](https://webstore.iec.ch/en/publication/7033) | Published edition | Industrial automation and control system security requirements and security levels |
+| [IEC 62443-4-1:2018](https://webstore.iec.ch/en/publication/33615) | Published edition | Secure product development lifecycle requirements |
 | [CISA 2026 SBOM Minimum Elements](https://www.cisa.gov/sites/default/files/2026-07/2026_cisa_sbom_minimum_elements_508c.pdf) | Published 29 July 2026 | Minimum software bill of materials data elements |
 | [Regulation (EU) 2024/1689 (EU AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) | In force; phased application | AI risk tiers, provider obligations and the application timeline |
 | [IEC 62443-3-2:2020](https://webstore.iec.ch/en/publication/30727) | Published edition | IACS security risk assessment, partitioning and target security levels |

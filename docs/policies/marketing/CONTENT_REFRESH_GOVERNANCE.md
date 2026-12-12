@@ -53,4 +53,4 @@ This article applies to all published marketing content that makes factual, perf
 - W3C, "Web Content Accessibility Guidelines (WCAG) 2.2" — https://www.w3.org/TR/WCAG22/
 - U.S. Federal Trade Commission, "FTC Advertising and Marketing Guides" — https://www.ftc.gov/business-guidance/advertising-and-marketing
 - ISO/IEC 25010:2011, "Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models" — https://www.iso.org/standard/35733.html
-- International Organization for Standardization, "ISO 9001:2015 Quality management systems — Requirements" — https://www.iso.org/standard/62085.html
+- International Organization for Standardization, "ISO 9001:2026 Quality management systems — Requirements" — https://www.iso.org/standard/88464.html

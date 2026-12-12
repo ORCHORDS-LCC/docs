@@ -50,7 +50,7 @@ This policy applies to the renewal pipeline at every stage, including early visi
 
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- ISO 9001:2015, Quality management systems — Requirements: https://www.iso.org/standard/62085.html
+- ISO 9001:2026, Quality management systems — Requirements: https://www.iso.org/standard/88464.html
 - ISO/IEC 38500:2015, Governance of IT for the organization: https://www.iso.org/standard/62816.html
 - ISO 21505:2017, Project, programme and portfolio management — Context, concepts and definitions: https://www.iso.org/standard/63546.html
 - OECD, Principles of Corporate Governance (public summary): https://www.oecd.org/corporate/principles-corporate-governance/

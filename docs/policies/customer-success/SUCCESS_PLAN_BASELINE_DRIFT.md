@@ -49,7 +49,7 @@ This policy applies to any active success plan whose documented baseline is olde
 ## Canonical sources
 
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
-- ISO 9001:2015, Quality management systems — Requirements: https://www.iso.org/standard/62085.html
+- ISO 9001:2026, Quality management systems — Requirements: https://www.iso.org/standard/88464.html
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - ISO/IEC 38500:2015, Governance of IT for the organization: https://www.iso.org/standard/62816.html
 - PMBOK Guide (Project Management Institute, public summary): https://www.pmi.org/pmbok-guide-standards

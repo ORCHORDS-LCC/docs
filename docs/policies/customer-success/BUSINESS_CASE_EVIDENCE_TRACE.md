@@ -45,7 +45,7 @@ This policy applies to any formal business case authored, sponsored, or co-autho
 ## Canonical sources
 
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
-- ISO 9001:2015, Quality management systems — Requirements: https://www.iso.org/standard/62085.html
+- ISO 9001:2026, Quality management systems — Requirements: https://www.iso.org/standard/88464.html
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - PMBOK Guide (Project Management Institute, public summary): https://www.pmi.org/pmbok-guide-standards
 - ISO 21505:2017, Project, programme and portfolio management — Context, concepts and definitions: https://www.iso.org/standard/63546.html

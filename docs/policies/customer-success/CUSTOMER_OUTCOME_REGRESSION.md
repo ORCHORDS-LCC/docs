@@ -51,7 +51,7 @@ This policy applies whenever an outcome metric tracked in the success plan or va
 ## Canonical sources
 
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
-- ISO 9001:2015, Quality management systems — Requirements: https://www.iso.org/standard/62085.html
+- ISO 9001:2026, Quality management systems — Requirements: https://www.iso.org/standard/88464.html
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - ITIL 4 Foundation (Axelos public summary): https://www.axelos.com/certifications/itil-service-management/itil-4-foundation
 - ISO/IEC 20000-1:2018, Information technology — Service management: https://www.iso.org/standard/70636.html

@@ -32,4 +32,4 @@ Objectives should be measurable where practical, owned, reviewed, and connected 
 
 ## References
 
-The quality framework is informed by the currently published ISO 9001:2015 with Amendment 1:2024. The 2026 edition is tracked as under publication and is not treated as final in this corpus.
+The quality framework is informed by ISO 9001:2026, published on 16 September 2026, which supersedes ISO 9001:2015 with Amendment 1:2024. Evidence created under the 2015 edition keeps its original edition label.

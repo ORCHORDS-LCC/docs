@@ -34,4 +34,4 @@ Review should produce decisions, owners, improvement priorities, resource needs,
 
 ## Standard tracking
 
-The 2026 revision of ISO 9001 should be reassessed after formal publication before this corpus treats it as the current final quality-management standard.
+ISO 9001:2026 was published on 16 September 2026 and supersedes ISO 9001:2015. This corpus treats ISO 9001:2026 as the current quality-management standard; evidence created under the 2015 edition keeps its original edition label.
