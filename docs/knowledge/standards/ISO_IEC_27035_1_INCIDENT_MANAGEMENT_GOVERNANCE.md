@@ -13,11 +13,11 @@ source: "ISO/IEC 27035-1:2023; https://www.iso.org/standard/78973.html"
 
 ## Purpose
 
-ISO/IEC 27035-1:2023, *Information technology — Information security incident management — Part 1: Principles and process*, defines the principles and process for managing information security incidents. The 2023 revision aligns with ISO/IEC 27001:2022 and reorganizes the incident-management lifecycle into plan and prepare, detection and reporting, assessment and decision, response, and lessons learnt. Profiles governing incident-management policy and procedure should reference ISO/IEC 27035-1:2023 explicitly and bind to ISO/IEC 27035-2 and 27035-3 for the operational extensions.
+ISO/IEC 27035-1:2023, *Information technology — Information security incident management — Part 1: Principles and process*, defines the principles and process for managing information security incidents. The 2023 edition restates the phases model in Clause 5: plan and prepare (5.2), detect and report (5.3), assess and decide (5.4), respond (5.5), and learn lessons (5.6). Profiles governing incident-management policy and procedure should reference ISO/IEC 27035-1:2023 explicitly and bind to ISO/IEC 27035-2 and 27035-3 for the operational extensions.
 
 ## Current context and source status
 
-ISO/IEC 27035-1:2023 was published in February 2023 and supersedes ISO/IEC 27035-1:2016. The 2016 edition remains visible in older procurement language; profiles should be re-ratified against the 2023 edition rather than carried forward unchanged. ISO/IEC 27035-2 was revised in 2023 (response planning and operational guidance) and ISO/IEC 27035-3 (incident response exercises) was published in 2020 and remains the current edition as of September 2026.
+ISO/IEC 27035-1:2023 was published in February 2023 and supersedes ISO/IEC 27035-1:2016. The 2016 edition remains visible in older procurement language; profiles should be re-ratified against the 2023 edition rather than carried forward unchanged. ISO/IEC 27035-2 was revised in 2023 (guidelines to plan and prepare for incident response) and ISO/IEC 27035-3 (guidelines for ICT incident response operations) was published in 2020 and remains the current edition as of 2026-12-12.
 
 ## Governance workflow and controls
 
@@ -34,7 +34,7 @@ ISO/IEC 27035-1:2023 was published in February 2023 and supersedes ISO/IEC 27035
 - An incident-management policy aligned with ISO/IEC 27035-1:2023 with named roles, escalation thresholds, and communication channels.
 - Records of detection, assessment, decision, response, and lessons learnt for representative incidents.
 - Corrective-action tracking that shows how lessons learnt feed back into controls and plans.
-- Periodic incident-management exercises (per ISO/IEC 27035-3 or NIST SP 800-84) with documented outcomes.
+- Periodic incident-management exercises (per ISO 22398 or NIST SP 800-84) with documented outcomes.
 - Coordination procedures with legal, privacy, regulator, and public-relations teams.
 
 Evidence that omits the assessment and decision records, the response evidence, or the lessons-learnt feedback loop does not establish ISO/IEC 27035-1 conformance.
@@ -46,7 +46,7 @@ Common defects include incident-management policy that is not aligned with the I
 ## Companion documents
 
 - [ISO/IEC 27035-2:2023 Incident Response Version Transition Governance](ISO_IEC_27035_2_INCIDENT_RESPONSE_VERSION_TRANSITION_GOVERNANCE.md)
-- [ISO/IEC 27035-3:2020 Incident Response Exercises Governance](ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
+- [ISO/IEC 27035-3:2020 ICT Incident Response Operations Governance](ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
 - [ISO/IEC 27037:2012 Digital Evidence Version Transition Governance](ISO_IEC_27037_DIGITAL_EVIDENCE_VERSION_TRANSITION_GOVERNANCE.md)
 - [NIST SP 800-61 Incident Handling Governance](NIST_SP_800_61_INCIDENT_HANDLING_GOVERNANCE.md)
 - [NIST SP 800-86 Forensic Techniques Governance](NIST_SP_800_86_FORENSIC_TECHNIQUES_GOVERNANCE.md)

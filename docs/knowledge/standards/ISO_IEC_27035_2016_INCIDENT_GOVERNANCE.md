@@ -6,10 +6,14 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/IEC 27035-1:2016 (Principles and process); ISO/IEC 27035-2:2016 (Guidelines to plan and prepare for incident response); ISO/IEC 27035-3:2020 (Guidelines for incident response operations); https://www.iso.org/standard/60803.html, https://www.iso.org/standard/62071.html, https://www.iso.org/standard/74033.html
+source: ISO/IEC 27035-1:2016 (Principles of incident management); ISO/IEC 27035-2:2016 (Guidelines to plan and prepare for incident response); ISO/IEC 27035-3:2020 (Guidelines for incident response operations); https://www.iso.org/standard/60803.html, https://www.iso.org/standard/62071.html, https://www.iso.org/standard/74033.html
 ---
 
 # ISO/IEC 27035:2016 Information Security Incident Management Governance
+
+## Currency note
+
+This card documents the 2016 editions of Parts 1 and 2. ISO/IEC 27035-1:2016 and ISO/IEC 27035-2:2016 were superseded by the 2023 editions; ISO/IEC 27035-3:2020 remains the current edition of Part 3. Use `ISO_IEC_27035_INCIDENT_GOVERNANCE.md` for the current stack and keep this card only for artefacts that were assessed against the 2016 editions. Corrected on 2026-12-12.
 
 ## Scope
 
@@ -21,7 +25,7 @@ ISO/IEC 27035 organizes incident management into a five-phase process: plan and 
 
 ## Document set
 
-- **ISO/IEC 27035-1:2016** — Principles and process (replaces ISO/IEC 27035:2011).
+- **ISO/IEC 27035-1:2016** — Principles of incident management (first edition of Part 1; together with Part 2 it cancels and replaces ISO/IEC 27035:2011).
 - **ISO/IEC 27035-2:2016** — Guidelines to plan and prepare for incident response.
 - **ISO/IEC 27035-3:2020** — Guidelines for incident response operations (new part).
 
@@ -65,7 +69,7 @@ References: `https://www.iso.org/standard/60803.html`, `https://www.iso.org/stan
 - Update incident management policy.
 - Update tooling and detection rules.
 
-References: ISO/IEC 27035-1:2016 § 6.
+References: ISO/IEC 27035-1:2016 Clause 5 (Phases).
 
 ## Roles
 
@@ -128,5 +132,5 @@ Every 180 days:
 - ISO/IEC 27035-1:2016: `https://www.iso.org/standard/60803.html`
 - ISO/IEC 27035-2:2016: `https://www.iso.org/standard/62071.html`
 - ISO/IEC 27035-3:2020: `https://www.iso.org/standard/74033.html`
-- NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final`
-- ENISA CSIRT services: `https://www.enisa.europa.eu/topics/csirt-cert-services`
+- NIST SP 800-61 Rev. 2 (superseded by Rev. 3, April 2025): `https://csrc.nist.gov/pubs/sp/800/61/r2/final`
+- NIST SP 800-61 Rev. 3: `https://csrc.nist.gov/pubs/sp/800/61/r3/final`

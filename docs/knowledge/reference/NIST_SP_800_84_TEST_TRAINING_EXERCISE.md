@@ -13,7 +13,7 @@ source: "NIST SP 800-84 (September 2006); https://csrc.nist.gov/publications/det
 
 ## Scope
 
-Reference card for NIST Special Publication 800-84, *Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities* (September 2006). The publication remains the current NIST reference for IT-plan test, training, and exercise (TT&E) program design and execution. Profiles that govern a TT&E programme should reference SP 800-84 and bind it to ISO/IEC 27035-3, HSEEP, ISO 22398, and the NIST SP 800-61 incident-handling workflow.
+Reference card for NIST Special Publication 800-84, *Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities* (September 2006). The publication remains the current NIST reference for IT-plan test, training, and exercise (TT&E) program design and execution. Profiles that govern a TT&E programme should reference SP 800-84 and bind it to HSEEP, ISO 22398, the NIST SP 800-61 incident-handling workflow, and the ICT incident response operations in ISO/IEC 27035-3:2020.
 
 ## Identifier table
 
@@ -21,7 +21,7 @@ Reference card for NIST Special Publication 800-84, *Guide to Test, Training, an
 | --- | --- |
 | Primary document | NIST SP 800-84 (September 2006) |
 | Status | Final; current edition (no successor revision as of September 2026) |
-| Companion artifacts | ISO/IEC 27035-3 (incident response exercises), ISO 22398 (exercises), HSEEP, NIST SP 800-61 (incident handling), NIST SP 800-34 (contingency planning) |
+| Companion artifacts | ISO 22398 (exercises), HSEEP, NIST SP 800-61 (incident handling), NIST SP 800-34 (contingency planning), ISO/IEC 27035-3:2020 (ICT incident response operations) |
 | Source URL | https://csrc.nist.gov/publications/detail/sp/800-84/final |
 
 ## Plan
@@ -37,13 +37,13 @@ Reference card for NIST Special Publication 800-84, *Guide to Test, Training, an
 ## Inputs
 
 - SP 800-84 normative sections: 3 (TT&E fundamentals), 4 (program design), 5 (program execution), 6 (program maintenance).
-- ISO/IEC 27035-3 incident-response exercises and HSEEP exercise methodology.
+- HSEEP exercise methodology and the ICT incident response operations in ISO/IEC 27035-3:2020.
 - Internal IT plans (incident response, contingency, disaster recovery) and the scenarios that exercise each plan.
 - Training material, completion records, and competency assessments.
 
 ## ORCHORDS Profile
 
-ORCHORDS treats SP 800-84 as the canonical NIST reference for TT&E programmes. Profiles that reference IT-plan exercises should cite the standard by version, identify the exercise types in scope, and bind to ISO/IEC 27035-3, HSEEP, ISO 22398, and the NIST SP 800-61 incident-handling workflow.
+ORCHORDS treats SP 800-84 as the canonical NIST reference for TT&E programmes. Profiles that reference IT-plan exercises should cite the standard by version, identify the exercise types in scope, and bind to HSEEP, ISO 22398, the NIST SP 800-61 incident-handling workflow, and the ICT incident response operations in ISO/IEC 27035-3:2020.
 
 A profile that references "exercises" without binding to a recognized methodology is non-conformant.
 
@@ -57,7 +57,7 @@ A profile that references "exercises" without binding to a recognized methodolog
 
 ## Companion Documents
 
-- [ISO/IEC 27035-3:2020 Incident Response Exercises Governance](../standards/ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
+- [ISO/IEC 27035-3:2020 ICT Incident Response Operations Governance](../standards/ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
 - [ISO/IEC 27035-1:2023 Incident Management Governance](../standards/ISO_IEC_27035_1_INCIDENT_MANAGEMENT_GOVERNANCE.md)
 - [NIST SP 800-34 Contingency Planning](NIST_SP_800_34_CONTINGENCY_PLANNING.md)
 - [HSEEP](HSEEP.md)

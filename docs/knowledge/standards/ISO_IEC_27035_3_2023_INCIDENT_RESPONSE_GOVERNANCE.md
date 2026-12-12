@@ -1,4 +1,8 @@
-# ISO/IEC 27035-3 Incident Response Operations Governance
+# ISO/IEC 27035-3:2020 ICT Incident Response Operations Governance
+
+## Status correction
+
+The file name of this card retains `2023` so that existing cross-references keep resolving. There is no 2023 edition of Part 3. The current edition is ISO/IEC 27035-3:2020, *Information technology — Information security incident management — Part 3: Guidelines for ICT incident response operations* (first edition, catalogue ID 74033). Corrected on 2026-12-12.
 
 ## 1. Scope
 
@@ -6,7 +10,7 @@ This card governs the operational ICT incident response programme of ORCHORDS-ma
 
 ## 2. Normative references
 
-- ISO/IEC 27035-3 (Guidelines for ICT incident response operations).
+- ISO/IEC 27035-3:2020 (Guidelines for ICT incident response operations).
 - ISO/IEC 27035-1:2023 (Principles and process).
 - ISO/IEC 27035-2:2023 (Guidelines to plan and prepare for incident response).
 - NIST SP 800-61 Rev. 3 (Incident response).
@@ -25,10 +29,10 @@ This card governs the operational ICT incident response programme of ORCHORDS-ma
 ## 4. ICT incident response lifecycle
 
 1. **Preparation.** Maintain runbooks, on-call rotations, tooling access, evidence kits, and pre-approved communications templates.
-2. **Detection and reporting. **Collect alerts from SIEM, EDR, cloud audit logs, user reports, and threat intelligence; record the initial report with timestamp and source.
+2. **Detection and reporting.** Collect alerts from SIEM, EDR, cloud audit logs, user reports, and threat intelligence; record the initial report with timestamp and source.
 3. **Triage and assessment.** Confirm the event, classify severity, scope the affected assets, and decide whether to escalate to a declared incident.
 4. **Containment.** Apply short-term containment (isolate host, revoke credentials, block traffic) and long-term containment (patch, rebuild segment) with explicit rollback criteria.
-5. **Eradication.** Remove attacker artefacts, close the initial access path, rotate secrets, and confirm persistence is broken.
+5. **Eradication.** Remove attacker artifacts, close the initial access path, rotate secrets, and confirm persistence is broken.
 6. **Recovery.** Restore service from trusted sources, validate integrity, monitor for recurrence, and return the system to normal operation.
 7. **Post-incident activity.** Produce a written post-incident review, capture lessons learned, and feed corrective actions into risk treatment and change management.
 
@@ -42,8 +46,8 @@ This card governs the operational ICT incident response programme of ORCHORDS-ma
 ## 6. Coordination with adjacent frameworks
 
 - ISO/IEC 27001 ISMS: incident outcomes feed risk treatment and management review.
-- ISO/IEC 27035-1 process: lifecycle steps align with the plan-do-check-act structure.
-- NIST SP 800-61: terminology and severity classes are aligned to avoid ambiguity.
+- ISO/IEC 27035-1:2023 process: this card maps its lifecycle steps onto the plan-do-check-act structure.
+- NIST SP 800-61 Rev. 3: this card keeps its terminology and severity classes consistent with the NIST incident-response profile to avoid ambiguity.
 - ISO/IEC 29147 and ISO/IEC 30111: vulnerabilities discovered during incidents are handed off to the disclosure process.
 
 ## 7. Training and exercises

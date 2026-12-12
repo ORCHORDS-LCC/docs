@@ -2,11 +2,11 @@
 
 ## Purpose
 
-ISO/IEC 27035-1:2023 (Principles and process) defines principles for information security incident management. Governance ensures that ORCHORDS plans, detects, reports, assesses, responds to, learns from, and improves incident handling in line with the standard, and that the related parts 27035-2 and 27035-3 are aligned with part 1.
+ISO/IEC 27035-1:2023 (Principles and process) defines principles for information security incident management. Governance ensures that ORCHORDS plans, detects, reports, assesses, responds to, learns from, and improves incident handling in line with the standard, and that the related parts 27035-2 and 27035-3 are used with part 1.
 
 ## Current context and source status
 
-ISO/IEC 27035-1:2023 supersedes the 2016 edition. Part 2 (Guidelines to plan and prepare for incident response) and part 3 (Guidelines for ICT incident response operations) follow the same structure. Verify the current edition before relying on a specific clause.
+ISO/IEC 27035-1:2023 supersedes the 2016 edition. Part 2 (Guidelines to plan and prepare for incident response) and part 3 (Guidelines for ICT incident response operations) extend Part 1; this card does not assert that the three parts share a clause structure. Verify the current edition before relying on a specific clause.
 
 ## Governance workflow and controls
 

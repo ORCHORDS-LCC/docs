@@ -2,7 +2,7 @@
 
 ## 1. Scope
 
-This card governs ORCHORDS adoption of ISO/IEC 27035-1:2023 ("Information technology — Security techniques — Information security incident management — Part 1: Principles and process") for the planning, detection, response, and learning phases of the security incident lifecycle. It supersedes the 2016 first-edition guidance and aligns with ISO/IEC 27035-2 (2023) and ISO/IEC 27035-3 (2020).
+This card governs ORCHORDS adoption of ISO/IEC 27035-1:2023 ("Information technology — Information security incident management — Part 1: Principles and process") for the planning, detection, response, and learning phases of the security incident lifecycle. It supersedes ISO/IEC 27035-1:2016 and is used with ISO/IEC 27035-2:2023 and ISO/IEC 27035-3:2020.
 
 ## 2. Normative references
 
@@ -12,13 +12,13 @@ This card governs ORCHORDS adoption of ISO/IEC 27035-1:2023 ("Information techno
 - NIST SP 800-61 Rev. 3 (incident response) for US-sector alignment.
 - ISO/IEC 27001:2022 Annex A.5.24–A.5.28 incident management controls.
 
-## 3. Lifecycle phases (per ISO/IEC 27035-1 §6)
+## 3. Lifecycle phases (ISO/IEC 27035-1:2023 Clause 5)
 
-1. **Plan and prepare** — define incident management policy, roles, escalation matrix, and tooling.
-2. **Detection and reporting** — capture events from SIEM, EDR, cloud audit, and customer reports.
-3. **Assessment and decision** — classify (P1-P5), scope, decide whether to activate the IR team.
-4. **Response** — contain, eradicate, recover, and preserve evidence.
-5. **Lessons learned** — post-incident review within 5 business days of closure.
+1. **Plan and prepare** (5.2) — define incident management policy, roles, escalation matrix, and tooling.
+2. **Detect and report** (5.3) — capture events from SIEM, EDR, cloud audit, and customer reports.
+3. **Assess and decide** (5.4) — classify (P1-P5), scope, decide whether to activate the IR team.
+4. **Respond** (5.5) — contain, eradicate, recover, and preserve evidence.
+5. **Learn lessons** (5.6) — post-incident review within 5 business days of closure.
 
 ## 4. Roles and responsibilities
 

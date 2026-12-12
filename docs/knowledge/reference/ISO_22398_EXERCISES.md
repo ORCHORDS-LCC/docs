@@ -13,7 +13,7 @@ source: "ISO 22398:2013; https://www.iso.org/standard/63396.html"
 
 ## Scope
 
-Reference card for ISO 22398:2013, *Societal security — Guidelines for exercises*. ISO 22398 provides the principles and general guidance for designing, conducting, and evaluating exercises for societal security, including business continuity, emergency management, and incident response. Profiles that govern an exercise programme should reference ISO 22398 and bind it to HSEEP, NIST SP 800-84, ISO/IEC 27035-3, and ISO 22301.
+Reference card for ISO 22398:2013, *Societal security — Guidelines for exercises*. ISO 22398 provides the principles and general guidance for designing, conducting, and evaluating exercises for societal security, including business continuity, emergency management, and incident response. Profiles that govern an exercise programme should reference ISO 22398 and bind it to HSEEP, NIST SP 800-84, ISO 22301, and the ICT incident response operations in ISO/IEC 27035-3:2020.
 
 ## Identifier table
 
@@ -21,7 +21,7 @@ Reference card for ISO 22398:2013, *Societal security — Guidelines for exercis
 | --- | --- |
 | Primary document | ISO 22398:2013 |
 | Status | Published (November 2013); current edition |
-| Companion artifacts | ISO 22301 (BCM), ISO/IEC 27035-3 (incident response exercises), HSEEP, NIST SP 800-84 (TT&E) |
+| Companion artifacts | ISO 22301 (BCM), HSEEP, NIST SP 800-84 (TT&E), ISO/IEC 27035-3:2020 (ICT incident response operations) |
 | Source URL | https://www.iso.org/standard/63396.html |
 
 ## Plan
@@ -58,7 +58,7 @@ A profile that references "exercises" without binding to a recognized methodolog
 ## Companion Documents
 
 - [HSEEP](HSEEP.md)
-- [ISO/IEC 27035-3:2020 Incident Response Exercises Governance](../standards/ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
+- [ISO/IEC 27035-3:2020 ICT Incident Response Operations Governance](../standards/ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
 - [NIST SP 800-84 Test, Training, and Exercise Program](NIST_SP_800_84_TEST_TRAINING_EXERCISE.md)
 - ISO 22301 Business Continuity Management
 - [Tabletop Exercise Response Playbook](../playbooks/TABLETOP_EXERCISE_RESPONSE.md)

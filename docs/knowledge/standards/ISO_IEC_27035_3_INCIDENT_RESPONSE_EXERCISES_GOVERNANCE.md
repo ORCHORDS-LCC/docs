@@ -1,5 +1,5 @@
 ---
-title: "ISO/IEC 27035-3:2020 Incident Response Exercises Governance"
+title: "ISO/IEC 27035-3:2020 ICT Incident Response Operations Governance"
 owner: "Standards Documentation"
 status: "approved"
 classification: "public"
@@ -9,17 +9,23 @@ next-review: "2027-03-04"
 source: "ISO/IEC 27035-3:2020; https://www.iso.org/standard/74033.html"
 ---
 
-# ISO/IEC 27035-3:2020 Incident Response Exercises Governance
+# ISO/IEC 27035-3:2020 ICT Incident Response Operations Governance
+
+## Status correction
+
+Earlier revisions of this card titled Part 3 "Incident Response Exercises" and described it as operational exercise guidance. ISO/IEC 27035-3:2020 is *Guidelines for ICT incident response operations*; it gives guidelines for information security incident response in ICT security operations. Exercise methodology comes from ISO 22398, NIST SP 800-84, and HSEEP, which this card now cites for that purpose. Corrected on 2026-12-12.
 
 ## Purpose
 
-ISO/IEC 27035-3:2020, *Information technology — Information security incident management — Part 3: Guidelines for ICT incident response operations*, supplements ISO/IEC 27035-1 with operational exercise guidance. The 2020 publication remains current as of September 2026. Profiles that operate an incident-response exercise programme should reference ISO/IEC 27035-3 and bind to the broader ISO/IEC 27035 series alongside HSEEP, NIST SP 800-84, and ISO 22398.
+ISO/IEC 27035-3:2020, *Information technology — Information security incident management — Part 3: Guidelines for ICT incident response operations*, supplements ISO/IEC 27035-1 with guidance for information security incident response in ICT security operations: detection, reporting, triage, analysis, response, containment, eradication, recovery, and conclusion. The 2020 publication remains the current edition as of 2026-12-12. Profiles that operate an incident-response exercise programme should reference ISO 22398, NIST SP 800-84, and HSEEP for exercise methodology, and bind the programme to the operations described in ISO/IEC 27035-3.
 
 ## Current context and source status
 
-ISO/IEC 27035-3:2020 is the current edition and remains in force; no successor revision is published as of September 2026. ISO/IEC 27035-1 was updated in 2023 and ISO/IEC 27035-2 was updated in 2023, but ISO/IEC 27035-3 was last revised in 2020. Profiles that integrate the three-part stack should call out that 27035-3 is the older revision.
+ISO/IEC 27035-3:2020 is the current edition and remains in force; no successor revision is published as of 2026-12-12. ISO/IEC 27035-1 was updated in 2023 and ISO/IEC 27035-2 was updated in 2023, but ISO/IEC 27035-3 was last revised in 2020. Profiles that integrate the three-part stack should call out that 27035-3 is the older revision.
 
 ## Governance workflow and controls
+
+The exercise programme below follows the methodology of ISO 22398, NIST SP 800-84, and HSEEP; ISO/IEC 27035-3:2020 describes the operations the exercises test.
 
 1. Establish the exercise programme: scope, objectives, frequency, scenarios, participants, success criteria, and the link to the incident-management plan.
 2. Exercise types: tabletop (discussion-based), walkthrough (procedure walk-through), simulation (role-play with partial tooling), full rehearsal (live, real-tooling). Match the exercise type to the learning objective.
@@ -37,7 +43,7 @@ ISO/IEC 27035-3:2020 is the current edition and remains in force; no successor r
 - Corrective-action tracking that shows how exercise findings feed into the incident-management plan, detection tooling, and training.
 - Periodic exercise debrief with named accountable owners and timelines.
 
-Evidence that omits the corrective-action tracking or the link to the incident-management plan does not establish ISO/IEC 27035-3 conformance.
+ISO/IEC 27035-3:2020 gives guidelines rather than requirements, so this card does not claim conformance to it. Evidence that omits the corrective-action tracking or the link to the incident-management plan does not demonstrate that the exercise programme is effective.
 
 ## Failure correction
 

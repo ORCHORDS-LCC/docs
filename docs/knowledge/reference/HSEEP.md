@@ -13,7 +13,7 @@ source: "HSEEP (FEMA, current published version); https://www.fema.gov/emergency
 
 ## Scope
 
-Reference card for HSEEP, the Homeland Security Exercise and Evaluation Program published by FEMA. HSEEP provides the methodology and terminology for designing, developing, conducting, and evaluating exercises across the prevention, protection, mitigation, response, and recovery mission areas. Profiles that govern an exercise programme for emergency management, business continuity, or incident response should reference HSEEP and bind it to ISO/IEC 27035-3, NIST SP 800-84, ISO 22398, and the NIST SP 800-61 incident-handling workflow.
+Reference card for HSEEP, the Homeland Security Exercise and Evaluation Program published by FEMA. HSEEP provides the methodology and terminology for designing, developing, conducting, and evaluating exercises across the prevention, protection, mitigation, response, and recovery mission areas. Profiles that govern an exercise programme for emergency management, business continuity, or incident response should reference HSEEP and bind it to ISO 22398, NIST SP 800-84, and the NIST SP 800-61 incident-handling workflow. ISO/IEC 27035-3:2020 covers the ICT incident response operations that the exercises test.
 
 ## Identifier table
 
@@ -21,7 +21,7 @@ Reference card for HSEEP, the Homeland Security Exercise and Evaluation Program 
 | --- | --- |
 | Primary document | HSEEP (current published version, FEMA) |
 | Status | Continuously maintained by FEMA |
-| Companion artifacts | ISO/IEC 27035-3 (incident response exercises), ISO 22398 (exercises), NIST SP 800-84 (TT&E), NIST SP 800-61 (incident handling) |
+| Companion artifacts | ISO 22398 (exercises), NIST SP 800-84 (TT&E), NIST SP 800-61 (incident handling), ISO/IEC 27035-3:2020 (ICT incident response operations) |
 | Source URL | https://www.fema.gov/emergency-managers/national-preparedness/exercises/hseep |
 
 ## Plan
@@ -30,7 +30,7 @@ Reference card for HSEEP, the Homeland Security Exercise and Evaluation Program 
 2. Adopt HSEEP exercise types: seminars, workshops, tabletop exercises, games, drills, functional exercises, and full-scale exercises.
 3. Adopt HSEEP methodology: design and development (foundational documents, objectives, scenario, evaluation guides); conduct (controller, evaluator, simulator, player roles); evaluation (after-action report, improvement plan).
 4. Adopt the HSEEP improvement-plan (IP) framework: corrective actions, owners, timelines, and tracking.
-5. Bind to ISO/IEC 27035-3 for incident-response-specific exercise guidance.
+5. Bind the exercise programme to the incident response operations described in ISO/IEC 27035-3:2020.
 6. Bind to NIST SP 800-84 for the IT-plan TT&E programme.
 7. Document deviations with the approver, scope, expiration, compensating controls, and review schedule.
 
@@ -43,7 +43,7 @@ Reference card for HSEEP, the Homeland Security Exercise and Evaluation Program 
 
 ## ORCHORDS Profile
 
-ORCHORDS treats HSEEP as the canonical reference for the exercise methodology across prevention, protection, mitigation, response, and recovery. Profiles that reference exercises should cite HSEEP by version, identify the exercise types in scope, and bind to ISO/IEC 27035-3, NIST SP 800-84, and ISO 22398.
+ORCHORDS treats HSEEP as the canonical reference for the exercise methodology across prevention, protection, mitigation, response, and recovery. Profiles that reference exercises should cite HSEEP by version, identify the exercise types in scope, and bind to ISO 22398, NIST SP 800-84, and the incident response operations in ISO/IEC 27035-3:2020.
 
 A profile that references "exercises" without binding to a recognized methodology is non-conformant.
 
@@ -57,7 +57,7 @@ A profile that references "exercises" without binding to a recognized methodolog
 
 ## Companion Documents
 
-- [ISO/IEC 27035-3:2020 Incident Response Exercises Governance](../standards/ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
+- [ISO/IEC 27035-3:2020 ICT Incident Response Operations Governance](../standards/ISO_IEC_27035_3_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md)
 - [ISO 22398 Exercises](ISO_22398_EXERCISES.md)
 - [NIST SP 800-84 Test, Training, and Exercise Program](NIST_SP_800_84_TEST_TRAINING_EXERCISE.md)
 - ISO 22301 Business Continuity Management

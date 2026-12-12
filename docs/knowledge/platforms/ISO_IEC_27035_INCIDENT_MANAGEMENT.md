@@ -2,7 +2,7 @@
 
 ## Purpose
 
-ISO/IEC 27035 (multipart, most recently Part 1:2023 and Part 3:2023) provides the authoritative guidance for information security incident management. It replaces the original single-part 27035 with a three-part series that separates concepts and planning (Part 1), guidelines for incident response (Part 2), and guidelines for digital evidence acquisition and handling (Part 3). It is the baseline most commonly invoked when organizations need a vendor-neutral incident-management discipline.
+ISO/IEC 27035 (multipart; current editions Part 1:2023, Part 2:2023, and Part 3:2020) provides guidance for information security incident management. It replaces the original single-part ISO/IEC 27035:2011 with a three-part series: principles and process (Part 1), guidelines to plan and prepare for incident response (Part 2), and guidelines for ICT incident response operations (Part 3). Digital evidence handling is covered by ISO/IEC 27037 and the ISO/IEC 27041 to 27043 series, not by Part 3. It is the baseline most commonly invoked when organizations need a vendor-neutral incident-management discipline.
 
 ## Scope
 
@@ -10,7 +10,7 @@ The standard covers the full incident lifecycle: principles, policy, preparation
 
 ## Plan structure
 
-ISO/IEC 27035-2 recommends structuring the incident response plan around six phases:
+ISO/IEC 27035-1:2023 Clause 5 sets out five phases: plan and prepare, detect and report, assess and decide, respond, and learn lessons. This card adds information sharing and coordination as a sixth step:
 
 1. **Preparation**: people, process, and tooling readiness before incidents occur.
 2. **Detection and reporting**: signals from monitoring and from external reports that an incident may be occurring.
@@ -19,7 +19,7 @@ ISO/IEC 27035-2 recommends structuring the incident response plan around six pha
 5. **Lessons learned**: post-incident review and program improvement.
 6. **Information sharing and coordination**: with internal stakeholders, regulators, partners, and (where appropriate) the wider community.
 
-A common defect is to skip the first and last phases in practice. The standard makes those phases load-bearing.
+A common defect is to skip the first and last steps in practice; this card treats both as load-bearing.
 
 ## Roles
 
@@ -48,7 +48,7 @@ Severity should be reassessed as the incident evolves; over- and under-severity 
 
 ## Digital evidence
 
-Part 3 addresses acquisition and handling of digital evidence. The key principles are:
+ISO/IEC 27035-3:2020 addresses ICT incident response operations. Digital evidence handling is covered by ISO/IEC 27037:2012 and the ISO/IEC 27041 to 27043 series. The key principles this card applies are:
 
 - minimize handling of original evidence;
 - document the chain of custody;
@@ -95,12 +95,14 @@ The customer and the provider should agree on a forensic model — for example, 
 - The publication does not specify regulator-mandated timelines; organizations must layer those on top.
 - It does not prescribe tooling; tools must be chosen to fit the plan, not the reverse.
 - It does not replace law-enforcement-led investigations under criminal-law procedure.
-- Part 3 addresses digital evidence but does not override admissibility rules in any specific forum.
+- ISO/IEC 27037 and the ISO/IEC 27041 to 27043 series address digital evidence; none of them override admissibility rules in any specific forum.
 
 ## Canonical sources
 
 - ISO/IEC 27035-1:2023 (ISO, primary authority) — Information security incident management — Part 1: Principles and process: https://www.iso.org/standard/78973.html
 - ISO/IEC 27035-2:2023 (ISO, primary authority) — Information security incident management — Part 2: Guidelines to plan and prepare for incident response: https://www.iso.org/standard/78974.html
+- ISO/IEC 27035-3:2020 (ISO, primary authority) — Information security incident management — Part 3: Guidelines for ICT incident response operations: https://www.iso.org/standard/74033.html
+- ISO/IEC 27037:2012 (ISO, primary authority) — Guidelines for identification, collection, acquisition and preservation of digital evidence: https://www.iso.org/standard/44381.html
 
 ## Scope note
 
