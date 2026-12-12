@@ -32,6 +32,10 @@ This family contains reusable security engineering and assurance guidance. It co
 - [CISA SCuBA Cloud Tenant Baseline Governance](CISA_SCUBA_CLOUD_TENANT_BASELINE_GOVERNANCE.md)
 - [TLS and DTLS RFC 9325 Deployment Baseline](engineering/tls-dtls-rfc-9325-bcp195-deployment-baseline.md)
 
+## 2026-12-12 NIST Privacy Framework 1.1 governance card (Batch 144)
+
+- [NIST Privacy Framework 1.1 Governance](NIST_PRIVACY_FRAMEWORK_1_1_GOVERNANCE.md)
+
 ## 2026-09-01 standards and implementation guidance
 
 - [Automated Certificate Management Environment (ACME) IP Identifier Validation Extension: Engineering and Governance](engineering/acme-ip-identifier-validation-rfc8738.md)

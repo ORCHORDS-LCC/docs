@@ -22,6 +22,10 @@ This family contains reusable guidance for data systems, artificial intelligence
 - [OWASP Top 10 for LLM Applications 2026 Knowledge Index](OWASP_TOP_10_FOR_LLM_APPLICATIONS_2026_INDEX.md)
 - [OWASP Top 10 for Agentic Applications 2026 Knowledge Index](agents/OWASP_TOP_10_FOR_AGENTIC_APPLICATIONS_2026_INDEX.md)
 
+## 2026-12-12 NIST Super Intelligence Risk Management Framework 2.0 draft governance card (Batch 146)
+
+- [NIST Super Intelligence Risk Management Framework 2.0 Draft Governance](NIST_SI_RMF_2_0_DRAFT_GOVERNANCE.md)
+
 ## 2026-09-23 OWASP data and AI applicability reviews (Batch 132)
 
 Applicability reviews for checking conventional application-security topics against data pipelines, models, agents, retrieval systems, and AI-facing services without assuming relevance.

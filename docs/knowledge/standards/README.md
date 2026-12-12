@@ -16,6 +16,11 @@ This family contains internal documentation conventions and guidance mapped to e
 
 - [Compliance Guidance](compliance/README.md) — compliance guidance mapped to external frameworks.
 
+## 2026-12-12 ISO 9001:2026 and ISO 20252:2026 governance cards (Batch 160)
+
+- [ISO 9001:2026 Quality Management Requirements Governance](ISO_9001_2026_QUALITY_MANAGEMENT_REQUIREMENTS_GOVERNANCE.md)
+- [ISO 20252:2026 Research Service Requirements Governance](ISO_20252_2026_RESEARCH_SERVICE_REQUIREMENTS_GOVERNANCE.md)
+
 ## 2026-09-05 global regulatory and compliance framework governance (Batch 75)
 
 - [NIST Cybersecurity Framework 2.0 Governance](NIST_CSF_2_0_GOVERNANCE.md)
