@@ -6,10 +6,14 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/IEC 27033 series — Network Security; ISO/IEC 27033-1:2015 (Overview and concepts); ISO/IEC 27033-2:2022 (Guidelines for the design and implementation of network security); ISO/IEC 27033-3:2022 (Reference networking scenarios); ISO/IEC 27033-4:2014 (Securing communications between networks using security gateways); ISO/IEC 27033-5:2024 (Securing communications across networks using virtual private networks); ISO/IEC 27033-6:2016 (Securing wireless IP network access); ISO/IEC 27033-7:2024 (Guidelines for network virtualization); https://www.iso.org/standard/63461.html
+source: ISO/IEC 27033 series — Network security; ISO/IEC 27033-1:2015 (Overview and concepts); ISO/IEC 27033-2:2012 (Guidelines for the design and implementation of network security); ISO/IEC 27033-3:2010 (Reference networking scenarios — Threats, design techniques and control issues); ISO/IEC 27033-4:2014 (Securing communications between networks using security gateways); ISO/IEC 27033-5:2013 (Securing communications across networks using Virtual Private Networks); ISO/IEC 27033-6:2016 (Securing wireless IP network access); ISO/IEC 27033-7:2023 (Guidelines for network virtualization security); https://www.iso.org/standard/63461.html
 ---
 
 # ISO/IEC 27033 Network Security Governance
+
+## Status correction
+
+The file name of this card retains `2022` so that existing cross-references keep resolving; no part of the series has a 2022 edition. Earlier revisions of this card listed ISO/IEC 27033-2:2022, ISO/IEC 27033-3:2022, ISO/IEC 27033-5:2024, and ISO/IEC 27033-7:2024. None of those editions exist. The editions below were checked against the ISO catalogue on 2026-12-12 and are corrected in this card. Corrected on 2026-12-12.
 
 ## Scope
 
@@ -21,17 +25,21 @@ ISO/IEC 27033 is the network-security overlay of ISO/IEC 27002. It prescribes de
 
 ## Document set
 
-- **27033-1:2015** — Overview and concepts.
-- **27033-2:2022** — Guidelines for the design and implementation of network security.
-- **27033-3:2022** — Reference networking scenarios (SOHO, enterprise, cloud, OT, IoT).
-- **27033-4:2014** — Securing communications between networks using security gateways.
-- **27033-5:2024** — Securing communications across networks using virtual private networks.
-- **27033-6:2016** — Securing wireless IP network access.
-- **27033-7:2024** — Guidelines for network virtualization.
+| Part | Edition | Title | ISO catalogue ID | Status |
+|---|---|---|---|---|
+| 27033-1 | 2015 (2nd edition) | Overview and concepts | 63461 | Published |
+| 27033-2 | 2012 (1st edition) | Guidelines for the design and implementation of network security | 51581 | Published; confirmed 2018, still current |
+| 27033-3 | 2010 (1st edition) | Reference networking scenarios — Threats, design techniques and control issues | 51582 | Published |
+| 27033-4 | 2014 (1st edition) | Securing communications between networks using security gateways | 51583 | Published; confirmed 2025 |
+| 27033-5 | 2013 (1st edition) | Securing communications across networks using Virtual Private Networks (VPNs) | 51584 | Published; confirmed 2025 |
+| 27033-6 | 2016 (1st edition) | Securing wireless IP network access | 51585 | Published |
+| 27033-7 | 2023 (1st edition) | Guidelines for network virtualization security | 80972 | Published |
 
-References: `https://www.iso.org/standard/63461.html` (Part 2).
+References: `https://www.iso.org/standard/63461.html` (Part 1).
 
 ## Part-by-part binding
+
+The bindings below are this card's interpretation of each part's subject matter. They are not quotations from the standards; read the operative part before treating a specific control as required by it.
 
 ### Part 2 — Design and implementation
 
@@ -121,5 +129,7 @@ Every 180 days:
 - ISO/IEC 27033-1:2015: `https://www.iso.org/standard/63461.html`
 - ISO/IEC 27033-2:2012: `https://www.iso.org/standard/51581.html`
 - ISO/IEC 27033-3:2010: `https://www.iso.org/standard/51582.html`
-- ISO/IEC 27033-5:2013 (VPNs): `https://www.iso.org/standard/51584.html`
-- ISO/IEC 27033-7:2023 (Network Virtualization): `https://www.iso.org/standard/80972.html`
+- ISO/IEC 27033-4:2014: `https://www.iso.org/standard/51583.html`
+- ISO/IEC 27033-5:2013: `https://www.iso.org/standard/51584.html`
+- ISO/IEC 27033-6:2016: `https://www.iso.org/standard/51585.html`
+- ISO/IEC 27033-7:2023: `https://www.iso.org/standard/80972.html`

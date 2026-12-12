@@ -1,7 +1,7 @@
 ---
-title: "ISO/IEC 24760-1:2022 Identity and Authentication — Framework Version Transition Governance"
+title: "ISO/IEC 24760-1:2025 Identity Framework Version Transition Governance"
 owner: Standards Governance
-standard: "ISO/IEC 24760-1:2022"
+standard: "ISO/IEC 24760-1:2025"
 publisher: "International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC)"
 category: "standards"
 subcategory: "identity-management"
@@ -15,25 +15,34 @@ next-review: "2027-03-03"
 
 ---
 
-# ISO/IEC 24760-1:2022 Identity Framework Version Transition Governance
+# ISO/IEC 24760-1:2025 Identity Framework Version Transition Governance
+
+## Status correction
+
+Earlier revisions of this card cited ISO/IEC 24760-1:2022 as a second edition. No 2022 edition exists. The current edition is ISO/IEC 24760-1:2025 (third edition, 2025-09, catalogue ID 87485), and its title changed from *Information technology — Security techniques — A framework for identity management — Part 1: Terminology and concepts* to *Information security, cybersecurity and privacy protection — A framework for identity management — Part 1: Core concepts and terminology*.
+
+The previous edition is ISO/IEC 24760-1:2019 (second edition, catalogue ID 77582), which ISO records as withdrawn and replaced by the 2025 edition; the first edition was ISO/IEC 24760-1:2011. Corrected on 2026-12-12.
 
 ## Profile
 
-ISO/IEC 24760-1:2022 is the foundational part of the ISO/IEC 24760 series, providing a framework for identity management. It defines identity-related terms (identity, identifier, identity information, identity assurance level), introduces a reference model for identity management systems, and describes identity life-cycle management (provisioning, lifecycle, dissolution). This 2nd edition updates the 2011 edition to reflect modern identity practice, including federated identity, decentralized identity primitives, and digital-wallet use cases.
+ISO/IEC 24760-1:2025 is the foundational part of the ISO/IEC 24760 series. It defines the core terminology and concepts of identity management in the context of information security, cybersecurity, and privacy protection, and it clarifies the distinction between terms such as identity, identifier, and attributes. It applies to any information system that processes identity information.
 
-The 24760 series forms the conceptual basis for several ISO identity-related standards (ISO/IEC 29003 for identity proofing; ISO/IEC 29115 for assurance levels; ISO/IEC 29100 family for privacy in identity).
+The 24760 series provides the conceptual basis used by identity-related standards, including ISO/IEC TS 29003:2018 (identity proofing), ISO/IEC 29115:2013 (entity authentication assurance), and ISO/IEC 29100 (privacy framework).
 
 ## Identifier
 
 | Field | Value |
 | --- | --- |
-| Standard | ISO/IEC 24760-1:2022 (2nd edition) |
-| Title | Information technology — Security techniques — A framework for identity management — Part 1: Terminology and concepts |
-| Family | ISO/IEC 24760 (5 parts) |
-| Companion | ISO/IEC 29003 (identity proofing), ISO/IEC 29115 (entity authentication assurance), ISO/IEC 29100 (privacy framework) |
+| Standard | ISO/IEC 24760-1:2025 (3rd edition) |
+| Title | Information security, cybersecurity and privacy protection — A framework for identity management — Part 1: Core concepts and terminology |
+| Previous edition | ISO/IEC 24760-1:2019 (2nd edition, withdrawn) |
+| Family | ISO/IEC 24760 (3 parts): Part 1 core concepts and terminology (2025); Part 2 reference architecture and requirements (2025); Part 3 practice (2025) |
+| Companion | ISO/IEC TS 29003:2018 (identity proofing); ISO/IEC 29115:2013 (entity authentication assurance); ISO/IEC 29100 (privacy framework) |
 | Cross-reference | NIST SP 800-63 (digital identity guidelines), NIST SP 800-63A through 63C |
 
-## Identity Reference Model
+## Identity reference model
+
+The two tables below are this card's working summary. Where a term is defined in ISO/IEC 24760-1:2025, the standard's definition governs.
 
 | Component | Intent |
 | --- | --- |
@@ -43,7 +52,7 @@ The 24760 series forms the conceptual basis for several ISO identity-related sta
 | Identity management system | System that issues, manages, and revokes identity information. |
 | Identity assertions | Statements about an identity (claims), including signed assertions. |
 
-## Identity Lifecycle
+## Identity lifecycle
 
 | Stage | Activity |
 | --- | --- |
@@ -66,10 +75,11 @@ The 24760 series forms the conceptual basis for several ISO identity-related sta
 
 ## Implementation Notes
 
-- The 2022 edition supersedes 24760-1:2011; transition plans are encouraged.
+- The 2025 edition supersedes ISO/IEC 24760-1:2019, which superseded ISO/IEC 24760-1:2011. Artefacts that cite an earlier edition keep that edition label; do not relabel historical evidence.
 - Pair with NIST SP 800-63 for U.S. alignment and with ISO/IEC 29115 for assurance levels.
 - Federated identity requires explicit trust framework documentation; align with Kantara Initiative, eIDAS, or applicable regional frameworks.
 - Decentralized and self-sovereign identity (SSI) use identity-related concepts; map carefully and treat verifiability with cross-framework care.
+- ISO/IEC 24760-2:2025 and ISO/IEC 24760-3:2025 were published alongside Part 1; review the whole series when the architecture or practice guidance is in scope.
 
 ## Companion Documents
 
@@ -77,3 +87,12 @@ The 24760 series forms the conceptual basis for several ISO identity-related sta
 - [ISO/IEC 29115 Entity Authentication Assurance](ISO_IEC_29115_ENTITY_AUTH_ASSURANCE_GOVERNANCE.md)
 - [NIST SP 800-63 Digital Identity Guidelines](NIST_SP_800_63_DIGITAL_IDENTITY_GOVERNANCE.md)
 - [OAuth 2.1 Client Integration Response](../playbooks/OAUTH_2_1_CLIENT_INTEGRATION_RESPONSE.md)
+
+## Sources
+
+- ISO/IEC 24760-1:2025: https://www.iso.org/standard/87485.html
+- ISO/IEC 24760-1:2019 (withdrawn): https://www.iso.org/standard/77582.html
+- ISO/IEC 24760-2:2025: https://www.iso.org/standard/24760-2
+- ISO/IEC 24760-3:2025: https://www.iso.org/standard/24760-3
+- ISO/IEC TS 29003:2018: https://www.iso.org/standard/62290.html
+- ISO/IEC 29115:2013: https://www.iso.org/standard/45138.html

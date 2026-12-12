@@ -149,7 +149,7 @@ This family contains internal documentation conventions and guidance mapped to e
 - [ISO/IEC 27035-2:2023 Incident Response Guidelines Version Transition Governance](ISO_IEC_27035_2_INCIDENT_RESPONSE_VERSION_TRANSITION_GOVERNANCE.md)
 - [ISO/IEC 27033-1:2015 Network Security Overview Version Transition Governance](ISO_IEC_27033_1_NETWORK_SECURITY_VERSION_TRANSITION_GOVERNANCE.md)
 - [ISO/IEC 27037:2012 Digital Evidence Identification, Collection, Acquisition and Preservation Version Transition Governance](ISO_IEC_27037_DIGITAL_EVIDENCE_VERSION_TRANSITION_GOVERNANCE.md)
-- [ISO/IEC 24760-1:2022 Identity Framework Version Transition Governance](ISO_IEC_24760_1_IDENTITY_FRAMEWORK_VERSION_TRANSITION_GOVERNANCE.md)
+- [ISO/IEC 24760-1:2025 Identity Framework Version Transition Governance](ISO_IEC_24760_1_IDENTITY_FRAMEWORK_VERSION_TRANSITION_GOVERNANCE.md)
 
 ## 2026-09-05 NIST SP 800 and ISO/IEC risk/identity/audit governance (Batch 66)
 
@@ -205,7 +205,7 @@ This family contains internal documentation conventions and guidance mapped to e
 
 - [ISO/TS 22600:2014 Health Informatics Privilege Management and Access Control Governance](ISO_IEC_22600_2014_PRIVACY_GOVERNANCE.md)
 - [ISO/IEC 23053:2022 AI Framework Using ML Technologies Governance](ISO_IEC_23053_2022_AI_FRAMEWORK_GOVERNANCE.md)
-- [ISO/IEC 27402:2024 AI Security Governance](ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
+- [ISO/IEC 27090:2026 AI Security Governance](ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
 
 ## 2026-09-05 IoT/OT and consumer-IoT standards governance cards (Batch 83)
 
@@ -250,7 +250,7 @@ This family contains internal documentation conventions and guidance mapped to e
 
 ## 2026-09-05 ISO/IEC 27035 incident, NIST SP 800-63B authentication, and ISO/IEC 38500 IT governance cards (Batch 91)
 
-- [ISO/IEC 27035:2022 Incident Management Governance](ISO_IEC_27035_INCIDENT_GOVERNANCE.md)
+- [ISO/IEC 27035 Incident Management Governance](ISO_IEC_27035_INCIDENT_GOVERNANCE.md)
 - [NIST SP 800-63B Digital Identity Guidelines — Authentication and Lifecycle Governance](NIST_SP_800_63B_IA_GOVERNANCE.md)
 - [ISO/IEC 38500:2015 IT Governance Governance](ISO_IEC_38500_IT_GOVERNANCE.md)
 
@@ -276,7 +276,7 @@ This family contains internal documentation conventions and guidance mapped to e
 
 - [OWASP Top 10 CI/CD Security Risks (2024) Governance](OWASP_CICD_TOP_10_2024_GOVERNANCE.md)
 - [NIST SP 800-53 Rev 5 SCRM Control Overlay Governance](NIST_SP_800_53_R5_SCRM_OVERLAY_GOVERNANCE.md)
-- [ISO/IEC 18974:2024 Open Source License Compliance Governance](ISO_IEC_18974_2024_OSPO_LICENSE_COMPLIANCE_GOVERNANCE.md)
+- [Open Source License Compliance and Security Assurance Governance (ISO/IEC 5230:2020 and ISO/IEC 18974:2023)](ISO_IEC_18974_2024_OSPO_LICENSE_COMPLIANCE_GOVERNANCE.md)
 
 ## 2026-09-07 NIST SP 800-218 SSDF v1.1, EU Cyber Resilience Act (2024/2847), and ISO/IEC 27036-2:2022 supplier relationships governance cards (Batch 97)
 
