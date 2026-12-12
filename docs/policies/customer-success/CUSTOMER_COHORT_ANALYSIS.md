@@ -55,7 +55,7 @@ This policy applies to any cohort analysis that groups customers for the purpose
 
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- ISO/IEC 5259-2:2024, Data quality — Part 2: Data quality measures: https://www.iso.org/standard/81088.html
+- ISO/IEC 5259-2:2024, Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 2: Data quality measures: https://www.iso.org/standard/81860.html
 - OECD, Data quality and statistics: https://www.oecd.org/digital/data-quality/
 - U.S. Census Bureau, Statistical Quality Standards (public reference for cohort methodology norms): https://www.census.gov/about/policies/quality.html
 - Eurostat, Statistical methodology (public reference for cohort analysis): https://ec.europa.eu/eurostat/web/quality/overview

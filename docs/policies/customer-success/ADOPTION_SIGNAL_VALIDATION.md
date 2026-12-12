@@ -47,7 +47,7 @@ This policy applies to any quantitative adoption signal — usage frequency, fea
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024), Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
-- ISO/IEC 5259-1:2024, Data quality — Part 1: Overview and concepts: https://www.iso.org/standard/81087.html
+- ISO/IEC 5259-1:2024, Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 1: Overview, terminology, and concepts: https://www.iso.org/standard/81088.html
 - ISO/IEC 25012:2008, Data quality model: https://www.iso.org/standard/35736.html
 - OECD, Data quality and statistics: https://www.oecd.org/digital/data-quality/
 - TPC Benchmark standards (publicly published methodology norms): https://www.tpc.org/

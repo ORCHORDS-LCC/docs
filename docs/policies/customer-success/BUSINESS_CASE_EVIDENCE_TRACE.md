@@ -48,6 +48,6 @@ This policy applies to any formal business case authored, sponsored, or co-autho
 - ISO 9001:2026, Quality management systems — Requirements: https://www.iso.org/standard/88464.html
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - PMBOK Guide (Project Management Institute, public summary): https://www.pmi.org/pmbok-guide-standards
-- ISO 21505:2017, Project, programme and portfolio management — Context, concepts and definitions: https://www.iso.org/standard/63546.html
+- ISO 21505:2017, Project, programme and portfolio management — Guidance on governance: https://www.iso.org/standard/63578.html
 - OECD, Good governance for critical infrastructure resilience: https://www.oecd.org/governance/risk-management/good-governance-for-critical-infrastructure-resilience/
 - ISO/IEC 27002:2022, Information security, cybersecurity and privacy protection — Information security controls: https://www.iso.org/standard/75652.html

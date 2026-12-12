@@ -71,6 +71,6 @@ Interpreter engagements SHOULD be sampled for fidelity, data handling, recording
 ## Canonical sources
 
 - ISO 18587:2017, Translation services — Post-editing of machine translation output — Requirements, https://www.iso.org/standard/62970.html
-- ISO/TS 11669:2022, Translation services — Guidance on the recruitment, qualification, and professional development of translators, https://www.iso.org/standard/82259.html
+- ISO 17100:2015, Translation services — Requirements for translation services, https://www.iso.org/standard/59149.html
 - ASTM F2575-14, Standard Guide for Quality Assurance in Translation, https://www.astm.org/f2575-14.html
 - European Data Protection Board, *Guidelines 05/2020 on consent under Regulation 2016/679*, https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en

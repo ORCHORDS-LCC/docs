@@ -27,6 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - NIST SP 800-61 Rev. 3, SP 800-50 Rev. 1, and SP 800-161 Rev. 1 (including updates as of 11-01-2024) are now cited as the current editions. SP 800-161 Rev. 2 and SEC Staff Accounting Bulletin Topic 13 were cited but do not exist or no longer apply.
 - Fourteen citations that could not be verified at all were removed rather than re-pointed at an invented equivalent: two domains in the source list do not resolve in DNS, one redirects to an unrelated retail site, and one vendor blog post no longer exists.
 - Structural claims in the C-SCRM governance card that do not appear in the publication were removed: a four-domain model, a supplier-tier model, and six NIST CSF 2.0 supply-chain categories (CSF 2.0 defines one, GV.SC).
+- Fourteen ISO citations in docs/policies pointed at catalogue entries for unrelated standards. Each now points at the entry for the standard it names; two titles and one edition year were corrected, and ISO 14021 moves to the 2026 edition.
 - CRLF line endings removed from eleven Markdown files. Two controlled family indexes began `---\r\n`, so the documentation quality gate reported them as missing YAML front matter and failed.
 
 Review dates in controlled documents are governed by the [Document Review SOP](docs/policies/sop/DOCUMENT_REVIEW_SOP.md) and are not changed by routine maintenance.

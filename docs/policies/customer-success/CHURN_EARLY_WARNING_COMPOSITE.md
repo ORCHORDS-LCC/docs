@@ -50,4 +50,4 @@ This policy applies to any composite indicator that combines two or more leading
 - ISO/IEC 42001:2023, Information technology — Artificial intelligence management system: https://www.iso.org/standard/81230.html
 - OECD, Guidelines on the Protection of Privacy and Transborder Flows of Personal Data: https://www.oecd.org/digital/privacy-guidelines/
 - GainGrowRetain, Churn early-warning methodology (public guidance): https://www.gaingrowretain.com/
-- ISO/IEC 5259-4:2024, Data quality — Part 4: Data quality process framework: https://www.iso.org/standard/81090.html
+- ISO/IEC 5259-4:2024, Artificial intelligence — Data quality for analytics and machine learning (ML) — Part 4: Data quality process framework: https://www.iso.org/standard/81093.html

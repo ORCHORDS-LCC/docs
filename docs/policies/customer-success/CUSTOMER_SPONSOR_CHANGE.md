@@ -48,6 +48,6 @@ This policy applies to any change in the customer executive sponsor for an activ
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
 - ISO/IEC 27002:2022, Information security, cybersecurity and privacy protection — Information security controls: https://www.iso.org/standard/75652.html
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- ISO 44001:2017, Collaborative business relationship management systems — Requirements and framework: https://www.iso.org/standard/62998.html
+- ISO 44001:2017, Collaborative business relationship management systems — Requirements and framework: https://www.iso.org/standard/72798.html
 - OECD, Principles of Corporate Governance (public summary): https://www.oecd.org/corporate/principles-corporate-governance/
 - ISO/IEC 38500:2015, Governance of IT for the organization: https://www.iso.org/standard/62816.html

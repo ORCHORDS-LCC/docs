@@ -44,7 +44,7 @@ This policy applies to any customer-success segmentation that uses adoption tele
 
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- ISO/IEC 20547-3:2020, Big data reference architecture — Part 3: Reference architecture: https://www.iso.org/standard/73603.html
+- ISO/IEC 20547-3:2020, Information technology — Big data reference architecture — Part 3: Reference architecture: https://www.iso.org/standard/71277.html
 - OECD, Principles for the Governance of Data and Statistics (public summary): https://www.oecd.org/digital/data-governance/
 - Customer Success Metrics Standards — GainGrowRetain / Customer Success Network (public guidance): https://www.gaingrowretain.com/
 - NIST SP 800-66 Rev. 2, Implementing the HIPAA Security Rule: https://csrc.nist.gov/pubs/sp/800/66/r2/final

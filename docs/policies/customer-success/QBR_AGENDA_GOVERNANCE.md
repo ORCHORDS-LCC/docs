@@ -53,5 +53,5 @@ This policy applies to any QBR convened by or on behalf of the customer-success 
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - ISO/IEC 38500:2015, Governance of IT for the organization: https://www.iso.org/standard/62816.html
 - OECD, Principles of Corporate Governance (public summary): https://www.oecd.org/corporate/principles-corporate-governance/
-- ISO 21505:2017, Project, programme and portfolio management — Context, concepts and definitions: https://www.iso.org/standard/63546.html
+- ISO 21505:2017, Project, programme and portfolio management — Guidance on governance: https://www.iso.org/standard/63578.html
 - ISO/IEC 27002:2022, Information security, cybersecurity and privacy protection — Information security controls: https://www.iso.org/standard/75652.html

@@ -52,5 +52,5 @@ This policy applies to any expansion proposal initiated, sponsored, or co-sponso
 - ISO 9001:2026, Quality management systems — Requirements: https://www.iso.org/standard/88464.html
 - ISO/IEC 38500:2015, Governance of IT for the organization: https://www.iso.org/standard/62816.html
 - OECD, Guidelines for Consumer Protection in the Field of Commercial Marketing (public summary): https://www.oecd.org/digital/consumer-protection-commercial-marketing/
-- ISO 21505:2017, Project, programme and portfolio management — Context, concepts and definitions: https://www.iso.org/standard/63546.html
+- ISO 21505:2017, Project, programme and portfolio management — Guidance on governance: https://www.iso.org/standard/63578.html
 - ISO/IEC 42001:2023, Information technology — Artificial intelligence management system: https://www.iso.org/standard/81230.html

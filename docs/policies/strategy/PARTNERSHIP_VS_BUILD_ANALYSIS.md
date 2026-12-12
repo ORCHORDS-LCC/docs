@@ -54,5 +54,5 @@ The review SHOULD also examine whether the chosen option delivered the strategic
 
 - OECD, "OECD Science, Technology and Innovation Outlook" (general reference for partnership and capability sourcing). https://www.oecd.org/sti/science-technology-innovation-outlook.htm
 - BCG, "The Build, Buy, or Ally Decision." https://www.bcg.com/publications/2017/build-buy-or-ally
-- ISO 44001:2017, "Collaborative business relationship management systems." https://www.iso.org/standard/62962.html
+- ISO 44001:2017, "Collaborative business relationship management systems." https://www.iso.org/standard/72798.html
 - McKinsey, "Sourcing Decisions: A Total-Cost-of-Ownership Perspective." https://www.mckinsey.com/capabilities/operations/our-insights
