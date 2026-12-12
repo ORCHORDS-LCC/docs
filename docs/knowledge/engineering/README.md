@@ -12,6 +12,19 @@ next-review: "2027-01-25"
 
 This family contains reusable software-engineering knowledge, including architecture, databases, development tooling, frontend and mobile engineering, internationalization, patterns, performance, product engineering, project delivery, quality, research, testing, and worktree practices.
 
+## Collections
+
+- [Architecture Knowledge](architecture/README.md) — system and application architecture decisions, trade-offs, and integration patterns.
+- [Database Knowledge](database/README.md) — data modelling, locking, indexing, and query-guardrail guidance.
+- [Developer Tools Knowledge](devtools/README.md) — developer tooling, code review, and local-development workflows.
+- [Frontend Knowledge](frontend/README.md) — browser APIs, accessibility, rendering, and front-end framework guidance.
+- [Internationalisation Knowledge](i18n/README.md) — internationalisation, localisation, and locale-aware behaviour.
+- [Mobile Knowledge](mobile/README.md) — mobile platform APIs, release engineering, and on-device behaviour.
+- [Patterns Knowledge](patterns/README.md) — reusable design and implementation patterns.
+- [Performance Knowledge](performance/README.md) — performance budgets, measurement, and optimisation.
+- [Testing Knowledge](testing/README.md) — test strategy, automation, and verification practice.
+- [Worktree Knowledge](worktree/README.md) — repository workflows, review process, and release automation.
+
 ## Selected current guidance
 
 - [Generative AI SSDF Community Profile](GENAI_SSDF_COMMUNITY_PROFILE.md)

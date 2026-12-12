@@ -12,6 +12,10 @@ next-review: "2027-01-25"
 
 This family contains generalized lessons derived from validated engineering experience. Lessons MUST remove project identifiers, private paths, internal URLs, credentials, customer information, and environment-specific assumptions before publication.
 
+## Collections
+
+- [Lesson Articles](articles/README.md) — narrative lessons and retrospective articles.
+
 ## 2026-09-23 OWASP guidance-derived engineering lessons (Batch 131)
 
 Short reusable lessons that emphasize verified applicability and evidence rather than invented incident stories.

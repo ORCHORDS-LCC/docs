@@ -12,6 +12,10 @@ next-review: "2027-01-25"
 
 This family contains provider and platform guidance that is useful across projects, including cloud platforms, source-control hosting, payments, email delivery, DNS, content delivery, storage, and hosting. Vendor-specific facts SHOULD be verified against current primary documentation before publication.
 
+## Collections
+
+- [GitHub Platform Knowledge](github/README.md) — GitHub platform features, Actions, and repository governance.
+
 ## Selected current guidance
 
 - [Cloudflare Workers Logging Mode Selection](CLOUDFLARE_WORKERS_LOGGING_MODE_SELECTION.md)

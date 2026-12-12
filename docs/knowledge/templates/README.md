@@ -12,6 +12,10 @@ next-review: "2027-01-25"
 
 This family contains reusable templates for engineering, governance, operations, security, and compliance records. Templates MUST remain generic and MUST NOT embed real credentials, account identifiers, internal hostnames, private repository paths, or customer data.
 
+## Collections
+
+- [Knowledge Base Record Templates](knowledge-base/README.md) — reusable record templates for knowledge-base reviews.
+
 ## Knowledge-base and record templates
 
 - [Generic Knowledge-Base Article](knowledge-base/TEMPLATE.md)

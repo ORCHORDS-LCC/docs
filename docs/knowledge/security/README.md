@@ -12,6 +12,10 @@ next-review: "2027-02-23"
 
 This family contains reusable security engineering and assurance guidance. It covers application security, authentication, authorization, cloud security, cryptography, dependency security, identity and access, network security, secrets, software supply chain, threat modeling, vulnerability management, and web security.
 
+## Collections
+
+- [Security Engineering Knowledge](engineering/README.md) — security engineering reviews and control checks.
+
 ## Selected current guidance
 
 - [TLS Service Identity Verification with RFC 9525](engineering/tls-service-identity-verification-rfc-9525.md)

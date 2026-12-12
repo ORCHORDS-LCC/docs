@@ -12,6 +12,12 @@ next-review: "2027-01-25"
 
 This family contains shared glossaries, checklists, command references, configuration references, crosswalks, external-source indexes, and corpus indexes. Reference material SHOULD point to authoritative public sources where factual currency matters.
 
+## Collections
+
+- [Corpus Index Records](corpus/README.md) — corpus-level index, category, and changelog records.
+- [Issue Reference Records](issues/README.md) — issue-specific reference records and remediation workflows.
+- [RFC Adoption Review Records](rfc-review/README.md) — per-RFC adoption review records.
+
 ## Selected current guidance
 
 - [JSON Canonicalization Scheme RFC 8785 Version Governance](JSON_CANONICALIZATION_RFC_8785_VERSION_GOVERNANCE.md)

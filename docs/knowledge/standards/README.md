@@ -12,6 +12,10 @@ next-review: "2027-01-25"
 
 This family contains internal documentation conventions and guidance mapped to external standards. External standards, versions, and dates MUST be verified from authoritative sources before statements are presented as current.
 
+## Collections
+
+- [Compliance Guidance](compliance/README.md) — compliance guidance mapped to external frameworks.
+
 ## 2026-09-05 global regulatory and compliance framework governance (Batch 75)
 
 - [NIST Cybersecurity Framework 2.0 Governance](NIST_CSF_2_0_GOVERNANCE.md)

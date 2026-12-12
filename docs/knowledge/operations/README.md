@@ -12,6 +12,10 @@ next-review: "2027-02-22"
 
 This family contains reusable operational guidance for infrastructure, deployment, monitoring, observability, incident response, resilience, release management, continuous integration and delivery, runners, and troubleshooting.
 
+## Collections
+
+- [Infrastructure Knowledge](infra/README.md) — infrastructure operations, alerting, gateways, and runtime platforms.
+
 ## Selected current guidance
 
 - [Network Ingress Filtering with BCP 38](infra/network-ingress-filtering-bcp38-governance.md)
