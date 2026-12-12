@@ -41,7 +41,7 @@ This article summarizes project-neutral standards use of ISO/IEC 17000:2020. It 
 
 ## Canonical sources
 
-- ISO/IEC 17000:2020 — Conformity assessment — Vocabulary and general principles: https://www.iso.org/standard/73176.html
+- ISO/IEC 17000:2020 — Conformity assessment — Vocabulary and general principles: https://www.iso.org/standard/73029.html
 - ISO/IEC 17011 — Conformity assessment — Requirements for accreditation bodies accrediting conformity assessment bodies: https://www.iso.org/standard/67198.html
 - ISO/IEC 17025 — General requirements for the competence of testing and calibration laboratories: https://www.iso.org/standard/66912.html
 - ISO/IEC 17065 — Conformity assessment — Requirements for bodies certifying products, processes and services: https://www.iso.org/standard/46568.html

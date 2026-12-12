@@ -74,6 +74,6 @@ Every 180 days:
 
 ## Sources
 
-- ISO/IEC 27035-1:2022: `https://www.iso.org/standard/78973.html`
-- ISO/IEC 27035-2:2022: `https://www.iso.org/standard/78974.html`
-- ISO/IEC 27035-3:2022: `https://www.iso.org/standard/78975.html`
+- ISO/IEC 27035-1:2023: `https://www.iso.org/standard/78973.html`
+- ISO/IEC 27035-2:2023: `https://www.iso.org/standard/78974.html`
+- ISO/IEC 27035-3:2020: `https://www.iso.org/standard/74033.html`

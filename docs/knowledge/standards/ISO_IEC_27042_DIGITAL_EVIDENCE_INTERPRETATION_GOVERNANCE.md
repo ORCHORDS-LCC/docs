@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "ISO/IEC 27042:2015; https://www.iso.org/standard/44481.html"
+source: "ISO/IEC 27042:2015; https://www.iso.org/standard/44406.html"
 ---
 
 # ISO/IEC 27042:2015 Digital Evidence Interpretation Governance

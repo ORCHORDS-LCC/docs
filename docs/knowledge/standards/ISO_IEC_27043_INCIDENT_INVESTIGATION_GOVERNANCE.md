@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "ISO/IEC 27043:2015; https://www.iso.org/standard/44482.html"
+source: "ISO/IEC 27043:2015; https://www.iso.org/standard/44407.html"
 ---
 
 # ISO/IEC 27043:2015 Incident Investigation Principles Governance

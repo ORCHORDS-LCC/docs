@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/IEC 27035-1:2016 (Principles and process); ISO/IEC 27035-2:2016 (Guidelines to plan and prepare for incident response); ISO/IEC 27035-3:2020 (Guidelines for incident response operations); https://www.iso.org/standard/60803.html, https://www.iso.org/standard/60804.html, https://www.iso.org/standard/77008.html
+source: ISO/IEC 27035-1:2016 (Principles and process); ISO/IEC 27035-2:2016 (Guidelines to plan and prepare for incident response); ISO/IEC 27035-3:2020 (Guidelines for incident response operations); https://www.iso.org/standard/60803.html, https://www.iso.org/standard/62071.html, https://www.iso.org/standard/74033.html
 ---
 
 # ISO/IEC 27035:2016 Information Security Incident Management Governance
@@ -25,7 +25,7 @@ ISO/IEC 27035 organizes incident management into a five-phase process: plan and 
 - **ISO/IEC 27035-2:2016** — Guidelines to plan and prepare for incident response.
 - **ISO/IEC 27035-3:2020** — Guidelines for incident response operations (new part).
 
-References: `https://www.iso.org/standard/60803.html`, `https://www.iso.org/standard/60804.html`, `https://www.iso.org/standard/77008.html`.
+References: `https://www.iso.org/standard/60803.html`, `https://www.iso.org/standard/62071.html`, `https://www.iso.org/standard/74033.html`.
 
 ## Five-phase process
 
@@ -126,7 +126,7 @@ Every 180 days:
 ## Sources
 
 - ISO/IEC 27035-1:2016: `https://www.iso.org/standard/60803.html`
-- ISO/IEC 27035-2:2016: `https://www.iso.org/standard/60804.html`
-- ISO/IEC 27035-3:2020: `https://www.iso.org/standard/77008.html`
+- ISO/IEC 27035-2:2016: `https://www.iso.org/standard/62071.html`
+- ISO/IEC 27035-3:2020: `https://www.iso.org/standard/74033.html`
 - NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final`
 - ENISA CSIRT services: `https://www.enisa.europa.eu/topics/csirt-cert-services`

@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/IEC 27402:2024 (first edition, 2024-06) — "Information technology — Artificial intelligence — Cybersecurity for AI systems"; https://www.iso.org/standard/83130.html
+source: ISO/IEC 27402:2024 (first edition, 2024-06) — "Information technology — Artificial intelligence — Cybersecurity for AI systems"; https://www.iso.org/standard/80136.html
 ---
 
 # ISO/IEC 27402:2024 AI Security Governance
@@ -30,7 +30,7 @@ ISO/IEC 27402 (Cybersecurity for AI systems) was published in 2024 to fill the g
 | 9 | AI system security processes | threat modeling, red-teaming, ongoing evaluation |
 | 10 | AI system security by phase | development, deployment, operation, retirement |
 
-References: `https://www.iso.org/standard/83130.html`.
+References: `https://www.iso.org/standard/80136.html`.
 
 ## Asset model (Clause 6)
 
@@ -137,7 +137,7 @@ Every 180 days:
 
 ## Sources
 
-- ISO/IEC 27402:2024: `https://www.iso.org/standard/83130.html`
+- ISO/IEC 27402:2024: `https://www.iso.org/standard/80136.html`
 - ISO/IEC 42001:2023 (AIMS): `https://www.iso.org/standard/81230.html`
 - ISO/IEC 23053:2022: `https://www.iso.org/standard/74438.html`
 - NIST AI RMF Crosswalk: `https://airc.nist.gov/`

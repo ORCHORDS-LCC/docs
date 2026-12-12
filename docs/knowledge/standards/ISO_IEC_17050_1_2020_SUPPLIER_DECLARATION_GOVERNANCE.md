@@ -45,5 +45,5 @@ This article summarizes project-neutral standards use of ISO/IEC 17050-1:2020. I
 
 ## Canonical sources
 
-- ISO/IEC 17050-1:2020 — Conformity assessment — Supplier's declaration of conformity — Part 1: General requirements: https://www.iso.org/standard/84808.html
+- ISO/IEC 17050-1:2004 — Conformity assessment — Supplier's declaration of conformity — Part 1: General requirements: https://www.iso.org/standard/29373.html
 - ISO/IEC 17050-2 — Supplier's declaration of conformity — Part 2: Supporting documentation: https://www.iso.org/standard/84809.html

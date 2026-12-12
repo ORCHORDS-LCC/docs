@@ -78,5 +78,5 @@ Every 180 days:
 ## Sources
 
 - ISO/IEC 22301:2019: `https://www.iso.org/standard/75106.html`
-- ISO/IEC 22313:2020: `https://www.iso.org/standard/76824.html`
-- ISO 22317:2021: `https://www.iso.org/standard/80801.html`
+- ISO 22313:2020: `https://www.iso.org/standard/75107.html`
+- ISO/TS 22317:2021: `https://www.iso.org/standard/79000.html`

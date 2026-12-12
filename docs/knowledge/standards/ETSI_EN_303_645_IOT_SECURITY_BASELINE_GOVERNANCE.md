@@ -53,5 +53,5 @@ This article is part of the standards leaf. Cross-reference: `IEC_62443_2_1_VERS
 - ETSI EN 303 645 — Cyber Security for Consumer Internet of Things: Baseline Requirements: https://www.etsi.org/deliver/etsi_en/303600_303699/303645/
 - ETSI TS 103 701 — Cyber Security for Consumer IoT: Conformance Assessment: https://www.etsi.org/deliver/etsi_ts/103700_103799/103701/
 - UK PSTI — Product Security and Telecommunications Infrastructure Act 2022 security requirements: https://www.gov.uk/government/collections/product-security-requirements
-- ISO/IEC 27402 — IoT security and privacy — Device baseline requirements: https://www.iso.org/standard/80936.html
+- ISO/IEC 27402:2023 — Cybersecurity — IoT security and privacy — Device baseline requirements: https://www.iso.org/standard/80136.html
 - ENISA — Baseline security recommendations for IoT: https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-iot

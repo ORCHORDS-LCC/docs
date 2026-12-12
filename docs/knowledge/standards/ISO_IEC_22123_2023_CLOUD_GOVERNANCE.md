@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/IEC 22123-1:2023 (Conceptual model); ISO/IEC 22123-2:2023 (Reference architecture); ISO/IEC 22123-3:2023 (Computing technologies); https://www.iso.org/standard/83828.html, https://www.iso.org/standard/83829.html, https://www.iso.org/standard/83830.html
+source: ISO/IEC 22123-1:2023 (Conceptual model); ISO/IEC 22123-2:2023 (Reference architecture); ISO/IEC 22123-3:2023 (Computing technologies); https://www.iso.org/standard/82758.html, https://www.iso.org/standard/80351.html, https://www.iso.org/standard/82759.html
 ---
 
 # ISO/IEC 22123:2023 Cloud Computing Reference Architecture Governance
@@ -25,7 +25,7 @@ ISO/IEC 22123 is the cloud computing reference architecture standard. It superse
 - **ISO/IEC 22123-2:2023** — Reference architecture.
 - **ISO/IEC 22123-3:2023** — Computing technologies.
 
-References: `https://www.iso.org/standard/83828.html`, `https://www.iso.org/standard/83829.html`, `https://www.iso.org/standard/83830.html`.
+References: `https://www.iso.org/standard/82758.html`, `https://www.iso.org/standard/80351.html`, `https://www.iso.org/standard/82759.html`.
 
 ## Cloud computing characteristics
 
@@ -110,7 +110,7 @@ Every 180 days:
 
 ## Sources
 
-- ISO/IEC 22123-1:2023: `https://www.iso.org/standard/83828.html`
-- ISO/IEC 22123-2:2023: `https://www.iso.org/standard/83829.html`
-- ISO/IEC 22123-3:2023: `https://www.iso.org/standard/83830.html`
+- ISO/IEC 22123-1:2023: `https://www.iso.org/standard/82758.html`
+- ISO/IEC 22123-2:2023: `https://www.iso.org/standard/80351.html`
+- ISO/IEC 22123-3:2023: `https://www.iso.org/standard/82759.html`
 - NIST SP 500-292 (NIST Cloud Computing Reference Architecture): `https://www.nist.gov/publications/nist-cloud-computing-reference-architecture`

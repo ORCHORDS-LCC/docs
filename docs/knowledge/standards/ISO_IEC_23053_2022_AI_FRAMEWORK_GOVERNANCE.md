@@ -117,6 +117,6 @@ Every 180 days:
 
 - ISO/IEC 23053:2022: `https://www.iso.org/standard/74438.html`
 - ISO/IEC 42001:2023 (AIMS): `https://www.iso.org/standard/81230.html`
-- ISO/IEC 24668 (Process management framework for AI): `https://www.iso.org/standard/79016.html`
+- ISO/IEC 24668:2022 (Process management framework for AI): `https://www.iso.org/standard/78368.html`
 - NIST AI RMF 1.0: `https://www.nist.gov/itl/ai-risk-management-framework`
 - OECD AI Principles: `https://oecd.ai/en/ai-principles`

@@ -69,4 +69,4 @@ ISO/IEC 18974:2024 was published by ISO/IEC JTC 1/SC 7 in October 2024. It is th
 - Quarterly: validate the component inventory and the redistribution register.
 - Annually: independent audit of OCC records and KPI performance.
 
-References: `https://www.iso.org/standard/86360.html` (ISO/IEC 18974:2024), `https://spdx.dev/`, `https://cyclonedx.org/`, `https://www.openchainproject.org/`, `https://www.linuxfoundation.org/tools/openchain/open-source-program-office/`, `https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act`.
+References: `https://www.iso.org/standard/86450.html` (ISO/IEC 18974:2024), `https://spdx.dev/`, `https://cyclonedx.org/`, `https://www.openchainproject.org/`, `https://www.linuxfoundation.org/tools/openchain/open-source-program-office/`, `https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act`.

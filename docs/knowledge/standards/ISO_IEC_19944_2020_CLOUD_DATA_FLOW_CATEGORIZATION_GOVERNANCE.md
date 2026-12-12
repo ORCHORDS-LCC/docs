@@ -52,6 +52,6 @@ This article is part of the standards leaf. Cross-reference: `ISO_IEC_19944_2017
 
 - ISO/IEC 19944-1:2020 — Cloud computing — Cloud services and devices — Data flow descriptions: https://www.iso.org/obp/ui/#iso:std:iso-iec:19944:-1
 - ISO/IEC 19944 (2017 edition): https://www.iso.org/obp/ui/#iso:std:iso-iec:19944:ed-1
-- ISO/IEC 22123-1:2023 — Cloud computing — Concepts and vocabulary: https://www.iso.org/standard/85747.html
+- ISO/IEC 22123-1:2023 — Cloud computing — Concepts and vocabulary: https://www.iso.org/standard/82758.html
 - W3C DCAT 3 — Data Catalog Vocabulary: https://www.w3.org/TR/vocab-dcat-3/
 - ISO/IEC 27018:2019 — Code of practice for PII in public clouds: https://www.iso.org/standard/76559.html

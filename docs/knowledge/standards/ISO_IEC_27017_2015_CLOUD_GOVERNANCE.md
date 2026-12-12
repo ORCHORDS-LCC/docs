@@ -91,5 +91,5 @@ Every 180 days a card author must:
 - ISO/IEC 27017:2015: `https://www.iso.org/standard/43757.html`
 - ISO/IEC 27002:2013 (parent): `https://www.iso.org/standard/54533.html`
 - ISO/IEC 27018:2019 (PII in public clouds): `https://www.iso.org/standard/76559.html`
-- ISO/IEC 27036-4 (Supplier relationships): `https://www.iso.org/standard/81541.html`
+- ISO/IEC 27036-4:2016 (Supplier relationships): `https://www.iso.org/standard/59689.html`
 - CSA STAR registry: `https://cloudsecurityalliance.org/star/registry/`

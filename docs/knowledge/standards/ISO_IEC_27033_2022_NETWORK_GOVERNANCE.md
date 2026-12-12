@@ -119,7 +119,7 @@ Every 180 days:
 ## Sources
 
 - ISO/IEC 27033-1:2015: `https://www.iso.org/standard/63461.html`
-- ISO/IEC 27033-2:2022: `https://www.iso.org/standard/63461.html`
-- ISO/IEC 27033-3:2022: `https://www.iso.org/standard/69045.html`
-- ISO/IEC 27033-5:2024 (VPNs): `https://www.iso.org/standard/82070.html`
-- ISO/IEC 27033-7:2024 (Network Virtualization): `https://www.iso.org/standard/82071.html`
+- ISO/IEC 27033-2:2012: `https://www.iso.org/standard/51581.html`
+- ISO/IEC 27033-3:2010: `https://www.iso.org/standard/51582.html`
+- ISO/IEC 27033-5:2013 (VPNs): `https://www.iso.org/standard/51584.html`
+- ISO/IEC 27033-7:2023 (Network Virtualization): `https://www.iso.org/standard/80972.html`

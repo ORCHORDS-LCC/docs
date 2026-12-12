@@ -117,5 +117,5 @@ Every 180 days:
 - ISO/TS 22600-2:2014: `https://www.iso.org/standard/62654.html`
 - ISO/TS 22600-3:2014: `https://www.iso.org/standard/62655.html`
 - RFC 5755 (Attribute Certificate Profile): `https://www.rfc-editor.org/rfc/rfc5755`
-- ISO 13606 (EHR communication): `https://www.iso.org/standard/67868.html`
+- ISO 13606-1:2019 (EHR communication): `https://www.iso.org/standard/67868.html`
 - HL7 FHIR Consent resource: `http://hl7.org/fhir/consent.html`

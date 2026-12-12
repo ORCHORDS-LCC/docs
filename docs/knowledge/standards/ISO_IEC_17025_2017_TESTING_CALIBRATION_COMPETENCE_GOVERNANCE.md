@@ -53,6 +53,6 @@ This article is part of the standards leaf. Cross-reference: `ISO_IEC_17000_2020
 
 - ISO/IEC 17025:2017 — General requirements for the competence of testing and calibration laboratories: https://www.iso.org/standard/66912.html
 - ILAC — Mutual Recognition Arrangement: https://ilac.org/ilac-arrangement/
-- ISO/IEC Guide 98-3:2008 — Uncertainty of measurement — Guide to the expression of uncertainty in measurement (GUM): https://www.iso.org/standard/46483.html
+- ISO/IEC Guide 98-3:2008 — Uncertainty of measurement — Guide to the expression of uncertainty in measurement (GUM): https://www.iso.org/standard/50461.html
 - ISO 15189 — Medical laboratories (related sector standard): https://www.iso.org/obp/ui/#iso:std:iso:15189:ed-4
 - ISO/IEC 17043:2023 — Conformity assessment — General requirements for proficiency testing: https://www.iso.org/obp/ui/#iso:std:iso-iec:17043:ed-2

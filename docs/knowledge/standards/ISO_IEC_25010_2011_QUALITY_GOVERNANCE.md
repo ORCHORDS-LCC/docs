@@ -126,5 +126,5 @@ Every 180 days:
 ## Sources
 
 - ISO/IEC 25010:2011: `https://www.iso.org/standard/35733.html`
-- SQuaRE series overview: `https://www.iso.org/standard/74348.html`
-- ISO/IEC 25040: `https://www.iso.org/standard/34974.html`
+- SQuaRE series overview (ISO/IEC 25000:2014): `https://www.iso.org/standard/64764.html`
+- ISO/IEC 25040:2011: `https://www.iso.org/standard/35765.html`
