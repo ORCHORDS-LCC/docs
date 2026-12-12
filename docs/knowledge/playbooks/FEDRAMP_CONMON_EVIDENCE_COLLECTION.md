@@ -17,12 +17,12 @@ Operate the FedRAMP Rev. 5 continuous-monitoring programme and produce monthly /
    - SSP refresh; SAR refresh; POA&M refresh.
    - Operating-system / database / application inventory refresh; track EOL / EoS software.
 5. Continuous:
-   - Capture supply-chain risk-management evidence (SR family, NIST SP 800-161 Rev. 2); align FedRAMP supply-chain tab.
+   - Capture supply-chain risk-management evidence (SR family, NIST SP 800-161 Rev. 1); align FedRAMP supply-chain tab.
    - Maintain FIPS 140-3 / NIST SP 800-131A:2024 cryptographic-module inventory.
    - Run incident response per US-CERT / FedRAMP timelines.
 6. Submit monthly ConMon package to the JAB / PMO (or agency Authorising Official) per ConMon Strategy Guide.
 
 ## Source basis
 - FedRAMP Rev. 5 baseline materials.
-- NIST SP 800-53 Rev. 5; NIST SP 800-37 Rev. 3; NIST SP 800-161 Rev. 2.
+- NIST SP 800-53 Rev. 5; NIST SP 800-37 Rev. 3; NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024).
 - FedRAMP ConMon Strategy Guide; FIPS 140-3; NIST SP 800-131A:2024.

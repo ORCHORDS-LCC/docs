@@ -19,12 +19,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `docs/knowledge/manifest.json` regenerated from the tracked path list. It now lists 304,844 top-level family entries, replacing a 2026-10-27 snapshot that listed 120,000 names, 28,930 of which no longer existed.
 - The Standards and Guidance Register and four dependent documents corrected for ISO 9001:2026, ISO 20252:2026, NIST Privacy Framework 1.1, and the draft Super Intelligence Risk Management Framework 2.0.
 - The ISO 9001 edition-transition card now covers the 2015 to 2026 transition.
+- Two knowledge cards that described a non-existent NIST SP 800-161 Rev. 2 now describe SP 800-161 Rev. 1 (May 2022, including updates as of 11-01-2024), and eleven further knowledge files that cited the edition NIST withdrew on 1 November 2024 now cite the current publication.
 
 ### Fixed
 
 - Forty-three dead external source links in `docs/policies` re-pointed at current primary sources, each verified live; citation labels corrected where the source changed title, edition, or publisher.
 - NIST SP 800-61 Rev. 3, SP 800-50 Rev. 1, and SP 800-161 Rev. 1 (including updates as of 11-01-2024) are now cited as the current editions. SP 800-161 Rev. 2 and SEC Staff Accounting Bulletin Topic 13 were cited but do not exist or no longer apply.
 - Fourteen citations that could not be verified at all were removed rather than re-pointed at an invented equivalent: two domains in the source list do not resolve in DNS, one redirects to an unrelated retail site, and one vendor blog post no longer exists.
+- Structural claims in the C-SCRM governance card that do not appear in the publication were removed: a four-domain model, a supplier-tier model, and six NIST CSF 2.0 supply-chain categories (CSF 2.0 defines one, GV.SC).
 - CRLF line endings removed from eleven Markdown files. Two controlled family indexes began `---\r\n`, so the documentation quality gate reported them as missing YAML front matter and failed.
 
 Review dates in controlled documents are governed by the [Document Review SOP](docs/policies/sop/DOCUMENT_REVIEW_SOP.md) and are not changed by routine maintenance.

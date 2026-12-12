@@ -39,7 +39,7 @@ This article is part of the security leaf. Cross-reference: NIST_SP_800_161_R1_C
 
 ## Canonical sources
 - NIST IR 8441 (Cybersecurity Supply Chain Risk Management — Findings, Evidence, and Monitoring): https://csrc.nist.gov/pubs/ir/8441/ipd
-- NIST SP 800-161 r1 (C-SCRM Practices): https://csrc.nist.gov/pubs/sp/800/161/r1/final
+- NIST SP 800-161 r1 (C-SCRM Practices): https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - NIST SP 800-218 (SSDF v1.1): https://csrc.nist.gov/pubs/sp/800/218/final
 - ISO/IEC 27036-1:2022 (Supplier relationships): https://www.iso.org/standard/82905.html
 - ENISA — Threat Landscape for Supply Chain: https://www.enisa.europa.eu/publications/threats-and-vulnerabilities-to-ict-supply-chains

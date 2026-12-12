@@ -82,4 +82,4 @@ SP 800-53 Rev 5 is the canonical catalog of security and privacy controls for fe
 - Quarterly: validate the component inventory against production deployment records.
 - Annually: re-validate vendor SCRM posture for every vendor in the register.
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final`, `https://csrc.nist.gov/publications/detail/sp/800-161/rev-2/final`, `https://csrc.nist.gov/publications/detail/sp/800-218/final`, `https://www.cisa.gov/sbom`, `https://slsa.dev/`.
+References: `https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final`, `https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final`, `https://csrc.nist.gov/publications/detail/sp/800-218/final`, `https://www.cisa.gov/sbom`, `https://slsa.dev/`.

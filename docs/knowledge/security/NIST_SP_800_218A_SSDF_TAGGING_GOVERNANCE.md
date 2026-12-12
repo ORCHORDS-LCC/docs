@@ -41,5 +41,5 @@ This article is part of the security leaf. Cross-reference: NIST_SP_800_161_R1_C
 - NIST SP 800-218 (SSDF v1.1): https://csrc.nist.gov/pubs/sp/800/218/final
 - NIST SP 800-218A (SSDF profile tagging): https://csrc.nist.gov/pubs/sp/800/218/a/final
 - NIST SP 800-53 Rev. 5 control catalogue: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- NIST SP 800-161r1 (Cybersecurity Supply Chain Risk Management Practices): https://csrc.nist.gov/pubs/sp/800/161/r1/final
+- NIST SP 800-161r1 (Cybersecurity Supply Chain Risk Management Practices): https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - NIST SSDF Community Profiles working group: https://csrc.nist.gov/projects/ssdf

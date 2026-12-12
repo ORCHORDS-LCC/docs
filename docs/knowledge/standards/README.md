@@ -156,7 +156,7 @@ This family contains internal documentation conventions and guidance mapped to e
 - [NIST SP 800-218 Secure Software Development Framework Governance](NIST_SP_800_218_SSDF_GOVERNANCE.md)
 - [ISO/IEC 27035-1:2023 Incident Management Governance](ISO_IEC_27035_1_2023_INCIDENT_MANAGEMENT_GOVERNANCE.md)
 - [ISO/IEC 31000:2018 Risk Management Governance](ISO_IEC_31000_2018_RISK_MANAGEMENT_GOVERNANCE.md)
-- [NIST SP 800-161 Rev. 2 Cyber Supply Chain Risk Management Governance](NIST_SP_800_161_R2_CYBER_SCRM_GOVERNANCE.md)
+- [NIST SP 800-161 Rev. 1 Cyber Supply Chain Risk Management Governance](NIST_SP_800_161_R2_CYBER_SCRM_GOVERNANCE.md)
 - [ISO/IEC 19011:2018 Audit Management Systems Guidance Governance](ISO_IEC_19011_2018_AUDIT_MANAGEMENT_GOVERNANCE.md)
 - [NIST SP 800-37 Rev. 3 Risk Management Framework Governance](NIST_SP_800_37_R3_RMF_GOVERNANCE.md)
 - [NIST SP 800-30 Rev. 1 Risk Assessment Governance](NIST_SP_800_30_R1_RISK_ASSESSMENT_GOVERNANCE.md)
@@ -182,8 +182,10 @@ This family contains internal documentation conventions and guidance mapped to e
 
 ## 2026-09-05 NIST 800-53 Rev. 5, 800-161 Rev. 2, and ISO/IEC 25010 standards governance cards (Batch 88)
 
+> Correction (2026-12-12): the C-SCRM card in this batch was labelled "Rev. 2". NIST has not published SP 800-161 Rev. 2; the card now references SP 800-161 Rev. 1 (includes updates as of 11-01-2024).
+
 - [NIST SP 800-53 Rev. 5 Security and Privacy Controls Governance](NIST_SP_800_53_R5_SECURITY_GOVERNANCE.md)
-- [NIST SP 800-161 Rev. 2 Cybersecurity Supply Chain Risk Management Governance](NIST_SP_800_161_C_SCRM_GOVERNANCE.md)
+- [NIST SP 800-161 Rev. 1 (updated 11-01-2024) Cybersecurity Supply Chain Risk Management Governance](NIST_SP_800_161_C_SCRM_GOVERNANCE.md)
 - [ISO/IEC 25010:2011 Systems and Software Quality Governance](ISO_IEC_25010_2011_QUALITY_GOVERNANCE.md)
 
 ## 2026-09-05 ISO/IEC 27017, 27701, 30111 and NIST SSDF standards governance cards (Batch 80)

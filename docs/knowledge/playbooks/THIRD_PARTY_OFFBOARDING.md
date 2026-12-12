@@ -23,5 +23,5 @@ Use when a supplier, contractor, partner, or service-provider relationship ends,
 Access, credentials, integrations, assets, data, and continuing obligations are reconciled with retained evidence.
 
 ## Sources
-- NIST SP 800-161 Rev. 1: https://csrc.nist.gov/pubs/sp/800/161/r1/final
+- NIST SP 800-161 Rev. 1: https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - NIST Cybersecurity Framework 2.0: https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20

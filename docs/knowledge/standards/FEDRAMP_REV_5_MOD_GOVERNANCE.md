@@ -26,7 +26,7 @@ Rev. 5 is the current FedRAMP baseline, aligned to NIST SP 800-53 Rev. 5 (publis
 3. Address FedRAMP overlays (privacy overlay, continuous-monitoring overlay, supply-chain overlay).
 4. Implement continuous monitoring per FedRAMP Continuous Monitoring Strategy Guide: monthly vulnerability scans (Nessus), annual / significant-change assessments, POA&M update cadence.
 5. Operate the 3PAO assessment programme for initial authorisation and annual assessments (SAR delivery).
-6. Document supply-chain risk management per NIST SP 800-161 Rev. 2 (VR-1 through VR-5) and per the FedRAMP supplier risk tab.
+6. Document supply-chain risk management per NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024) and per the FedRAMP supplier risk tab.
 7. Maintain FedRAMP-acceptable cryptography (FIPS 140-3 / NIST SP 800-131A:2024) and FedRAMP-aligned key management (NIST SP 800-57).
 
 ## Validation and evidence
@@ -52,10 +52,14 @@ Common defects include treating Rev. 4 controls as identical to Rev. 5 (the renu
 - FedRAMP Rev. 5 baseline materials (2023).
 - NIST SP 800-53 Rev. 5 (control catalog reference).
 - NIST SP 800-37 Rev. 3 (RMF).
-- NIST SP 800-161 Rev. 2 (supply chain).
+- NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024) (supply chain).
 - FedRAMP Continuous Monitoring Strategy Guide.
 - FIPS 140-3 / SP 800-131A:2024.
 
 ## Scope note
 
 This article belongs to the standards leaf and cross-references the engineering leaf for control implementation details, the operations leaf for ConMon cadences, and the risk leaf for supply-chain risk treatment.
+
+## Correction note
+
+Corrected on 2026-12-12: the supply-chain reference previously read "NIST SP 800-161 Rev. 2 (VR-1 through VR-5)". NIST has not published SP 800-161 Rev. 2, and the current edition does not define VR-1 through VR-5 controls; the reference now cites SP 800-161 Rev. 1 (includes updates as of 11-01-2024).

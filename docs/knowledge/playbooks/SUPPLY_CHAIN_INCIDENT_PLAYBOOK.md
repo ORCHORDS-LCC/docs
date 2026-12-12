@@ -120,5 +120,5 @@ Rollback decisions:
 - `PRIVACY_INCIDENT_RESPONSE_PLAYBOOK.md`
 - `INCIDENT_POSTMORTEM_REVIEW_PLAYBOOK.md`
 - CISA Software Supply Chain: `https://www.cisa.gov/supply-chain`
-- NIST SP 800-161 Rev. 2 (C-SCRM): `https://csrc.nist.gov/publications/detail/sp/800-161/rev-2/final`
+- NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024, C-SCRM): `https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final`
 - OpenSSF Scorecard: `https://github.com/ossf/scorecard`

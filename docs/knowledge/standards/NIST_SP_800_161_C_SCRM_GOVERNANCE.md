@@ -1,60 +1,64 @@
 ---
-title: NIST SP 800-161 Rev. 2 Cybersecurity Supply Chain Risk Management (C-SCRM) Governance
+title: NIST SP 800-161 Rev. 1 (updated 11-01-2024) Cybersecurity Supply Chain Risk Management (C-SCRM) Governance
 owner: Knowledge Engineering
 status: approved
 classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-161 Rev. 2 (May 2024) — Cybersecurity Supply Chain Risk Management Practices, Systems, and Components; NIST SP 800-161 Rev. 1 (February 2022 — SCRM); NIST IR 8276 (Key Practices); https://csrc.nist.gov/publications/detail/sp/800-161/rev-2/final
+source: NIST SP 800-161 Rev. 1 (May 2022, includes updates as of 11-01-2024) — Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations; NIST IR 8276 (Key Practices); https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 ---
 
-# NIST SP 800-161 Rev. 2 Cybersecurity Supply Chain Risk Management (C-SCRM) Governance
+# NIST SP 800-161 Rev. 1 (updated 11-01-2024) Cybersecurity Supply Chain Risk Management (C-SCRM) Governance
 
 ## Scope
 
-This card governs how `orchords-docs` evaluates Cybersecurity Supply Chain Risk Management (C-SCRM) against NIST SP 800-161 Rev. 2. It is the reference input for any KB card that touches vendor risk, third-party assessment, or component security.
+This card governs how `orchords-docs` evaluates Cybersecurity Supply Chain Risk Management (C-SCRM) against NIST SP 800-161 Rev. 1 (May 2022, including updates as of 11-01-2024). It is the reference input for any KB card that touches vendor risk, third-party assessment, or component security.
+
+## Status correction
+
+An earlier revision of this card described "NIST SP 800-161 Rev. 2 (May 2024)". NIST has not published SP 800-161 Rev. 2. The current publication is NIST SP 800-161r1-upd1, *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations* (May 2022, including updates as of 11-01-2024); NIST withdrew the original May 2022 version on 1 November 2024 and reissued it with those updates.
+
+Two structural claims that the earlier revision attributed to Rev. 2 do not appear in the publication and have been removed: a four-domain C-SCRM model, and a supplier-tier model. The earlier revision also listed six "SC" categories as NIST CSF 2.0 supply-chain categories; CSF 2.0 defines one, GV.SC. Corrected on 2026-12-12.
 
 ## Why this card exists
 
-NIST SP 800-161 Rev. 2 (May 2024) supersedes Rev. 1 with expanded coverage of software supply chain, hardware supply chain, services supply chain, and ICT-supply chain. Without an explicit card, the KB cites vendor-risk practices that do not survive a federal-aligned audit.
+SP 800-161 Rev. 1 is the current NIST practice set for C-SCRM and covers software, hardware, services, and ICT supply chains. Without an explicit card, the KB cites vendor-risk practices that do not survive a federal-aligned audit.
 
 ## Document set
 
-- **NIST SP 800-161 Rev. 2** (May 2024) — Cybersecurity Supply Chain Risk Management.
-- **NIST SP 800-161 Rev. 1** (February 2022) — C-SCRM (legacy).
-- **NIST IR 8276** — Key Practices in C-SCRM.
+- **NIST SP 800-161 Rev. 1** (May 2022, includes updates as of 11-01-2024) — Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations.
+- **NIST SP 800-161 Rev. 1** (5 May 2022) — withdrawn on 1 November 2024; retained only for citations that name the original edition.
+- **NIST IR 8276** — Key Practices in Cyber Supply Chain Risk Management.
 - **NIST SP 800-218 SSDF v1.1** — software-specific counterpart.
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-161/rev-2/final`.
+References: `https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final`.
 
-## C-SCRM domains
+## Publication structure
 
-NIST SP 800-161 Rev. 2 organizes C-SCRM into four domains:
+The current edition is organised as follows:
 
-| Domain | Description |
+| Part | Content |
 |---|---|
-| 1 — Governance | policies, roles, risk management strategy |
-| 2 — Risk Assessment | threat + vulnerability + impact for the supply chain |
-| 3 — Controls | protective controls at every stage |
-| 4 | Assurance | attestation, audit, monitoring |
+| 1 — Introduction | purpose, audience, the enterprise's supply chain, supplier relationships within enterprises |
+| 2 — Integration of C-SCRM into enterprise-wide risk management | roles and responsibilities across three levels — enterprise, mission and business process, operational — plus the C-SCRM PMO |
+| 3 — Critical success factors | acquisition, foundational / sustaining / enhancing practices, performance measures |
+| Appendix A | C-SCRM security controls, organised by SP 800-53 control family, including the supply chain risk management (SR) family |
+| Appendix B | C-SCRM control summary |
+| Appendix C | risk exposure framework and six worked scenarios |
+| Appendix D | C-SCRM strategy, policy, and plan templates |
+| Appendix E | Federal Acquisition Supply Chain Security Act (FASCSA) |
+| Appendix F | response to Executive Order 14028 |
+| Appendix G | C-SCRM activities in the risk management process |
+| Appendices H–K | glossary, abbreviations, resources, revision history |
 
 ## Enterprise-level practices
 
-| Control Family | Description |
-|---|---|
-| GV.SC | Governance — supply chain risk management strategy |
-| ID.SC | Identification — supplier / vendor / component inventory |
-| PR.SC | Protection — supplier access, secure development |
-| DE.SC | Detection — anomalous supplier behavior |
-| RS.SC | Response — supplier incident response |
-| RC.SC | Recovery — supplier continuity |
+NIST CSF 2.0 defines a single supply-chain category, **GV.SC — Cybersecurity Supply Chain Risk Management**, within the GOVERN function, and the 11-01-2024 update of SP 800-161 Rev. 1 aligns its references to CSF 2.0. A programme that wants a CSF-aligned view maps its practices to the GV.SC subcategories and to the SP 800-53 control families in Appendix A, rather than to a parallel set of per-function supply-chain categories.
 
-(Mapped to NIST CSF 2.0 SC categories.)
+## Supplier scoping
 
-## Supplier-tier model
-
-NIST SP 800-161 Rev. 2 introduces a supplier-tier model:
+The publication describes supplier relationships within enterprises (Section 1.5.2) and uses the NIST CSF Tiers to gauge C-SCRM capability. It does not define a supplier-tier model. The tiering below is an internal scoping practice for this knowledge base, not a NIST construct:
 
 - **Tier 1** — direct supplier (first-party).
 - **Tier 2** — supplier of Tier 1.
@@ -64,7 +68,7 @@ The project tracks at least Tier 1 and Tier 2 suppliers; Tier 3 is best-effort.
 
 ## Key practices
 
-Per NIST IR 8276 / SP 800-161 Rev. 2:
+Per NIST IR 8276 and SP 800-161 Rev. 1:
 
 1. **Establish a formal C-SCRM program**.
 2. **Identify suppliers and components**.
@@ -124,8 +128,8 @@ Every 180 days:
 
 ## Sources
 
-- NIST SP 800-161 Rev. 2: `https://csrc.nist.gov/publications/detail/sp/800-161/rev-2/final`
-- NIST SP 800-161 Rev. 1: `https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/final`
-- NIST IR 8276: `https://csrc.nist.gov/publications/detail/nistir/8276/final`
-- NIST SSDF: `https://csrc.nist.gov/publications/detail/sp/800-218/final`
+- NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024): `https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final`
+- NIST SP 800-161 Rev. 1 (May 2022, withdrawn 1 November 2024): `https://csrc.nist.gov/pubs/sp/800/161/r1/final`
+- NIST IR 8276: `https://csrc.nist.gov/pubs/ir/8276/final`
+- NIST SSDF: `https://csrc.nist.gov/pubs/sp/800/218/final`
 - CISA ICT Supply Chain: `https://www.cisa.gov/ict-supply-chain-toolkit`

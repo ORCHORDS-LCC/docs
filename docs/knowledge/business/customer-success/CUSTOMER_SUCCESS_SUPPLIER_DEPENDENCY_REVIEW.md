@@ -43,5 +43,5 @@ Before approval, the reviewer should ask whether the record describes the actual
 
 ## Canonical sources
 
-- https://csrc.nist.gov/pubs/sp/800/161/r1/final
+- https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - https://www.cisa.gov/resources-tools/resources/ict-supply-chain-risk-management-task-force-resources

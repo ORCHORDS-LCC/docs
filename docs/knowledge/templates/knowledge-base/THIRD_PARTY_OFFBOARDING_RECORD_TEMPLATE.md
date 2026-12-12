@@ -30,5 +30,5 @@ Use this record when a supplier, contractor, partner, or service provider relati
 Complete when access, credentials, integrations, data, assets, and residual obligations are reconciled and evidence is retained.
 
 ## Reference basis
-- NIST SP 800-161 Rev. 1 — Cybersecurity Supply Chain Risk Management Practices: https://csrc.nist.gov/pubs/sp/800/161/r1/final
+- NIST SP 800-161 Rev. 1 — Cybersecurity Supply Chain Risk Management Practices: https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - NIST Cybersecurity Framework 2.0: https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20
