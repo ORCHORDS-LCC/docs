@@ -1,5 +1,7 @@
 # NIST Privacy Framework 1.0 Governance
 
+**Edition status (checked 2026-12-12):** NIST archived Privacy Framework 1.0 when it published Version 1.1 on 8 December 2026 (NIST CSWP 40). This card remains valid as governance guidance for profiles that are still pinned to 1.0, and for historical evidence created under 1.0. New profiles should be baselined to 1.1; see the companion card [NIST Privacy Framework 1.1 Governance](NIST_PRIVACY_FRAMEWORK_1_1_GOVERNANCE.md).
+
 ## Purpose
 
 Govern the application of the NIST Privacy Framework v1.0 so that privacy risk is managed with the same discipline as cybersecurity risk: the framework's Core functions (Identify-P, Govern-P, Control-P, Communicate-P, Protect-P) structure the program, the Profiles express current and target states, and the Tier expresses rigor — producing measurable privacy risk management rather than policy statements.
@@ -43,6 +45,7 @@ Applies to the studio's privacy risk management program for personal data proces
 
 - The Privacy Framework is risk management infrastructure, not compliance law; legal obligations layer on separately by jurisdiction.
 - Version 1.0 (2020) predates current AI-era processing patterns; supplement with AI-specific risk guidance (NIST AI RMF, ISO/IEC 23894).
+- Version 1.0 was archived by NIST on 8 December 2026 in favour of Version 1.1. Evidence created under 1.0 keeps its original version label; a profile that claims to follow the current framework must be re-baselined to 1.1.
 - Tiers describe process rigor, not privacy outcomes; good process can still produce individual harms.
 
 ## Scope note
@@ -51,7 +54,8 @@ This article is part of the security leaf. Cross-reference: `ISO_IEC_29134_2023_
 
 ## Canonical sources
 
-- NIST Privacy Framework v1.0 — A Tool for Improving Privacy through Enterprise Risk Management: https://www.nist.gov/privacy-framework
+- NIST Privacy Framework v1.0 — A Tool for Improving Privacy through Enterprise Risk Management (archived): https://www.nist.gov/privacy-framework
+- NIST Privacy Framework 1.1 (current, NIST CSWP 40, 8 December 2026): https://doi.org/10.6028/NIST.CSWP.40
 - NIST Privacy Framework — Core and Profiles documentation: https://pages.nist.gov/privacy-framework/
 - NIST SP 800-37 Rev 2 — Risk Management Framework (integration model): https://csrc.nist.gov/pubs/sp/800/37/rev-2/final
 - NIST AI Risk Management Framework 1.0: https://www.nist.gov/itl/ai-risk-management-framework

@@ -70,7 +70,7 @@ Survey results SHOULD be reported with the response rate, the sampling frame, th
 
 ## Canonical sources
 
-- ISO 20252:2019, Market, opinion and social research, including insights and data analytics — Vocabulary and service requirements, https://www.iso.org/standard/73600.html
+- ISO 20252:2026, Market, opinion and social research, including insights and data analytics — Vocabulary and service requirements, https://www.iso.org/standard/88881.html
 - ESOMAR/ICC International Code on Market, Opinion and Social Research and Data Analytics, https://esomar.org/code
 - W3C Recommendation, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/
 - Plain Language Action and Information Network (PLAIN), https://www.plainlanguage.gov/

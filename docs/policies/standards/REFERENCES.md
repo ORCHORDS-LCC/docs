@@ -33,13 +33,15 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [NIST SP 800-128](https://csrc.nist.gov/pubs/sp/800/128/final) | Final | Security-focused configuration management |
 | [NIST SP 800-57 Part 1 Rev. 5](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) | Final | Cryptographic key-management principles |
 | [NIST SP 800-218 / SSDF 1.1](https://csrc.nist.gov/pubs/sp/800/218/final) | Final | Secure software development |
-| [NIST SP 800-218 Rev. 1 / SSDF 1.2](https://csrc.nist.gov/pubs/sp/800/218/r1/ipd) | Initial Public Draft | Forward-looking SSDF changes; not treated as final |
-| [NIST Privacy Framework 1.0](https://www.nist.gov/privacy-framework) | Current final framework | Privacy risk management |
-| [NIST Privacy Framework 1.1](https://www.nist.gov/privacy-framework/new-projects/privacy-framework-version-11) | Initial Public Draft | Forward-looking privacy changes; not treated as final |
-| [NIST AI RMF 1.0](https://www.nist.gov/itl/ai-risk-management-framework) | Current framework; revision work underway | AI risk governance |
+| [NIST SP 800-218 Rev. 1 / SSDF 1.2](https://csrc.nist.gov/pubs/sp/800/218/r1/ipd) | Initial Public Draft, 17 December 2025; comment period closed 30 January 2026; not treated as final | Forward-looking SSDF changes |
+| [NIST Privacy Framework 1.0](https://www.nist.gov/privacy-framework) | Archived; superseded by version 1.1 | Historical privacy risk management reference |
+| [NIST Privacy Framework 1.1](https://www.nist.gov/privacy-framework/privacy-framework) | Final, 8 December 2026 (NIST CSWP 40) | Privacy risk management |
+| [NIST AI RMF 1.0](https://www.nist.gov/itl/ai-risk-management-framework) | Published framework (NIST AI 100-1); a successor draft is out for comment | AI risk governance |
+| [NIST Super Intelligence Risk Management Framework 2.0](https://www.nist.gov/itl/ai-risk-management-framework) | Draft (NIST SP 2400-101.IPD), 9 December 2026; comments due 8 February 2027; not treated as final | Forward-looking AI risk governance changes |
 | [NIST AI 600-1](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) | Published July 2024 | Generative-AI risk profile |
 | [IIA Global Internal Audit Standards](https://www.theiia.org/en/standards/) | Effective January 9, 2025 | Professional internal audit governance and quality |
-| [ISO 9001:2015 + Amendment 1:2024](https://www.iso.org/standard/88431.html) | Current published quality-management requirements; 2026 edition under publication | Quality-management design |
+| [ISO 9001:2015 + Amendment 1:2024](https://www.iso.org/standard/88431.html) | Superseded by ISO 9001:2026; retained for transition and historical evidence | Quality-management design under the previous edition |
+| [ISO 9001:2026](https://www.iso.org/standard/88464.html) | Published edition 6, 16 September 2026 | Current quality-management requirements |
 | [ISO 10001:2018](https://www.iso.org/standard/71579.html) | Published and confirmed by ISO | Customer-facing commitments and codes of conduct |
 | [ISO 10002:2018](https://www.iso.org/standard/71580.html) | Current, confirmed by ISO | Customer complaint-handling guidance |
 | [ISO 10004:2018](https://www.iso.org/standard/71582.html) | Published and confirmed by ISO | Customer-satisfaction monitoring and measurement |
@@ -47,8 +49,8 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [ISO 30401:2018 + Amendment 1:2022](https://www.iso.org/standard/68683.html) | Current published knowledge-management requirements | Knowledge-management system design |
 | [ISO/DIS 30401](https://www.iso.org/standard/89436.html) | Draft edition 2 under development | Forward-looking knowledge-management changes; not treated as final |
 | [ISO 56001:2024](https://www.iso.org/standard/79278.html) | Published | Innovation-management system requirements and guidance |
-| [ISO 20252:2019](https://www.iso.org/standard/73671.html) | Current published edition; marked to be revised | Market, opinion and social research, insights and data analytics |
-| [ISO 20252 Edition 4](https://www.iso.org/standard/88881.html) | Under publication for September 2026; not treated as final | Forward-looking research quality changes |
+| [ISO 20252:2019](https://www.iso.org/standard/73671.html) | Withdrawn; cancelled and replaced by ISO 20252:2026 | Historical reference for market, opinion and social research |
+| [ISO 20252:2026](https://www.iso.org/standard/88881.html) | Published edition 4, September 2026 | Market, opinion and social research, insights and data analytics |
 | [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | Continuously maintained catalog | Exploitation-aware vulnerability prioritization |
 | [CIS Critical Security Controls v8.1](https://www.cisecurity.org/controls/v8-1) | Current version | Prioritized practical safeguards |
 | [OWASP ASVS 5.0.0](https://owasp.org/www-project-application-security-verification-standard/) | Stable release | Application-security verification |
@@ -73,7 +75,7 @@ Inclusion means a source informs policy design; it does **not** mean ORCHORDS is
 | [IEC 81001-5-1:2021](https://webstore.iec.ch/en/publication/63293) | Published edition; a corrected version of December 2025 incorporates Interpretation Sheet 1 | Security life cycle activities for health software and health software systems |
 | [ISO 14971:2019](https://www.iso.org/standard/72704.html) | Published edition; confirmed by systematic review in 2025 | Application of risk management to medical devices |
 | [IEC 62304:2006 + Amd 1:2015](https://webstore.iec.ch/en/publication/6792) | Published edition with amendment | Medical device software life cycle processes |
-| [ISO/IEC 27004:2016](https://www.iso.org/standard/64120.html) | Published edition; a DIS 27004 replacement is in development | Monitoring, measurement, analysis and evaluation of information security |
+| [ISO/IEC 27004:2016](https://www.iso.org/standard/64120.html) | Published edition; ISO/IEC DIS 27004 (edition 3) reached stage 40.60 on 16 September 2026 and is not treated as final | Monitoring, measurement, analysis and evaluation of information security |
 | [ISO/IEC TS 27008:2019](https://www.iso.org/standard/67397.html) | Published technical specification; a replacement is in development | Assessment of information security controls |
 | [NIST SP 800-160 Vol. 2 Rev. 1](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final) | Published | Cyber resiliency engineering |
 | [NIST SP 800-213](https://csrc.nist.gov/pubs/sp/800/213/final) | Published | IoT device cybersecurity requirements for federal government use |

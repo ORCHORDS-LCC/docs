@@ -60,4 +60,4 @@ This policy applies to any cohort analysis that groups customers for the purpose
 - U.S. Census Bureau, Statistical Quality Standards (public reference for cohort methodology norms): https://www.census.gov/about/policies/quality.html
 - Eurostat, Statistical methodology (public reference for cohort analysis): https://ec.europa.eu/eurostat/web/quality/overview
 - Customer Success Network, Cohort analytics (public guidance): https://www.customersuccessnetwork.com/
-- ISO 20252:2019, Market, opinion and social research — Vocabulary and service requirements: https://www.iso.org/standard/73614.html
+- ISO 20252:2026, Market, opinion and social research, including insights and data analytics — Vocabulary and service requirements: https://www.iso.org/standard/88881.html

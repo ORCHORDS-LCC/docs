@@ -20,4 +20,4 @@ Reports SHOULD state research question, method, sample/recruitment, relevant dat
 
 Do not suppress inconvenient findings solely because they conflict with a preferred decision. Re-analysis is acceptable when methods and rationale remain visible.
 
-ISO 20252:2019 may inform market/opinion/social research practice; its 2026 edition is under publication and must not be treated as final until published.
+ISO 20252:2026 (edition 4, published September 2026) may inform market, opinion and social research practice. It cancels and replaces ISO 20252:2019, which is withdrawn.

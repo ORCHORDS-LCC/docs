@@ -53,7 +53,7 @@ Trend reports SHOULD be produced at the cadence set by the support-lead function
 
 ## Canonical sources
 
-- ISO 20252:2019, Market, opinion and social research, including insights and data analytics — Vocabulary and service requirements, https://www.iso.org/standard/73600.html
+- ISO 20252:2026, Market, opinion and social research, including insights and data analytics — Vocabulary and service requirements, https://www.iso.org/standard/88881.html
 - ESOMAR/ICC International Code on Market, Opinion and Social Research and Data Analytics, https://esomar.org/code
 - W3C Recommendation, *Web Content Accessibility Guidelines (WCAG) 2.2*, https://www.w3.org/TR/WCAG22/
 - European Data Protection Board, *Guidelines on Automated individual decision-making and Profiling*, https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-automated-individual-decision-making-and-profiling_en

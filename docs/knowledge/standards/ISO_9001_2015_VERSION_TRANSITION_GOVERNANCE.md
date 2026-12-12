@@ -2,15 +2,15 @@
 
 ## Purpose
 
-This article describes how an organisation records, governs, and transitions between editions of **ISO 9001**, *Quality management systems — Requirements*. The current stable edition at the time of writing is ISO 9001:2015, the fifth edition of the standard, which adopts the ISO Harmonized Structure (Annex SL), introduces the concept of risk-based thinking, and replaces the preventive-action clause of ISO 9001:2008 with a structured approach to addressing risks and opportunities within the QMS.
+This article describes how an organisation records, governs, and transitions between editions of **ISO 9001**, *Quality management systems — Requirements*. The current edition is ISO 9001:2026, the sixth edition of the standard, published on 16 September 2026. It replaces ISO 9001:2015, the fifth edition, which adopted the ISO Harmonized Structure (Annex SL), introduced the concept of risk-based thinking, and replaced the preventive-action clause of ISO 9001:2008 with a structured approach to addressing risks and opportunities within the QMS.
 
 The article is governance guidance. It does not interpret specific clauses of the standard, does not declare conformance, and does not replace the operative edition, an accredited certification body, or the organisation's own quality manual.
 
 ## Scope
 
-ISO 9001 is the world's most widely adopted quality-management-system standard. It applies to any organisation regardless of type, size, or sector. ISO 9001:2015 supersedes ISO 9001:2008 and is structured under Annex SL, the ISO-defined template for management-system standards that is shared with ISO 14001 (environmental management), ISO/IEC 27001 (information security), ISO 45001 (occupational health and safety), and ISO/IEC 42001 (AI management).
+ISO 9001 is the world's most widely adopted quality-management-system standard. It applies to any organisation regardless of type, size, or sector. ISO 9001:2015 superseded ISO 9001:2008, and ISO 9001:2026 in turn supersedes ISO 9001:2015. All three editions are structured under the ISO-defined template for management-system standards that is shared with ISO 14001 (environmental management), ISO/IEC 27001 (information security), ISO 45001 (occupational health and safety), and ISO/IEC 42001 (AI management).
 
-Although ISO 9001:2015 was published in September 2015, organisations adopting it should still consult the ISO catalogue for any amendment, corrigendum, or interpretation that has been issued since publication. ISO generally manages minor revisions through amendments rather than full re-editions.
+ISO 9001:2015 was published in September 2015 and was last revised by Amendment 1:2024. ISO 9001:2026 is a full re-edition rather than an amendment, so the edition reference in every artefact must be re-checked rather than assumed to carry forward. Organisations should still consult the ISO catalogue for any amendment, corrigendum, or interpretation issued after publication.
 
 ## Version governance workflow
 
@@ -33,23 +33,37 @@ The transition from ISO 9001:2008 to ISO 9001:2015 includes:
 
 A transition register should capture the mapping between ISO 9001:2008 clauses and ISO 9001:2015 clauses, the disposition of legacy procedures, and the dispositions for external documentation that cited the older clause numbers.
 
-### 3. Manage ISO 9001 alongside other Annex SL standards
+### 3. Capture the transition from ISO 9001:2015 to ISO 9001:2026
+
+ISO describes the 2026 edition as building on the 2015 framework rather than restructuring it. The changes that governance should record are:
+
+- clearer wording throughout, to reduce ambiguity in the requirements;
+- greater emphasis on leadership, quality culture, and ethical behaviour;
+- a clearer distinction between risks and opportunities;
+- a new Annex A that explains the intent of the requirements and commonly used terms;
+- adoption of the latest Harmonized Structure for ISO management-system standards, which improves integration with the sibling management-system standards.
+
+The ten-clause structure is retained, so a clause-number mapping from 2015 to 2026 is expected to be largely mechanical. The governance risk is not the clause numbering; it is assuming that a 2015-era quality manual satisfies the 2026 emphasis on leadership, quality culture, and ethical behaviour without a gap review.
+
+A transition register should record the mapping, the disposition of legacy procedures, and the disposition of external documentation that cites the older edition.
+
+### 4. Manage ISO 9001 alongside other Annex SL standards
 
 Many organisations operate an integrated management system that includes ISO 9001, ISO 14001, ISO 45001, ISO/IEC 27001, and ISO/IEC 42001. Because Annex SL aligns the clause structure of these standards, integrated documentation should record each operative edition of each standard separately even where the shared structure tempts a single document. A single document that cites "the management-system standard" loses the ability to demonstrate compliance with a specific standard.
 
 When a related standard is upgraded (for example, when ISO 9001:2015 is updated by an amendment or when a sibling standard is re-edited), the integrated documentation should be re-evaluated for coherence rather than left to drift.
 
-### 4. Sequence certification transitions
+### 5. Sequence certification transitions
 
 Certification bodies operate ISO 9001 certification under ISO/IEC 17021-1 and the IAF mandatory documents, including ISO/IEC 17021-3 and any sector-specific accreditation requirements. The transition bulletin issued by the certification body is the operative source for transition timing, audit cycle alignment, and certificate re-issuance. Governance records should capture the bulletin reference, the planned audit dates, and the conditions for certificate re-issuance.
 
 Where an organisation is mid-certification-cycle, the certification body will typically define whether the transition is performed as a special audit, as part of a surveillance audit, or at the recertification audit. The organisation's role is to plan evidence collection against the operative edition and to align internal audit programmes.
 
-### 5. Preserve historical evidence under the edition it was created for
+### 6. Preserve historical evidence under the edition it was created for
 
 Internal audit reports, corrective-action records, and management review minutes that were assessed against ISO 9001:2008 should remain labelled with the edition under which they were created. Reinterpreting legacy findings against ISO 9001:2015 without preserving the original edition breaks audit traceability.
 
-### 6. Monitor amendments, corrigenda, and ISO/TC 176 output
+### 7. Monitor amendments, corrigenda, and ISO/TC 176 output
 
 ISO/TC 176/SC 2 is the sub-committee responsible for ISO 9001. Governance should subscribe to ISO/TC 176/SC 2 publications, the ISO catalogue alerts, and any interpretations issued by the ISO/TC 176/SC 2 *ISO 9001 Auditing Practices Group*. Amendments and corrigenda should be tracked in a change log that records the date of publication, the operative edition affected, and the affected clause numbers.
 
@@ -100,6 +114,9 @@ ISO 9001:2015 does not on its own define the depth or detail of the QMS. Smaller
 
 ## Canonical sources
 
+- ISO — ISO 9001:2026, *Quality management systems — Requirements*: https://www.iso.org/standard/88464.html
+- ISO — ISO 9001:2026 launch announcement, 16 September 2026: https://www.iso.org/news/2026/09/ISO9001-2026
+- ISO — *How to use it: Guidance for organizations using ISO 9001:2026*: https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100373.pdf
 - ISO — ISO 9001:2015, *Quality management systems — Requirements*: https://www.iso.org/standard/62085.html
 - ISO/TC 176/SC 2 — Quality systems: https://www.iso.org/committee/54998.html
 
