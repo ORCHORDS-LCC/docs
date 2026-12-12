@@ -46,7 +46,7 @@ On-call engineers, security responders, workload owners, Vector Platform enginee
 - [Qdrant Vector Search Version Governance](../reference/QDRANT_VERSION_GOVERNANCE.md)
 - [pgvector Version Governance](../reference/PGVECTOR_VERSION_GOVERNANCE.md)
 - [AI Risk Tiering Practice Governance](../standards/AI_RISK_TIERING_PRACTICE_GOVERNANCE.md)
-- [ISO/IEC 27402:2024 AI Security Governance](../standards/ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
+- [ISO/IEC 27090:2026 AI Security Governance](../standards/ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
 - [OWASP Top 10 LLM 2025 Version Governance](../standards/OWASP_TOP_10_LLM_2025_VERSION_GOVERNANCE.md)
 - [Audit Event Coverage Review](AUDIT_EVENT_COVERAGE_REVIEW.md)
 - [Audit Storage Capacity Review](AUDIT_STORAGE_CAPACITY_REVIEW.md)

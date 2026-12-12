@@ -14,7 +14,7 @@ Excludes general database access controls, which are governed by [Encryption Cov
 - [Tecton Feature Platform Version Governance](../reference/TECTON_VERSION_GOVERNANCE.md)
 - [Hopsworks Feature Store Version Governance](../reference/HOPSWORKS_FEATURE_STORE_VERSION_GOVERNANCE.md)
 - [AI Risk Tiering Practice Governance](AI_RISK_TIERING_PRACTICE_GOVERNANCE.md)
-- [ISO/IEC 27402:2024 AI Security Governance](ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
+- [ISO/IEC 27090:2026 AI Security Governance](ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
 - [Encryption Coverage Review](../playbooks/ENCRYPTION_COVERAGE_REVIEW.md)
 - [Audit Event Coverage Review](../playbooks/AUDIT_EVENT_COVERAGE_REVIEW.md)
 

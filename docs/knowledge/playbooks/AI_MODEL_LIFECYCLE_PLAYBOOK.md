@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Govern the end-to-end AI model lifecycle: training data curation, model development, model deployment, model operation, and model retirement. The playbook aligns with ISO/IEC 23053 (AI framework), ISO/IEC 42001 (AIMS), ISO/IEC 27402 (AI security), and NIST AI RMF.
+Govern the end-to-end AI model lifecycle: training data curation, model development, model deployment, model operation, and model retirement. The playbook aligns with ISO/IEC 23053 (AI framework), ISO/IEC 42001 (AIMS), ISO/IEC 27090:2026 (AI cybersecurity), and NIST AI RMF.
 
 ## Audience
 
@@ -33,8 +33,8 @@ AI platform engineers, ML engineers, AI auditors, model owners.
 3. Pin the random seed for reproducibility.
 4. Track every experiment (MLflow, Weights & Biases, or equivalent).
 5. Compute validation metrics: accuracy, calibration, fairness across demographic groups.
-6. Adversarial evaluation per ISO/IEC 27402 A.7.3.
-7. Explainability evaluation per ISO/IEC 27402 A.7.11.
+6. Adversarial evaluation covering the threat categories listed in the AI security card.
+7. Explainability evaluation recorded in the model card.
 8. Document the model card (model type, intended use, out-of-scope use, training data, evaluation data, metrics, fairness, explainability).
 
 ### 3. Model deployment

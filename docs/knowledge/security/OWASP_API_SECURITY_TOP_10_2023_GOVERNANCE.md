@@ -35,7 +35,7 @@ Applies to every REST, GraphQL, gRPC, and event-driven API produced by the studi
 - Threat models can miss authorisation issues that require runtime monitoring to detect.
 
 ## Scope note
-This article is part of the security leaf. Cross-reference: MITRE_D3FEND_DETECTION_COUNTERMEASURE_GOVERNANCE.md, OWASP_API_SECURITY_TOP_10_2023_GOVERNANCE.md, ISO_IEC_27402_2023_IOT_SECURITY.md.
+This article is part of the security leaf. Cross-reference: MITRE_D3FEND_DETECTION_COUNTERMEASURE_GOVERNANCE.md, OWASP_API_SECURITY_TOP_10_2023_GOVERNANCE.md, ISO_IEC_27400_2022_IOT_SECURITY_PRIVACY_GOVERNANCE.md.
 
 ## Canonical sources
 - OWASP API Security Top 10 — 2023: https://owasp.org/API-Security/editions/2023/en/0x11-t10/

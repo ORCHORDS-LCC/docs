@@ -46,7 +46,7 @@ On-call engineers, security responders, workload owners, Feature Platform engine
 - [Tecton Feature Platform Version Governance](../reference/TECTON_VERSION_GOVERNANCE.md)
 - [Hopsworks Feature Store Version Governance](../reference/HOPSWORKS_FEATURE_STORE_VERSION_GOVERNANCE.md)
 - [AI Risk Tiering Practice Governance](../standards/AI_RISK_TIERING_PRACTICE_GOVERNANCE.md)
-- [ISO/IEC 27402:2024 AI Security Governance](../standards/ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
+- [ISO/IEC 27090:2026 AI Security Governance](../standards/ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md)
 - [Audit Event Coverage Review](AUDIT_EVENT_COVERAGE_REVIEW.md)
 - [Audit Storage Capacity Review](AUDIT_STORAGE_CAPACITY_REVIEW.md)
 - [Encryption Coverage Review](ENCRYPTION_COVERAGE_REVIEW.md)
