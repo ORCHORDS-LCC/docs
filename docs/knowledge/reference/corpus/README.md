@@ -34,3 +34,8 @@ Counts are operational metadata, not permanent claims. The current count table l
 ## Brand
 
 **ORCHORDS — BUILD DIFFERENT.**
+
+## Additional entries (2026-12-12)
+
+- [S.E.A.R.A.B.B.I.T — Changelog](CHANGELOG.md)
+- [Knowledge Base Overview](PROJECT.md)
