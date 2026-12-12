@@ -61,5 +61,5 @@ Training SHOULD be available in the languages in which the partner operates, wit
 
 - ATD (Association for Talent Development), "Training and Development" reference materials on training program management: https://www.td.org/
 - ISO/IEC 27001:2022, Annex A.6.3, "Information security awareness, education and training": https://www.iso.org/standard/27001
-- NIST SP 800-50 Rev. 1, "Building a Cybersecurity and Privacy Awareness Program": https://csrc.nist.gov/publications/detail/sp/800-50/rev-1/final
+- NIST SP 800-50 Rev. 1, "Building a Cybersecurity and Privacy Learning Program": https://csrc.nist.gov/pubs/sp/800/50/r1/final
 - ISACA, "Cybersecurity Fundamentals" and certification program guidance on continuing professional education: https://www.isaca.org/credentialing

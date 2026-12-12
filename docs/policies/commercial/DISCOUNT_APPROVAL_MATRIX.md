@@ -50,5 +50,5 @@ Discounting MUST NOT be applied in a manner that discriminates among similarly s
 
 ## Canonical sources
 
-- U.S. Federal Trade Commission, Antitrust Laws — https://www.ftc.gov/advice-guidance/competition-guidance/antitrust-laws
+- U.S. Federal Trade Commission, Antitrust Laws — https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws
 - OECD, Competition Assessment Toolkit — https://www.oecd.org/competition/assessment-toolkit.htm

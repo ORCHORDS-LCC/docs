@@ -62,5 +62,5 @@ The organization reserves the right to claw back paid MDF where post-activity ev
 
 - AICPA, "Revenue Recognition" guide on principal-versus-agent and accrual considerations: https://www.aicpa-cima.com/topic/reporting/revenue-recognition
 - IFRS 15, "Revenue from Contracts with Customers," on variable consideration and constraint: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
-- U.S. Federal Trade Commission, "Endorsement Guides," on substantiation of marketing claims: https://www.ftc.gov/news-events/topics/truth-advertising/endorsements
+- U.S. Federal Trade Commission, "Endorsement Guides," on substantiation of marketing claims: https://www.ftc.gov/news-events/topics/truth-advertising/advertisement-endorsements
 - ISO 9001:2015, "Quality management systems — Requirements," on documented processes and records: https://www.iso.org/standard/62085.html

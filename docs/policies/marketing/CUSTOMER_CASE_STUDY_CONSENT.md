@@ -53,4 +53,4 @@ This article applies to any marketing artefact that identifies a customer by nam
 - European Commission, "Regulation (EU) 2016/679 (GDPR), Articles 6 and 7 — Lawfulness and conditions for consent" — https://eur-lex.europa.eu/eli/reg/2016/679/oj
 - Information Commissioner's Office (UK), "Consent" — https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/consent/
 - California Office of the Attorney General, "CCPA — Notice at Collection" — https://oag.ca.gov/privacy/ccpa
-- U.S. Federal Trade Commission, "Disclosures 101 for Social Media Influencers" — https://www.ftc.gov/business-guidance/advertising-and-marketing/disclosures-influencers-marketers
+- U.S. Federal Trade Commission, "Disclosures 101 for Social Media Influencers" — https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers

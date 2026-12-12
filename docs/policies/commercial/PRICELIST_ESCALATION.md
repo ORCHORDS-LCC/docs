@@ -55,5 +55,5 @@ Escalations MUST NOT be used to discriminate among similarly situated customers 
 
 ## Canonical sources
 
-- IFRS Foundation, IFRS 15 Revenue from Contracts with Customers — https://www.ifrs.org/issued-standards/ifrs-15-revenue-from-contracts-with-customers/
+- IFRS Foundation, IFRS 15 Revenue from Contracts with Customers — https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
 - OECD, Anti-Bribery Convention — https://www.oecd.org/corruption/anti-bribery/

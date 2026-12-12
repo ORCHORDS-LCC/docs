@@ -53,6 +53,6 @@ The metric selection SHOULD also test for second-order effects. Metrics that are
 ## Canonical sources
 
 - OECD, "Guidelines on Measuring Trust." https://www.oecd.org/governance/measuring-trust.htm
-- COSO, "Enterprise Risk Management — Integrating with Strategy and Performance." https://www.coso.org/Pages/default.aspx
+- COSO, "Enterprise Risk Management — Integrating with Strategy and Performance." https://www.coso.org/enterprise-risk-management
 - McKinsey, "The Usefulness of KPIs: A Framework for Choosing the Right Metrics." https://www.mckinsey.com/capabilities/operations/our-insights
 - Harvard Business Review, "Be Careful with Your Balanced Scorecard" (general guidance on metric discipline). https://hbr.org/

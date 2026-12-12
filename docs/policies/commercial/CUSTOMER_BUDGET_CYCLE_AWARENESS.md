@@ -53,5 +53,5 @@ Public-sector customers often operate under appropriations cycles that are disti
 
 ## Canonical sources
 
-- U.S. Securities and Exchange Commission, Revenue Recognition (ASC 606) — https://www.sec.gov/oca/revenue-recognition
-- U.S. Office of Management and Budget, Circular A-11 (Planning, Budgeting, and Acquisition of Capital Assets) — https://www.whitehouse.gov/omb/information-for-congress/circulars-budget/
+- U.S. Securities and Exchange Commission, Staff Accounting Bulletin No. 116 (revenue recognition under ASC 606) — https://www.sec.gov/files/interps/account/sab116.pdf
+- U.S. Office of Management and Budget, Circular A-11 (Planning, Budgeting, and Acquisition of Capital Assets) — https://www.whitehouse.gov/omb/information-resources/guidance/circulars/

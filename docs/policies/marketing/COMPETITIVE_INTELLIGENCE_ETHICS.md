@@ -50,7 +50,7 @@ This article applies to every employee, contractor, or agent who gathers, analys
 
 ## Canonical sources
 
-- Strategic and Competitive Intelligence Professionals (SCIP), "Code of Ethics" — https://www.scip.org/page/Ethics
-- U.S. Federal Trade Commission, "Antitrust Laws" — https://www.ftc.gov/advice-guidance/competition-guidance/guide/antitrust-laws
+- Strategic Consortium of Intelligence Professionals (SCIP), "Code of Ethics" — https://scip.world/ethics/
+- U.S. Federal Trade Commission, "Antitrust Laws" — https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws
 - World Intellectual Property Organization, "Trade Secrets" — https://www.wipo.int/tradesecrets/en/
 - UK Information Commissioner's Office, "Marketing and privacy" — https://ico.org.uk/for-organisations/marketing/

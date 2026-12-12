@@ -51,7 +51,7 @@ This article applies to any marketing activity that uses personal data to select
 
 ## Canonical sources
 
-- European Data Protection Board, "Guidelines on Automated individual decision-making and Profiling (wp251rev.01)" — https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-automated-individual-decision-making-and-profiling_en
+- European Data Protection Board, "Guidelines on Automated individual decision-making and Profiling (wp251rev.01)" — https://www.edpb.europa.eu/documents/guideline/automated-decision-making-and-profiling_en
 - European Commission, "Regulation (EU) 2016/679 (GDPR)" — https://eur-lex.europa.eu/eli/reg/2016/679/oj
 - California Office of the Attorney General, "California Privacy Protection Agency — Automated Decisionmaking Regulations" — https://oag.ca.gov/privacy/ccpa
 - U.S. Federal Trade Commission, "Using Artificial Intelligence and Algorithms — Fairness and Avoiding Bias" — https://www.ftc.gov/business-guidance/small-businesses/using-artificial-intelligence

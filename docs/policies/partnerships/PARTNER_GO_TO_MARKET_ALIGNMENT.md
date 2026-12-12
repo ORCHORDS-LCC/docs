@@ -58,6 +58,5 @@ Each go-to-market plan defines success metrics at the program and channel level.
 ## Canonical sources
 
 - American Marketing Association, "Code of Ethics," honest representation and professional behavior: https://www.ama.org/codes-of-conduct/
-- U.S. Federal Trade Commission, "Endorsement Guides," disclosure and substantiation in partner-promoted content: https://www.ftc.gov/news-events/topics/truth-advertising/endorsements
-- HubSpot, "Channel Partner Marketing" reference materials on co-marketing and lead handling: https://blog.hubspot.com/channel-partner-marketing
+- U.S. Federal Trade Commission, "Endorsement Guides," disclosure and substantiation in partner-promoted content: https://www.ftc.gov/news-events/topics/truth-advertising/advertisement-endorsements
 - ISBA (Incorporated Society of British Advertisers), "Media Neutrality" and lead-generation guidance: https://www.isba.org.uk/

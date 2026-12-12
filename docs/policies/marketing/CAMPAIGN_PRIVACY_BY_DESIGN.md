@@ -49,7 +49,7 @@ This article applies to every campaign, channel, and audience that processes per
 
 ## Canonical sources
 
-- European Data Protection Board, "Guidelines 4/2019 on Article 25 — Data Protection by Design and by Default" — https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-42019-article-25-data-protection-design-and-default_en
+- European Data Protection Board, "Guidelines 4/2019 on Article 25 — Data Protection by Design and by Default" — https://www.edpb.europa.eu/documents/guidelines/guidelines-42019-on-article-25-data-protection-by-design-and-by-default_en
 - European Commission, "Regulation (EU) 2016/679 (General Data Protection Regulation)" — https://eur-lex.europa.eu/eli/reg/2016/679/oj
-- Information Commissioner's Office (UK), "Privacy by design" — https://ico.org.uk/about-the-ico/media-centre/blog-privacy-by-design-and-default-the-ico-s-25-year-journey/
+- Information Commissioner's Office (UK), "Data protection by design and by default" — https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/guide-to-accountability-and-governance/data-protection-by-design-and-by-default
 - California Office of the Attorney General, "California Consumer Privacy Act (CCPA)" — https://oag.ca.gov/privacy/ccpa

@@ -55,7 +55,7 @@ The grant program SHOULD be audited for tier compliance, approval independence, 
 
 ## Canonical sources
 
-- Consumer Financial Protection Bureau, *Consumer rights in financial disputes*, https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/consumer-financial-protection-rights/
+- Consumer Financial Protection Bureau, *Submit a complaint about a financial product or service*, https://www.consumerfinance.gov/complaint/
 - PCI Security Standards Council, *PCI DSS Quick Reference Guide*, https://www.pcisecuritystandards.org/document_library/
 - AICPA SOC 1 Reporting on an Examination of Controls at a Service Organization, https://www.aicpa.org/topic/soc
 - EU Directive 2011/83/EU on consumer rights (as amended), https://eur-lex.europa.eu/eli/dir/2011/83/oj

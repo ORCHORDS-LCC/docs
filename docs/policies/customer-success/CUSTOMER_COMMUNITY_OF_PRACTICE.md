@@ -51,5 +51,4 @@ This policy applies to any community of practice, advisory panel, user group, pe
 - ISO/IEC 29100:2011, Privacy framework: https://www.iso.org/standard/45123.html
 - OECD, Guidelines on the Protection of Privacy and Transborder Flows of Personal Data: https://www.oecd.org/digital/privacy-guidelines/
 - IETF, RFC 1855 — Netiquette Guidelines (public reference for online community conduct): https://www.rfc-editor.org/rfc/rfc1855
-- Online Community Research Network, governance resources (public summary): https://www.communities.net/
 - Customer Success Network, Customer community standards (public guidance): https://www.customersuccessnetwork.com/

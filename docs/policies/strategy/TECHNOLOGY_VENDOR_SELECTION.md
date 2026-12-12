@@ -54,5 +54,5 @@ Vendor concentration across the portfolio SHOULD also be reviewed at the cadence
 
 - OECD, "Digital Economy Outlook" (general reference for digital procurement and vendor strategy). https://www.oecd.org/digital/digital-economy-outlook.htm
 - ISO/IEC 27001:2022, "Information security management systems." https://www.iso.org/standard/27001
-- NIST, "Cybersecurity Supply Chain Risk Management Practices." https://csrc.nist.gov/publications/detail/sp/800-161/rev-2/final
+- NIST, "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations" (SP 800-161 Rev. 1, includes updates as of 11-01-2024). https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - McKinsey, "Sourcing Technology: A Total-Cost-of-Ownership Playbook." https://www.mckinsey.com/capabilities/mckinsey-digital/how-we-help-clients

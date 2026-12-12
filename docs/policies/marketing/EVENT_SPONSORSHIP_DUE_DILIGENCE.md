@@ -50,7 +50,7 @@ This article applies to any sponsorship, paid speaking slot, branded hospitality
 
 ## Canonical sources
 
-- U.S. Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising" — https://www.ftc.gov/sites/default/files/attachments/consumer-product-fairness/ftc-endorsementguides-faqs.pdf
+- U.S. Federal Trade Commission, "Guides Concerning the Use of Endorsements and Testimonials in Advertising" (16 C.F.R. part 255) — https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255
 - W3C, "Web Content Accessibility Guidelines (WCAG) 2.2" — https://www.w3.org/TR/WCAG22/
 - U.S. Department of Justice, "Americans with Disabilities Act — Accessibility of Events" — https://www.ada.gov/resources/title-iii-primer/
 - UK Bribery Act 2010 — https://www.legislation.gov.uk/ukpga/2010/23/contents

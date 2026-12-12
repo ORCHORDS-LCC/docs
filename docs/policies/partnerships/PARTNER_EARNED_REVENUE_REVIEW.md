@@ -58,6 +58,6 @@ Material variances, persistent attribution disputes, or repeated forecast misses
 ## Canonical sources
 
 - IFRS 15, "Revenue from Contracts with Customers," recognition and disclosure principles: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
-- U.S. Securities and Exchange Commission, "Revenue Recognition" guidance and Staff Accounting Bulletin Topic 13: https://www.sec.gov/accounting/staffaccountingbulletins.htm
+- U.S. Securities and Exchange Commission, "Staff Accounting Bulletins" (Topic 13 is no longer applicable after a registrant adopts ASC 606): https://www.sec.gov/rules-regulations/staff-guidance/staff-accounting-bulletins
 - AICPA, "Revenue Recognition" guide for channel and principal-versus-agent considerations: https://www.aicpa-cima.com/topic/reporting/revenue-recognition
 - ISO 9001:2015, "Quality management systems — Requirements," performance evaluation and review clauses: https://www.iso.org/standard/62085.html

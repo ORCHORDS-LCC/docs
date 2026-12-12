@@ -12,9 +12,9 @@ next-review: "2026-11-25"
 
 ## Sources
 
-- U.S. Department of the Treasury — CFIUS voluntary notice filing instructions, 31 C.F.R. part 800: https://home.treasury.gov/policy-issues/international/the-committee-on-foreign-investment-in-the-united-states-cfius/voluntary-notice-filing-instructions-part-800
+- Committee on Foreign Investment in the United States (CFIUS) — submission instructions for declarations and notices, 31 C.F.R. part 800: https://www.cfius.gov/filings/submission-instructions/
 - U.S. Department of the Treasury — CFIUS declarations FAQ: https://home.treasury.gov/faq-item/international-affairs/for-what-type-of-transactions-can-parties-submit-a-declaration
-- U.S. Department of the Treasury — CFIUS FAQs: https://home.treasury.gov/policy-issues/international/the-committee-on-foreign-investment-in-the-united-states-cfius/cfius-frequently-asked-questions
+- Committee on Foreign Investment in the United States (CFIUS) — FAQs: https://www.cfius.gov/resources/faqs/
 
 ## Purpose
 

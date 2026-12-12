@@ -52,5 +52,5 @@ This article applies to every written grant of brand-licensing rights to a third
 
 - World Intellectual Property Organization, "Trademark Licensing" — https://www.wipo.int/trademarks/en/
 - International Trademark Association, "Recordation of Trademark Licenses" — https://www.inta.org/
-- European Union Intellectual Property Office, "Trade marks — Licensing" — https://euipo.europa.eu/ohimportal/en/trade-marks
+- European Union Intellectual Property Office, "Trade marks" — https://www.euipo.europa.eu/en/trade-marks
 - U.S. Patent and Trademark Office, "Trademark Licensing" — https://www.uspto.gov/trademarks/licensing

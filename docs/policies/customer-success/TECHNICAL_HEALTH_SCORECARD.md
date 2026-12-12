@@ -52,5 +52,4 @@ This policy applies to any technical-health scorecard that aggregates signals ab
 - NIST SP 800-55 Rev. 1, Performance Measurement Guide for Information Security: https://csrc.nist.gov/pubs/sp/800/55/r1/final
 - ISO/IEC 20000-1:2018, Information technology — Service management: https://www.iso.org/standard/70636.html
 - ITIL 4 Foundation (Axelos public summary): https://www.axelos.com/certifications/itil-service-management/itil-4-foundation
-- Customer Success Network, Technical health scorecard practice (public guidance): https://www.customersuccessnetwork.com/
 - ISO/IEC 42001:2023, Information technology — Artificial intelligence management system: https://www.iso.org/standard/81230.html

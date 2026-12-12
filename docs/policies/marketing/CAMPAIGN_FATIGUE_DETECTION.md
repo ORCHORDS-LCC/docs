@@ -49,7 +49,7 @@ This article applies to paid digital media, organic social, email, in-product me
 
 ## Canonical sources
 
-- FTC, "FTC Issues Notice to Businesses: Don't Log on Empty Advertising Claims; Must Have Evidence Before Making Them" — https://www.ftc.gov/news-events/news/press-releases/2023/02/floor-claims-advertising-substantiation
-- Interactive Advertising Bureau (IAB), "Viewability, Ad Fraud, and Brand Safety Measurement Guidelines" — https://www.iab.com/guidelines/viewability-ad-fraud-brand-safety-measurement-guidelines/
+- FTC, "FTC Warns Almost 700 Marketing Companies That They Could Face Civil Penalties if They Can't Back Their Claims" — https://www.ftc.gov/news-events/news/press-releases/2023/04/ftc-warns-almost-700-marketing-companies-they-could-face-civil-penalties-if-they-cant-back-their
+- Interactive Advertising Bureau (IAB), "Standards, Guidelines and Best Practices" — https://www.iab.com/guidelines/
 - W3C, "Web Content Accessibility Guidelines (WCAG) 2.2" — https://www.w3.org/TR/WCAG22/
 - Information Commissioner's Office (UK), "Direct marketing code of practice" — https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/

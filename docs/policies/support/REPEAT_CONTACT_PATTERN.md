@@ -77,4 +77,3 @@ Repeat-contact handling MUST NOT be used to discourage customers from contacting
 - ITIL 4 Foundation, *Problem Management* practice, https://www.axelos.com/certifications/itil-service-management/itil-4-foundation
 - ISO 10002:2018, Quality management — Customer satisfaction — Guidelines for complaints handling in organizations, https://www.iso.org/standard/71580.html
 - HDI Support Center Standards, https://www.thinkhdi.com/standards
-- VOC (Voice of Customer) Institute, https://www.customerexperienceinsights.org/

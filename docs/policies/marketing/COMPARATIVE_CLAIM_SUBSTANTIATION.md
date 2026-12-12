@@ -51,6 +51,6 @@ This article applies to any marketing communication that directly or indirectly 
 ## Canonical sources
 
 - U.S. Federal Trade Commission, "FTC Advertising and Marketing Guides" — https://www.ftc.gov/business-guidance/advertising-and-marketing
-- U.S. Federal Trade Commission, "Complying with the FTC's Endorsement Guides" — https://www.ftc.gov/sites/default/files/attachments/consumer-product-fairness/ftc-endorsementguides-faqs.pdf
-- UK Competition and Markets Authority, "Comparison websites: advice for businesses and site owners" — https://www.gov.uk/government/publications/comparison-websites-advice-for-businesses-and-site-owners
+- U.S. Federal Trade Commission, "FTC's Endorsement Guides: What People Are Asking" — https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
+- UK Competition and Markets Authority, "Trader recommendation platforms: complying with consumer law" — https://www.gov.uk/government/publications/trader-recommendation-platforms-complying-with-consumer-law
 - European Commission, "Directive 2006/114/EC concerning misleading and comparative advertising" — https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0114

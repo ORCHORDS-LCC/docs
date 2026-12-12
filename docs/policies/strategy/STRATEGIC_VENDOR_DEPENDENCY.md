@@ -54,5 +54,5 @@ The review SHOULD also examine whether dependencies cluster around a small numbe
 
 - OECD, "Trade and Resilience" topic page (general reference for supply-chain resilience). https://www.oecd.org/trade/
 - ISO 28000:2007, "Supply chain security management systems." https://www.iso.org/standard/44641.html
-- NIST, "Cybersecurity Supply Chain Risk Management Practices" (general methodology reference). https://csrc.nist.gov/publications/detail/sp/800-161/rev-2/final
+- NIST, "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations" (SP 800-161 Rev. 1, includes updates as of 11-01-2024, general methodology reference). https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - McKinsey, "Managing Strategic Vendor Risk." https://www.mckinsey.com/capabilities/risk-and-resilience/how-we-help-clients/risk-management

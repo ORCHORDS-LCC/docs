@@ -55,4 +55,4 @@ Termination or non-renewal decisions SHOULD be screened for ethics signals: an a
 ## Canonical sources
 
 - U.S. Department of the Treasury, OFAC Sanctions Programs — https://ofac.treasury.gov/sanctions-programs-and-country-information
-- U.S. Federal Trade Commission, Antitrust Guidance on Refusals to Deal — https://www.ftc.gov/advice-guidance/competition-guidance/antitrust-laws
+- U.S. Federal Trade Commission, "Refusal to Deal" — https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/single-firm-conduct/refusal-deal

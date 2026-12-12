@@ -51,7 +51,7 @@ This article applies to every public statement issued in press-release form — 
 
 ## Canonical sources
 
-- U.S. Securities and Exchange Commission, "Selective Disclosure and Insider Trading" — https://www.sec.gov/Archives/edgar/data/90818/000091581303000012/rasnote.htm
+- U.S. Securities and Exchange Commission, Regulation FD — Selective Disclosure and Insider Trading (17 C.F.R. part 243) — https://www.ecfr.gov/current/title-17/chapter-II/part-243
 - U.S. Federal Trade Commission, "FTC Advertising and Marketing Guides" — https://www.ftc.gov/business-guidance/advertising-and-marketing
 - W3C, "Web Content Accessibility Guidelines (WCAG) 2.2" — https://www.w3.org/TR/WCAG22/
 - International Association of Business Communicators, "Code of Ethics" — https://www.iabc.com/about/code-of-ethics/

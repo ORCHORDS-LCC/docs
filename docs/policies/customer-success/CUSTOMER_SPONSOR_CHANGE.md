@@ -50,5 +50,4 @@ This policy applies to any change in the customer executive sponsor for an activ
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - ISO 44001:2017, Collaborative business relationship management systems — Requirements and framework: https://www.iso.org/standard/62998.html
 - OECD, Principles of Corporate Governance (public summary): https://www.oecd.org/corporate/principles-corporate-governance/
-- Customer Success Network, Executive sponsor transitions (public guidance): https://www.customersuccessnetwork.com/
 - ISO/IEC 38500:2015, Governance of IT for the organization: https://www.iso.org/standard/62816.html

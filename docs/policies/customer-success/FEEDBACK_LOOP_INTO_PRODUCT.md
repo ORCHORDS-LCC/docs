@@ -53,5 +53,4 @@ This policy applies to any signal originating from the customer-success function
 - ISO/IEC 29100:2011, Privacy framework: https://www.iso.org/standard/45123.html
 - OECD, Guidelines on the Protection of Privacy and Transborder Flows of Personal Data: https://www.oecd.org/digital/privacy-guidelines/
 - Scaled Agile, PI Planning and feedback loops (public summary): https://framework.scaledagile.com/
-- Customer Success Network, Customer feedback standards (public guidance): https://www.customersuccessnetwork.com/
 - ISO/IEC 38500:2015, Governance of IT for the organization: https://www.iso.org/standard/62816.html

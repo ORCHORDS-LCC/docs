@@ -56,7 +56,7 @@ Residency evidence, attestations, reconciliations, and change-notification recor
 
 ## Canonical sources
 
-- European Data Protection Board, "Guidelines on the Territorial Scope of the GDPR," and adequacy decisions page: https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32018-territorial-scope-gdpr_en
-- European Commission, "Standard Contractual Clauses for the transfer of personal data to third countries": https://commission.europa.eu/document/fa09cbad-dd7d-4c60-9f29-1cd772d1f70d_en
+- European Data Protection Board, "Guidelines 3/2018 on the territorial scope of the GDPR (Article 3)," and adequacy decisions page: https://www.edpb.europa.eu/documents/guideline/guidelines-32018-on-the-territorial-scope-of-the-gdpr-article-3-version-adopted_en
+- European Commission, "Standard Contractual Clauses for the transfer of personal data to third countries": https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en
 - ISO/IEC 27018:2019, "Code of practice for protection of personally identifiable information in public clouds acting as PII processors," controls on data location: https://www.iso.org/standard/76559.html
 - APEC Cross-Border Privacy Rules (CBPR) system: https://www.apec.org/Groups/Committee-on-Trade-and-Electronic-Business/Electronic-Commerce-Steering-Group/Cross-Border-Privacy-Rules-(CBPR)

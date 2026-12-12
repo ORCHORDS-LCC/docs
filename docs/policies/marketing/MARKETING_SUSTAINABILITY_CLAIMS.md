@@ -50,7 +50,7 @@ This article applies to any external marketing communication that makes a claim 
 
 ## Canonical sources
 
-- UK Competition and Markets Authority, "Green Claims Code" — https://www.gov.uk/government/publications/the-green-claims-code-making-environmental-claims
+- UK Competition and Markets Authority, "Green Claims Code" — https://www.gov.uk/government/publications/green-claims-code-making-environmental-claims
 - European Commission, "Directive (EU) 2024/825 — Empowering Consumers for the Green Transition" — https://eur-lex.europa.eu/eli/dir/2024/825/oj
 - International Organization for Standardization, "ISO 14021:2016 Environmental labels and declarations — Self-declared environmental claims" — https://www.iso.org/standard/62342.html
 - U.S. Federal Trade Commission, "Green Guides" — https://www.ftc.gov/news-events/topics/truth-advertising/green-guides

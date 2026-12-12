@@ -53,5 +53,5 @@ Renewals SHOULD be tracked as their own pipeline where the renewal decision is n
 
 ## Canonical sources
 
-- SEC, Revenue Recognition — https://www.sec.gov/oca/revenue-recognition
-- Federal Trade Commission, Antitrust Guidance — https://www.ftc.gov/industry/advertising-and-marketing/antitrust-guidance
+- SEC, Staff Accounting Bulletin No. 116 (revenue recognition under ASC 606) — https://www.sec.gov/files/interps/account/sab116.pdf
+- Federal Trade Commission, Guide to Antitrust Laws — https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws

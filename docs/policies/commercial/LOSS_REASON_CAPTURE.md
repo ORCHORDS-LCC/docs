@@ -50,5 +50,5 @@ Loss-reason capture SHOULD be used as a venue to identify losses that may be ass
 
 ## Canonical sources
 
-- U.S. Federal Trade Commission, Antitrust Guidance — https://www.ftc.gov/industry/advertising-and-marketing/antitrust-guidance
+- U.S. Federal Trade Commission, Guide to Antitrust Laws — https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws
 - OECD, Guidelines for Multinational Enterprises on Responsible Business Conduct — https://www.oecd.org/corporate/mne/

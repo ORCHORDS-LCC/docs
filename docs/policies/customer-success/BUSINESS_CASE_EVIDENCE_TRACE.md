@@ -50,5 +50,4 @@ This policy applies to any formal business case authored, sponsored, or co-autho
 - PMBOK Guide (Project Management Institute, public summary): https://www.pmi.org/pmbok-guide-standards
 - ISO 21505:2017, Project, programme and portfolio management — Context, concepts and definitions: https://www.iso.org/standard/63546.html
 - OECD, Good governance for critical infrastructure resilience: https://www.oecd.org/governance/risk-management/good-governance-for-critical-infrastructure-resilience/
-- Customer Success Network, Business case standards (public guidance): https://www.customersuccessnetwork.com/
 - ISO/IEC 27002:2022, Information security, cybersecurity and privacy protection — Information security controls: https://www.iso.org/standard/75652.html

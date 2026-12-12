@@ -56,5 +56,4 @@ This policy applies whenever an outcome metric tracked in the success plan or va
 - ITIL 4 Foundation (Axelos public summary): https://www.axelos.com/certifications/itil-service-management/itil-4-foundation
 - ISO/IEC 20000-1:2018, Information technology — Service management: https://www.iso.org/standard/70636.html
 - OECD, Good governance for critical infrastructure resilience: https://www.oecd.org/governance/risk-management/good-governance-for-critical-infrastructure-resilience/
-- Customer Success Network, Outcome regression practice (public guidance): https://www.customersuccessnetwork.com/
 - ISO/IEC 27035-1:2024, Information security incident management — Part 1: Principles and process: https://www.iso.org/standard/78973.html

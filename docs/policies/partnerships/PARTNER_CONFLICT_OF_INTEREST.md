@@ -58,6 +58,6 @@ Failure by a partner or by an employee to disclose a known conflict is itself a 
 ## Canonical sources
 
 - OECD, "Guidelines on Managing Conflict of Interest in the Public Service," principles for identification, disclosure, and mitigation: https://www.oecd.org/gov/ethics/48996.pdf
-- U.S. Office of Government Ethics, "Standards of Ethical Conduct" and conflict-of-interest regulations: https://www.oge.gov/web/oge.nsf/ethics
-- Institute of Internal Auditors, "Three Lines Model," roles and responsibilities for managing conflicts: https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model/
+- U.S. Office of Government Ethics, "Standards of Ethical Conduct" and conflict-of-interest regulations: https://www.oge.gov/Web/OGE.nsf/resources_standards-of-conduct
+- Institute of Internal Auditors, "The IIA's Three Lines Model: An update of the Three Lines of Defense," roles and responsibilities for managing conflicts: https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense
 - Transparency International, "Business Principles for Countering Bribery," guidance on conflicts of interest in third-party relationships: https://www.transparency.org/en/publications/business-principles-for-countering-bribery

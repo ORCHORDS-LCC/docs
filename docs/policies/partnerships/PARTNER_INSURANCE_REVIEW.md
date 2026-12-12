@@ -58,6 +58,6 @@ A lapse in coverage, a coverage reduction, or a material change in policy terms 
 ## Canonical sources
 
 - International Risk Management Institute (IRMI), "Commercial Insurance" reference materials on policy structure and additional-insured endorsements: https://www.irmi.com/
-- U.S. Occupational Safety and Health Administration, "Workers' Compensation Insurance" guidance: https://www.osha.gov/businesses/workers-comp
+- U.S. Department of Labor, "Workers' Compensation" guidance: https://www.dol.gov/general/topic/workcomp
 - Insurance Information Institute, "Commercial Liability Insurance" and "Cyber Risk" reference materials: https://www.iii.org/
 - NAIC (National Association of Insurance Commissioners), "Insurance Buyer Resources": https://content.naic.org/cipr-topics/insurance-buyers

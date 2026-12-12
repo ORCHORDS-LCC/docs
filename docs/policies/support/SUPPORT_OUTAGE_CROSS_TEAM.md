@@ -67,7 +67,7 @@ The coordination process MUST be auditable. The incident record, the bridge log,
 
 ## Canonical sources
 
-- NIST SP 800-61 Rev. 3 (Draft), Computer Security Incident Handling Guide, https://csrc.nist.gov/publications/detail/sp/800-61/3/draft
+- NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management, https://csrc.nist.gov/pubs/sp/800/61/r3/final
 - ISO/IEC 27035-1:2023, Information technology — Information security incident management, https://www.iso.org/standard/78973.html
 - Atlassian, *Incident Handbook* (public summary), https://www.atlassian.com/incident-management/handbook
 - Google SRE Book, *Managing Incidents*, https://sre.google/sre-book/managing-incidents/

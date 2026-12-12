@@ -46,9 +46,8 @@ This policy applies to any composite indicator that combines two or more leading
 
 - ISO/IEC 27001:2022, Information security management — Requirements: https://www.iso.org/standard/27001
 - NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- NIST SP 800-161 Rev. 1, Cybersecurity Supply Chain Risk Management Practices: https://csrc.nist.gov/pubs/sp/800/161/r1/final
+- NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024), Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final
 - ISO/IEC 42001:2023, Information technology — Artificial intelligence management system: https://www.iso.org/standard/81230.html
 - OECD, Guidelines on the Protection of Privacy and Transborder Flows of Personal Data: https://www.oecd.org/digital/privacy-guidelines/
-- Customer Success Network, Churn and retention research (public guidance): https://www.customersuccessnetwork.com/
 - GainGrowRetain, Churn early-warning methodology (public guidance): https://www.gaingrowretain.com/
 - ISO/IEC 5259-4:2024, Data quality — Part 4: Data quality process framework: https://www.iso.org/standard/81090.html

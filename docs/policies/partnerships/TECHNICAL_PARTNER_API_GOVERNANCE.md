@@ -64,5 +64,5 @@ The organization SHOULD maintain a partner-facing developer portal that provides
 - IETF, RFC 8594, "The Sunset DNS RR Type," and the broader RFC series on URI versioning and deprecation: https://www.rfc-editor.org/rfc/rfc8594.html
 - IETF, RFC 6749, "The OAuth 2.0 Authorization Framework," for authentication of partner-facing APIs: https://www.rfc-editor.org/rfc/rfc6749
 - IETF, RFC 9457, "Problem Details for HTTP APIs," on consistent error reporting: https://www.rfc-editor.org/rfc/rfc9457.html
-- OWASP API Security Top 10, current edition, on threats and mitigations for partner-facing APIs: https://owasp.org/API-Security/editions/
+- OWASP API Security Top 10 (2023 edition), on threats and mitigations for partner-facing APIs: https://api-security.owasp.org/editions/2023/en/0x11-t10/
 - NIST SP 800-204, "Security Strategies for Microservices-based Application Systems," on API security patterns: https://csrc.nist.gov/publications/detail/sp/800-204/final

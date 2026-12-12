@@ -50,5 +50,5 @@ Renewal pricing MUST NOT be coordinated with competitors. Communication of prici
 
 ## Canonical sources
 
-- IFRS Foundation, IFRS 15 Revenue from Contracts with Customers — https://www.ifrs.org/issued-standards/ifrs-15-revenue-from-contracts-with-customers/
+- IFRS Foundation, IFRS 15 Revenue from Contracts with Customers — https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
 - U.S. Department of Justice, Sherman Act — https://www.justice.gov/atr/antitrust-division

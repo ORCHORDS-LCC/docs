@@ -53,7 +53,7 @@ Support agents MUST direct customers to the authoritative incident notice rather
 
 ## Canonical sources
 
-- NIST SP 800-61 Rev. 3 (Draft), Computer Security Incident Handling Guide, https://csrc.nist.gov/publications/detail/sp/800-61/3/draft
+- NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management, https://csrc.nist.gov/pubs/sp/800/61/r3/final
 - ISO/IEC 27035-1:2023, Information technology — Information security incident management, https://www.iso.org/standard/78973.html
-- UK NCSC, *Incident management*, https://www.ncsc.gov.uk/section/about-this-website/incident-management
+- UK NCSC, *Incident management*, https://www.ncsc.gov.uk/collection/incident-management
 - Web Content Accessibility Guidelines (WCAG) 2.2 emergency-communication guidance, https://www.w3.org/TR/WCAG22/

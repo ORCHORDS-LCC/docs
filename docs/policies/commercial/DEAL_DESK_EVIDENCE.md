@@ -49,5 +49,5 @@ Deal-desk evidence SHOULD be compatible with revenue-recognition requirements (I
 
 ## Canonical sources
 
-- IFRS Foundation, IFRS 15 Revenue from Contracts with Customers — https://www.ifrs.org/issued-standards/ifrs-15-revenue-from-contracts-with-customers/
+- IFRS Foundation, IFRS 15 Revenue from Contracts with Customers — https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/
 - U.S. Department of Justice, FCPA Resource Guide — https://www.justice.gov/criminal/corporate-resource-managers/fcpa-resource-guide
