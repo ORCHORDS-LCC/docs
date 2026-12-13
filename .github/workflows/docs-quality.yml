@@ -12,11 +12,11 @@ permissions:
 jobs:
   validate:
     # GitHub-hosted runners only. The matrix used to carry a second leg for a
-    # self-hosted runner (labels: self-hosted, macOS, ARM64, docs), but no
-    # runner with those labels was available to this repository: that job
-    # never started and held the whole run open (run 49002725761, queued
-    # 23m; earlier runs cancelled) while the hosted leg completed every step
-    # (same run).
+    # runner of our own, but no runner was available to this repository: that
+    # job never started and held the whole run open (queued for over twenty
+    # minutes; earlier runs cancelled) while the hosted leg completed every
+    # step. The organisation has no runner of its own any more, so the leg is
+    # gone and the job runs on the hosted runner alone.
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
