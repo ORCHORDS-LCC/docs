@@ -13,7 +13,7 @@ This card governs the adoption of NIST Special Publication 800-184, *Guide for C
 - ISO/IEC 27035-1:2023 — *Information security incident management — Principles and processes*.
 - ISO/IEC 27035-2:2023 — *Guidelines to plan and prepare for incident response*.
 - ISO/IEC 27031:2011 — *Guidelines for ICT readiness for business continuity*.
-- ISO/IEC 22301:2019 — Security and resilience — Business continuity management systems.
+- ISO 22301:2019 — Security and resilience — Business continuity management systems.
 
 ## 3. Terms and definitions
 

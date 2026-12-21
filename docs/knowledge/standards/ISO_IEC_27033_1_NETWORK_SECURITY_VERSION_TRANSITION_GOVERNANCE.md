@@ -19,7 +19,7 @@ next-review: "2027-03-03"
 
 ## Profile
 
-ISO/IEC 27033-1 is the overview and concepts document of the ISO/IEC 27033 family, providing network security guidance applicable to organizations using networking technology. It identifies network security risks, defines a network security framework, and references the more detailed controls in ISO/IEC 27033-2 through ISO/IEC 27033-7. The series replaces and broadens ISO/IEC 17945 (later withdrawn) and aligns with ISO/IEC 27001 Annex A controls.
+ISO/IEC 27033-1 is the overview and concepts document of the ISO/IEC 27033 family, providing network security guidance applicable to organizations using networking technology. It identifies network security risks, defines a network security framework, and references the more detailed controls in ISO/IEC 27033-2 through ISO/IEC 27033-7. The series replaces and broadens ISO 17945 (later withdrawn) and aligns with ISO/IEC 27001 Annex A controls.
 
 The series is intended for architects, designers, implementers, and operators of networks who need a structured approach to network security.
 

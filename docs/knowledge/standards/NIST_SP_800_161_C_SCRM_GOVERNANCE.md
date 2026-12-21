@@ -17,7 +17,7 @@ This card governs how `orchords-docs` evaluates Cybersecurity Supply Chain Risk 
 
 ## Status correction
 
-An earlier revision of this card described "NIST SP 800-161 Rev. 2 (May 2024)". NIST has not published SP 800-161 Rev. 2. The current publication is NIST SP 800-161r1-upd1, *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations* (May 2022, including updates as of 11-01-2024); NIST withdrew the original May 2022 version on 1 November 2024 and reissued it with those updates.
+An earlier revision of this card described "NIST SP 800-161 Rev. 1 (May 2024)". NIST has not published SP 800-161 Rev. 2. The current publication is NIST SP 800-161 Rev. 11-upd1, *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations* (May 2022, including updates as of 11-01-2024); NIST withdrew the original May 2022 version on 1 November 2024 and reissued it with those updates.
 
 Two structural claims that the earlier revision attributed to Rev. 2 do not appear in the publication and have been removed: a four-domain C-SCRM model, and a supplier-tier model. The earlier revision also listed six "SC" categories as NIST CSF 2.0 supply-chain categories; CSF 2.0 defines one, GV.SC. Corrected on 2026-12-12.
 

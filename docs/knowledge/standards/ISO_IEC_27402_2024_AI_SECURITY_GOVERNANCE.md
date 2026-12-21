@@ -17,7 +17,7 @@ The file name of this card retains `27402` and `2024` so that existing cross-ref
 
 The AI cybersecurity standard is ISO/IEC 27090:2026, *Cybersecurity — Artificial intelligence (AI) — Addressing security threats and compromises to AI systems* (first edition, 2026-10, catalogue ID 56581): https://www.iso.org/standard/27090.
 
-Earlier revisions of this card attributed a clause structure (Clauses 5 to 10), an asset enumeration, a threat-category enumeration, and a control set (A.5.1, A.6.1, A.6.2, A.7.1 to A.7.14) to "ISO/IEC 27402:2024". No such edition exists, and none of those identifiers could be traced to a published ISO document. They were removed rather than re-attributed to another standard. Corrected on 2026-12-12.
+Earlier revisions of this card attributed a clause structure (Clauses 5 to 10), an asset enumeration, a threat-category enumeration, and a control set (A.5.1, A.6.1, A.6.2, A.7.1 to A.7.14) to "ISO/IEC 27402:2023". No such edition exists, and none of those identifiers could be traced to a published ISO document. They were removed rather than re-attributed to another standard. Corrected on 2026-12-12.
 
 ## Scope
 

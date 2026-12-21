@@ -50,14 +50,14 @@ Common defects include unmeasured quality characteristics, quality gates that ar
 
 - ISO/IEC 25010 defines a model, not specific metrics.
 - Some characteristics (for example, usability) are difficult to measure objectively.
-- The model is product-focused; it does not directly cover process quality (use ISO/IEC 33000 for process quality).
+- The model is product-focused; it does not directly cover process quality (use the ISO/IEC 330xx family (e.g. ISO/IEC 33001) for process quality).
 - The standard is not a certifiable management system standard.
 
 ## Canonical sources
 
 - ISO/IEC 25010:2011, Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models, first edition.
 - ISO/IEC 25023, Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Measurement of system and software product quality.
-- ISO/IEC 33000 family, process quality standards.
+- ISO/IEC 330xx family, process quality standards.
 
 ## Scope note
 

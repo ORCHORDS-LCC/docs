@@ -70,7 +70,7 @@ Common defects include absent governance committee, IT strategy misalignment, an
 
 - ISO/IEC 38500:2015, Information technology — Governance of IT for the organization, second edition.
 - ISO/IEC 38501 (under development).
-- ISO/IEC 38502 (under development).
+- ISO/IEC TR 38502 (under development).
 
 ## Scope note
 

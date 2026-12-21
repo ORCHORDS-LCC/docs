@@ -51,7 +51,7 @@ This article is part of the standards leaf. Cross-reference: `ISO_IEC_29134_PRIV
 ## Canonical sources
 
 - ISO/IEC 29134 — Information technology — Security techniques — Guidelines for privacy impact assessment: https://www.iso.org/obp/ui/#iso:std:iso-iec:29134:ed-1:en
-- ISO/IEC 29134:2011 — Guidelines for privacy impact assessment (first edition): https://www.iso.org/obp/ui/#iso:std:iso-iec:29134:ed-1:en
+- ISO/IEC 29134:2017 — Guidelines for privacy impact assessment (first edition): https://www.iso.org/obp/ui/#iso:std:iso-iec:29134:ed-1:en
 - ISO/IEC 27701:2019 — Privacy information management: https://www.iso.org/standard/71670.html
 - ISO/IEC 29151:2017 — Code of practice for PII protection: https://www.iso.org/obp/ui/#iso:std:iso-iec:29151:ed-1
 - NIST Privacy Framework v1.0: https://www.nist.gov/privacy-framework

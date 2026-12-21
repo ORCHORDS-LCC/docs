@@ -10,7 +10,7 @@ This card governs OrchordsAI adoption of ISO/IEC 27050-1:2019 (Information techn
 - ISO/IEC 27050-2:2018 — Electronic discovery — Part 2: Guidance for governance and management of electronic discovery.
 - ISO/IEC 27050-3:2020 — Electronic discovery — Part 3: Code of practice for electronic discovery.
 - ISO/IEC 27001:2022 and ISO/IEC 27002:2022 (cross-reference for information security controls supporting e-Discovery).
-- ISO/IEC 15489-1:2016 (records management) and ISO 14641:2018 (electronic archiving) where e-Discovery overlaps with archival retention.
+- ISO 15489-1:2016 (records management) and ISO 14641:2018 (electronic archiving) where e-Discovery overlaps with archival retention.
 
 ## 3. Terms and definitions
 

@@ -13,7 +13,7 @@ source: "NIST SP 800-63-3 (June 2017, errata 2020); https://pages.nist.gov/800-6
 
 ## Purpose
 
-NIST Special Publication 800-63-3, *Digital Identity Guidelines* (June 2017, with errata 2020 and subsequent supplemental publications), is the foundational reference for digital identity in the US federal government and is widely adopted by industry. The publication defines Identity Assurance Levels (IAL), Authenticator Assurance Levels (AAL), and Federation Assurance Levels (FAL). Profiles that govern digital identity should reference SP 800-63-3 by version and bind it to ISO/IEC 29115, ISO/IEC 24760, ISO/IEC 29003, and the regulator-specific KYC requirements.
+NIST Special Publication 800-63-3, *Digital Identity Guidelines* (June 2017, with errata 2020 and subsequent supplemental publications), is the foundational reference for digital identity in the US federal government and is widely adopted by industry. The publication defines Identity Assurance Levels (IAL), Authenticator Assurance Levels (AAL), and Federation Assurance Levels (FAL). Profiles that govern digital identity should reference SP 800-63-3 by version and bind it to ISO/IEC 29115, ISO/IEC 24760, ISO/IEC TS 29003, and the regulator-specific KYC requirements.
 
 ## Current context and source status
 
@@ -46,7 +46,7 @@ Common defects include missing IAL/AAL/FAL mapping, ad-hoc federation trust, and
 ## Companion documents
 
 - [ISO/IEC 24760-1 Identity Framework Version Transition Governance](ISO_IEC_24760_1_IDENTITY_FRAMEWORK_VERSION_TRANSITION_GOVERNANCE.md)
-- [ISO/IEC 29003 Identity Proofing Governance](ISO_IEC_29003_IDENTITY_PROOFING_GOVERNANCE.md)
+- [ISO/IEC TS 29003 Identity Proofing Governance](ISO_IEC_29003_IDENTITY_PROOFING_GOVERNANCE.md)
 - [ISO/IEC 29115 Entity Authentication Assurance Governance](ISO_IEC_29115_ENTITY_AUTH_ASSURANCE_GOVERNANCE.md)
 - [NIST SP 800-63-3 Digital Identity Governance](NIST_SP_800_63_3_DIGITAL_IDENTITY_GOVERNANCE.md)
 - IETF OAuth 2.1 Authorization Framework

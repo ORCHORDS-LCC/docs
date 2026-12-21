@@ -32,3 +32,9 @@ jobs:
         run: |
           python .github/scripts/check_docs.py
           python .github/scripts/check_public_neutrality.py
+
+      - name: Test standards citation gate
+        run: python .github/scripts/test_check_standards_citations.py
+
+      - name: Validate standards citations
+        run: python .github/scripts/check_standards_citations.py

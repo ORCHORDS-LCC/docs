@@ -1,12 +1,12 @@
-# ISO/IEC 27031:2023 ICT Readiness for Business Continuity Governance
+# ISO/IEC 27031:2025 ICT Readiness for Business Continuity Governance
 
 ## 1. Scope
 
-This card governs ORCHORDS adoption of ISO/IEC 27031:2023 ("Information and Communication Technology Readiness for Business Continuity") as the framework for ICT continuity planning across cloud-resident services, on-prem data centres, and SaaS dependencies.
+This card governs ORCHORDS adoption of ISO/IEC 27031:2025 ("Information and Communication Technology Readiness for Business Continuity") as the framework for ICT continuity planning across cloud-resident services, on-prem data centres, and SaaS dependencies.
 
 ## 2. Normative references
 
-- ISO/IEC 27031:2023 (3rd edition).
+- ISO/IEC 27031:2025 (3rd edition).
 - ISO 22301:2019 (Business Continuity Management Systems).
 - NIST SP 800-34 Rev. 1 (Contingency Planning Guide).
 - ORCHORDS Business Continuity Policy (internal).
@@ -37,7 +37,7 @@ This card governs ORCHORDS adoption of ISO/IEC 27031:2023 ("Information and Comm
 | Tier 3 | ≤ 4 hours | ≤ 1 hour | Internal tools |
 | Tier 4 | ≤ 24 hours | ≤ 4 hours | Reporting, batch jobs |
 
-## 6. Key clauses (27031:2023)
+## 6. Key clauses (27031:2025)
 
 - **Clause 6**: Planning — strategy, scope, and resource planning.
 - **Clause 7**: Implementation — programmes, projects, controls.
