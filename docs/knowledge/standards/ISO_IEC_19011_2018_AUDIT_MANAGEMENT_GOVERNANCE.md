@@ -1,12 +1,12 @@
-# ISO/IEC 19011:2018 Audit Management Systems Guidance Governance
+# ISO 19011:2018 Audit Management Systems Guidance Governance
 
 ## Purpose
 
-ISO/IEC 19011:2018 provides guidance on auditing management systems, including planning, conducting, reporting, and following up audits. Governance ensures that ORCHORDS audit programs follow a documented risk-based plan, that auditors meet competence requirements, and that audit results drive management system improvement.
+ISO 19011:2018 provides guidance on auditing management systems, including planning, conducting, reporting, and following up audits. Governance ensures that ORCHORDS audit programs follow a documented risk-based plan, that auditors meet competence requirements, and that audit results drive management system improvement.
 
 ## Current context and source status
 
-ISO/IEC 19011:2018 (Edition 3) is the current edition and supersedes ISO 19011:2011. The 2018 edition expands the guidance to cover risk-based auditing, leadership, and the audit programme. Verify the current edition before relying on a specific clause.
+ISO 19011:2018 (Edition 3) is the current edition and supersedes ISO 19011:2011. The 2018 edition expands the guidance to cover risk-based auditing, leadership, and the audit programme. Verify the current edition before relying on a specific clause.
 
 ## Governance workflow and controls
 

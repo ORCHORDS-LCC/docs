@@ -6,7 +6,7 @@ ISO/IEC 29151:2017 establishes control objectives and controls for the protectio
 
 ## Current context and source status
 
-ISO/IEC 29151:2017 was published as a re-approval of ISO/IEC 29151:2013, retaining the same control objectives. The standard is a code of practice. ISO/IEC 29151 should be applied alongside ISO/IEC 27002 and ISO/IEC 27018 (for cloud PII processing). Validate the current ISO/IEC 29151 status before treating any control objective as a current requirement.
+ISO/IEC 29151:2017 was published as a re-approval of ISO/IEC 29151:2017, retaining the same control objectives. The standard is a code of practice. ISO/IEC 29151 should be applied alongside ISO/IEC 27002 and ISO/IEC 27018 (for cloud PII processing). Validate the current ISO/IEC 29151 status before treating any control objective as a current requirement.
 
 ## Governance workflow and controls
 

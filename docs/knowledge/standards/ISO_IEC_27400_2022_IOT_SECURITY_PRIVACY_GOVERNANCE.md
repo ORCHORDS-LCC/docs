@@ -13,7 +13,7 @@ source: "ISO/IEC 27400:2022 (Cybersecurity — IoT security and privacy — Guid
 
 ## Status correction
 
-Earlier revisions of this card cited ISO/IEC 27402:2024 as the companion baseline-controls standard, described it as "formerly ISO/IEC 27402 PDTS, ISO/IEC TS 27402", and referred to a 2024 amendment of ISO/IEC 27400:2022. None of those exist. ISO/IEC 27402:2023 is *Cybersecurity — IoT security and privacy — Device baseline requirements* (first edition, 2023-11, catalogue ID 80136), and ISO/IEC 27400:2022 remains the first and current edition.
+Earlier revisions of this card cited ISO/IEC 27402:2023 as the companion baseline-controls standard, described it as "formerly ISO/IEC 27402 PDTS, ISO/IEC TS 27402", and referred to a 2024 amendment of ISO/IEC 27400:2022. None of those exist. ISO/IEC 27402:2023 is *Cybersecurity — IoT security and privacy — Device baseline requirements* (first edition, 2023-11, catalogue ID 80136), and ISO/IEC 27400:2022 remains the first and current edition.
 
 The clause list in earlier revisions did not match the published structure of ISO/IEC 27400:2022, and the comparison table asserted control-level requirements of ISO/IEC 27402 that could not be verified against the published text. Both are corrected below. Corrected on 2026-12-12.
 
@@ -24,7 +24,7 @@ This card governs how the knowledge base references ISO/IEC 27400:2022 — the I
 ## Canonical Reference
 
 - ISO/IEC 27400:2022, *Cybersecurity — IoT security and privacy — Guidelines*, first edition, 2022-06.
-- Companion: ISO/IEC 27402:2023 (device baseline requirements), ISO/IEC 30141:2018 (IoT reference architecture), ISO/IEC 27001:2022, ISO/IEC 27002:2022, ISO/IEC 27018:2019, ISO/IEC 29184 (privacy notices), ISO/IEC 27570 (PII de-identification techniques).
+- Companion: ISO/IEC 27402:2023 (device baseline requirements), ISO/IEC 30141:2018 (IoT reference architecture), ISO/IEC 27001:2022, ISO/IEC 27002:2022, ISO/IEC 27018:2019, ISO/IEC 29184 (privacy notices), ISO/IEC TS 27570 (PII de-identification techniques).
 - Regional: NIST IR 8259A (US IoT baseline), ETSI EN 303 645 (Europe), GB/T 36951 (China).
 
 ## Core clauses

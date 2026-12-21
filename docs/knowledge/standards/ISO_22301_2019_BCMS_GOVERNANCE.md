@@ -10,7 +10,7 @@ This card governs the establishment, operation, and continual improvement of a B
 - ISO 22300:2021 (Security and resilience — Vocabulary).
 - ISO/TS 22317:2021 (Guidelines for business impact analysis).
 - ISO/TS 22318 (Supply chain continuity).
-- ISO/IEC 27001:2022 and ISO/IEC 27031:2023.
+- ISO/IEC 27001:2022 and ISO/IEC 27031:2025.
 
 ## 3. Leadership and context
 

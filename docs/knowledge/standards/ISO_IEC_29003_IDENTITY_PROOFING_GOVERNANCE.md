@@ -1,23 +1,23 @@
 ---
-title: "ISO/IEC 29003 Identity Proofing Governance"
+title: "ISO/IEC TS 29003 Identity Proofing Governance"
 owner: "Standards Documentation"
 status: "approved"
 classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "ISO/IEC 29003:2018; https://www.iso.org/standard/67481.html"
+source: "ISO/IEC TS 29003:2018; https://www.iso.org/standard/67481.html"
 ---
 
-# ISO/IEC 29003 Identity Proofing Governance
+# ISO/IEC TS 29003 Identity Proofing Governance
 
 ## Purpose
 
-ISO/IEC 29003:2018, *Information technology — Security techniques — Identity proofing*, defines requirements for the registration and identity-proofing of a natural person. The publication provides a foundation for identity assurance and is one of the supporting standards for NIST SP 800-63-A (Identity Assurance Level definitions). Profiles that govern identity proofing for customer onboarding, employee onboarding, or remote identity verification should reference ISO/IEC 29003 and bind it to NIST SP 800-63, ISO/IEC 29115, ISO/IEC 24760, and the regulator-specific KYC requirements.
+ISO/IEC TS 29003:2018, *Information technology — Security techniques — Identity proofing*, defines requirements for the registration and identity-proofing of a natural person. The publication provides a foundation for identity assurance and is one of the supporting standards for NIST SP 800-63-A (Identity Assurance Level definitions). Profiles that govern identity proofing for customer onboarding, employee onboarding, or remote identity verification should reference ISO/IEC TS 29003 and bind it to NIST SP 800-63, ISO/IEC 29115, ISO/IEC 24760, and the regulator-specific KYC requirements.
 
 ## Current context and source status
 
-ISO/IEC 29003:2018 was published in March 2018 and remains the current edition as of September 2026. Profiles should call out the 2018 publication date and identify the companion standards. NIST SP 800-63-3 (the current NIST identity assurance standard) and the SP 800-63-4 draft should be referenced as the assurance-level mapping.
+ISO/IEC TS 29003:2018 was published in March 2018 and remains the current edition as of September 2026. Profiles should call out the 2018 publication date and identify the companion standards. NIST SP 800-63-3 (the current NIST identity assurance standard) and the SP 800-63-4 draft should be referenced as the assurance-level mapping.
 
 ## Governance workflow and controls
 
@@ -31,13 +31,13 @@ ISO/IEC 29003:2018 was published in March 2018 and remains the current edition a
 
 ## Validation and evidence
 
-- Identity-proofing policy aligned with ISO/IEC 29003, NIST SP 800-63-A, and the applicable KYC framework.
+- Identity-proofing policy aligned with ISO/IEC TS 29003, NIST SP 800-63-A, and the applicable KYC framework.
 - Records of enrolment, evidence validation, and verification for representative applicants.
 - Authoritative-source integration (for example government identity documents, KYC data providers) with documented data-handling rules.
 - Lifecycle-event records (issuance, re-issuance, suspension, revocation).
 - Periodic competency assessment for identity-proofing operators.
 
-Evidence that omits the assurance-level mapping, the evidence-validation records, or the lifecycle-event records does not establish ISO/IEC 29003 conformance.
+Evidence that omits the assurance-level mapping, the evidence-validation records, or the lifecycle-event records does not establish ISO/IEC TS 29003 conformance.
 
 ## Failure correction
 

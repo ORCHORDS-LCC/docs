@@ -1,29 +1,29 @@
 ---
-title: ISO/IEC 22301:2019 Business Continuity Management System Governance
+title: ISO 22301:2019 Business Continuity Management System Governance
 owner: Knowledge Engineering
 status: approved
 classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/IEC 22301:2019 (October 2019) — Security and resilience — Business continuity management systems — Requirements; https://www.iso.org/standard/75106.html
+source: ISO 22301:2019 (October 2019) — Security and resilience — Business continuity management systems — Requirements; https://www.iso.org/standard/75106.html
 ---
 
-# ISO/IEC 22301:2019 Business Continuity Management System Governance
+# ISO 22301:2019 Business Continuity Management System Governance
 
 ## Scope
 
-This card governs how `orchords-docs` evaluates business continuity management against ISO/IEC 22301:2019. It is the reference input for any KB card that touches BCMS, business impact analysis, or recovery planning.
+This card governs how `orchords-docs` evaluates business continuity management against ISO 22301:2019. It is the reference input for any KB card that touches BCMS, business impact analysis, or recovery planning.
 
 ## Why this card exists
 
-ISO/IEC 22301:2019 (October 2019) supersedes 2012 with clarified lifecycle phases and PDCA structure. Without an explicit card, the KB cites 22301:2012 BCMS practices that no longer match 22301:2019 clauses.
+ISO 22301:2019 (October 2019) supersedes 2012 with clarified lifecycle phases and PDCA structure. Without an explicit card, the KB cites 22301:2012 BCMS practices that no longer match 22301:2019 clauses.
 
 ## Document set
 
-- **ISO/IEC 22301:2019** (October 2019) — BCMS requirements.
-- **ISO/IEC 22313:2020** — BCMS guidance.
-- **ISO 22317:2021** — BIA guidance.
+- **ISO 22301:2019** (October 2019) — BCMS requirements.
+- **ISO 22313:2020** — BCMS guidance.
+- **ISO/TS 22317:2021** — BIA guidance.
 
 References: `https://www.iso.org/standard/75106.html`.
 
@@ -77,6 +77,6 @@ Every 180 days:
 
 ## Sources
 
-- ISO/IEC 22301:2019: `https://www.iso.org/standard/75106.html`
+- ISO 22301:2019: `https://www.iso.org/standard/75106.html`
 - ISO 22313:2020: `https://www.iso.org/standard/75107.html`
 - ISO/TS 22317:2021: `https://www.iso.org/standard/79000.html`

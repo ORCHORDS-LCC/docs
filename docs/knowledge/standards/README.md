@@ -155,9 +155,9 @@ This family contains internal documentation conventions and guidance mapped to e
 
 - [NIST SP 800-218 Secure Software Development Framework Governance](NIST_SP_800_218_SSDF_GOVERNANCE.md)
 - [ISO/IEC 27035-1:2023 Incident Management Governance](ISO_IEC_27035_1_2023_INCIDENT_MANAGEMENT_GOVERNANCE.md)
-- [ISO/IEC 31000:2018 Risk Management Governance](ISO_IEC_31000_2018_RISK_MANAGEMENT_GOVERNANCE.md)
+- [ISO 31000:2018 Risk Management Governance](ISO_IEC_31000_2018_RISK_MANAGEMENT_GOVERNANCE.md)
 - [NIST SP 800-161 Rev. 1 Cyber Supply Chain Risk Management Governance](NIST_SP_800_161_R2_CYBER_SCRM_GOVERNANCE.md)
-- [ISO/IEC 19011:2018 Audit Management Systems Guidance Governance](ISO_IEC_19011_2018_AUDIT_MANAGEMENT_GOVERNANCE.md)
+- [ISO 19011:2018 Audit Management Systems Guidance Governance](ISO_IEC_19011_2018_AUDIT_MANAGEMENT_GOVERNANCE.md)
 - [NIST SP 800-37 Rev. 3 Risk Management Framework Governance](NIST_SP_800_37_R3_RMF_GOVERNANCE.md)
 - [NIST SP 800-30 Rev. 1 Risk Assessment Governance](NIST_SP_800_30_R1_RISK_ASSESSMENT_GOVERNANCE.md)
 - [NIST SP 800-63-3 Digital Identity Guidelines Governance](NIST_SP_800_63_3_DIGITAL_IDENTITY_GOVERNANCE.md)
@@ -257,7 +257,7 @@ This family contains internal documentation conventions and guidance mapped to e
 ## 2026-09-05 NIST SP 800-57 key management, ISO 22301 BCMS, and NIST SP 800-63C federation governance cards (Batch 92)
 
 - [NIST SP 800-57 Key Management Governance](NIST_SP_800_57_KEY_MANAGEMENT_GOVERNANCE.md)
-- [ISO/IEC 22301:2019 Business Continuity Management System Governance](ISO_IEC_22301_BUSINESS_CONTINUITY_GOVERNANCE.md)
+- [ISO 22301:2019 Business Continuity Management System Governance](ISO_IEC_22301_BUSINESS_CONTINUITY_GOVERNANCE.md)
 - [NIST SP 800-63C Federation and Assertions Governance](NIST_SP_800_63C_FEDERATION_GOVERNANCE.md)
 
 ## 2026-09-05 ISO/IEC 27017:2026 cloud security, ISO/IEC 27018:2025 PII in cloud, and NIST SP 800-92 log management governance cards (Batch 93)
@@ -308,10 +308,10 @@ This family contains internal documentation conventions and guidance mapped to e
 - [ISO/IEC 27032:2023 Cybersecurity — Internet Security Guidelines Governance](ISO_IEC_27032_2023_CYBER_GUIDANCE_GOVERNANCE.md)
 - [ISO/IEC 27034-1:2024 Application Security Governance](ISO_IEC_27034_1_2024_APP_SECURITY_GOVERNANCE.md)
 
-## 2026-09-07 NIST IR 8286 cyber-ERM, ISO/IEC 27031:2023 ICT readiness, and CIS Critical Security Controls v8 governance cards (Batch 102)
+## 2026-09-07 NIST IR 8286 cyber-ERM, ISO/IEC 27031:2025 ICT readiness, and CIS Critical Security Controls v8 governance cards (Batch 102)
 
 - [NIST IR 8286 Integrating Cybersecurity & Enterprise Risk Management Governance](NIST_IR_8286_ERM_CYBER_GOVERNANCE.md)
-- [ISO/IEC 27031:2023 ICT Readiness for Business Continuity Governance](ISO_IEC_27031_2023_ICT_READINESS_GOVERNANCE.md)
+- [ISO/IEC 27031:2025 ICT Readiness for Business Continuity Governance](ISO_IEC_27031_2023_ICT_READINESS_GOVERNANCE.md)
 - [CIS Critical Security Controls v8 Governance](CIS_CSC_V8_GOVERNANCE.md)
 
 ## 2026-09-08 ISO/IEC 27035-3 incident response operations, NIST IR 8259A IoT device baseline, and ISO 22301:2019 BCMS governance cards (Batch 103)
@@ -344,11 +344,11 @@ This family contains internal documentation conventions and guidance mapped to e
 - [ISO/IEC 27046:2016 — Big Data Security and Privacy Implementation Guidelines Governance](ISO_IEC_27046_2016_BIG_DATA_SECURITY_IMPLEMENTATION_GOVERNANCE.md)
 - [NIST SP 800-181 Rev. 1 — NICE Workforce Framework for Cybersecurity Governance](NIST_SP_800_181_R1_NICE_FRAMEWORK_GOVERNANCE.md)
 
-## 2026-09-08 ISO/IEC 27011:2016 telecom ISMS, ISO/IEC 27019:2017 energy utility ISMS, and ISO/IEC 27026 IoT and 5G network security governance cards (Batch 108)
+## 2026-09-08 ISO/IEC 27011:2016 telecom ISMS, ISO/IEC 27019:2017 energy utility ISMS, and ISO 27026 IoT and 5G network security governance cards (Batch 108)
 
 - [ISO/IEC 27011:2016 — Information Security Controls for Telecommunications Governance](ISO_IEC_27011_2016_TELECOM_ISMS_GOVERNANCE.md)
 - [ISO/IEC 27019:2017 — Information Security Controls for the Energy Utility Industry Governance](ISO_IEC_27019_2017_ENERGY_ISMS_GOVERNANCE.md)
-- [ISO/IEC 27026 — IoT and 5G Network Security Guideline Governance](ISO_IEC_27026_IOT_5G_SECURITY_GOVERNANCE.md)
+- [ISO 27026 — IoT and 5G Network Security Guideline Governance](ISO_IEC_27026_IOT_5G_SECURITY_GOVERNANCE.md)
 
 ## 2026-09-08 NIST SP 800-188 trustworthy email, NIST SP 800-189 immutable storage, and NIST SP 800-53 Rev. 5.2 control catalog governance cards (Batch 109)
 

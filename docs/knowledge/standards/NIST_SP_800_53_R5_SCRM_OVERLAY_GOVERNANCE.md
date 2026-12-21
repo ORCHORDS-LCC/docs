@@ -6,7 +6,7 @@ NIST SP 800-53 Revision 5 (September 2020, including updates through Rev 5.1.1) 
 
 ## Current context and source status
 
-SP 800-53 Rev 5 is the canonical catalog of security and privacy controls for federal information systems and is the de-facto baseline in regulated industries. The SCRM overlay draws from CISA's ICT SCRM Task Force publications, NIST SP 800-161 Rev 2, and NIST IR 8270 (vendor risk practices). Treat SP 800-53 Rev 5 as the authoritative source for control numbering; treat SP 800-161 Rev 2 as the authoritative source for overlay application guidance.
+SP 800-53 Rev 5 is the canonical catalog of security and privacy controls for federal information systems and is the de-facto baseline in regulated industries. The SCRM overlay draws from CISA's ICT SCRM Task Force publications, NIST SP 800-161 Rev. 1, and NIST IR 8270 (vendor risk practices). Treat SP 800-53 Rev 5 as the authoritative source for control numbering; treat SP 800-161 Rev 2 as the authoritative source for overlay application guidance.
 
 ## Governance workflow and controls
 

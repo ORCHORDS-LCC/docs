@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Unit tests for check_standards_citations.py."""
+import importlib.util
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location("gate", HERE / "check_standards_citations.py")
+gate = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(gate)
+
+
+class GateTests(unittest.TestCase):
+    def setUp(self):
+        self.registry = gate.load_registry()
+
+    def _run(self, text, strict=False):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "card.md"
+            p.write_text(text, encoding="utf-8")
+            return gate.check([p], self.registry, strict=strict)
+
+    def test_published_citations_pass(self):
+        errors, _, _ = self._run("See ISO/IEC 27001:2022 and NIST SP 800-53 Rev. 5.")
+        self.assertEqual(errors, [])
+
+    def test_invalid_designator_fails(self):
+        errors, _, _ = self._run("See ISO/IEC 62443 for industrial control systems.")
+        self.assertEqual([e[1] for e in errors], ["ISO/IEC 62443"])
+
+    def test_invalid_edition_fails(self):
+        errors, _, _ = self._run("See ISO/IEC 27031:2023.")
+        self.assertEqual([e[1] for e in errors], ["ISO/IEC 27031:2023"])
+
+    def test_unknown_is_warning_unless_strict(self):
+        err, _, unknown = self._run("See ISO 99999:2020.")
+        self.assertEqual(err, [])
+        self.assertIn("ISO 99999:2020", unknown)
+        err, _, _ = self._run("See ISO 99999:2020.", strict=True)
+        self.assertTrue(err)
+
+    def test_registry_has_no_invalid_self_references(self):
+        self.assertIn("ISO 19011:2018", self.registry)
+        self.assertEqual(self.registry["ISO 19011:2018"], "published")
+        self.assertEqual(self.registry["ISO/IEC 62443"], "invalid_designator")
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

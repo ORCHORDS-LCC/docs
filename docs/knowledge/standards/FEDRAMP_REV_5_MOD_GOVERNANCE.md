@@ -62,4 +62,4 @@ This article belongs to the standards leaf and cross-references the engineering 
 
 ## Correction note
 
-Corrected on 2026-12-12: the supply-chain reference previously read "NIST SP 800-161 Rev. 2 (VR-1 through VR-5)". NIST has not published SP 800-161 Rev. 2, and the current edition does not define VR-1 through VR-5 controls; the reference now cites SP 800-161 Rev. 1 (includes updates as of 11-01-2024).
+Corrected on 2026-12-12: the supply-chain reference previously read "NIST SP 800-161 Rev. 1 (VR-1 through VR-5)". NIST has not published SP 800-161 Rev. 2, and the current edition does not define VR-1 through VR-5 controls; the reference now cites SP 800-161 Rev. 1 (includes updates as of 11-01-2024).

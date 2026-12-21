@@ -55,7 +55,7 @@ ORCHORDS ships SBOMs that include at minimum:
 - **Timestamp** — when the SBOM was generated.
 - **Hash** — the SHA-256 of the SBOM file for tamper detection.
 
-Two SBOM formats are accepted: SPDX (ISO/IEC 5962:2024) and CycloneDX
+Two SBOM formats are accepted: SPDX (ISO/IEC 5962:2021) and CycloneDX
 1.5+. ORCHORDS picks one per product line and documents the choice.
 
 ## Provenance and SLSA evidence

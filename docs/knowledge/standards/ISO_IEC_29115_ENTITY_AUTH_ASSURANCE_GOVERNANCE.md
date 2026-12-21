@@ -13,7 +13,7 @@ source: "ISO/IEC 29115:2013; https://www.iso.org/standard/45138.html"
 
 ## Purpose
 
-ISO/IEC 29115:2013, *Information technology — Security techniques — Entity authentication assurance framework*, defines four Levels of Assurance (LoA1–LoA4) for entity authentication. The framework maps authentication technologies, processes, and controls to assurance levels and provides a common vocabulary for cross-organizational trust. Profiles that govern authentication assurance should reference ISO/IEC 29115 and bind it to NIST SP 800-63-A (Authenticator Assurance Levels), ISO/IEC 24760-1, ISO/IEC 29003, and the FIDO Alliance / OpenID Connect specifications.
+ISO/IEC 29115:2013, *Information technology — Security techniques — Entity authentication assurance framework*, defines four Levels of Assurance (LoA1–LoA4) for entity authentication. The framework maps authentication technologies, processes, and controls to assurance levels and provides a common vocabulary for cross-organizational trust. Profiles that govern authentication assurance should reference ISO/IEC 29115 and bind it to NIST SP 800-63-A (Authenticator Assurance Levels), ISO/IEC 24760-1, ISO/IEC TS 29003, and the FIDO Alliance / OpenID Connect specifications.
 
 ## Current context and source status
 
@@ -46,7 +46,7 @@ Common defects include missing LoA / AAL mapping, ad-hoc federation trust, and u
 ## Companion documents
 
 - [ISO/IEC 24760-1 Identity Framework Version Transition Governance](ISO_IEC_24760_1_IDENTITY_FRAMEWORK_VERSION_TRANSITION_GOVERNANCE.md)
-- [ISO/IEC 29003 Identity Proofing Governance](ISO_IEC_29003_IDENTITY_PROOFING_GOVERNANCE.md)
+- [ISO/IEC TS 29003 Identity Proofing Governance](ISO_IEC_29003_IDENTITY_PROOFING_GOVERNANCE.md)
 - [NIST SP 800-63 Digital Identity Guidelines Governance](NIST_SP_800_63_DIGITAL_IDENTITY_GOVERNANCE.md)
 - IETF OAuth 2.1 Authorization Framework
 - OpenID Connect Core 1.0

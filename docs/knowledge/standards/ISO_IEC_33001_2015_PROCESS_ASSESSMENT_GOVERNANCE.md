@@ -6,7 +6,7 @@ ISO/IEC 33001:2015 is the framework for process assessment based on the ISO/IEC 
 
 ## Current context and source status
 
-ISO/IEC 33001:2015 was published as the first edition, replacing ISO/IEC 15504-1:2004 and related parts. The standard is part of the ISO/IEC 330xx family that supports process quality assessment using process reference models such as ISO/IEC 12207 (software life cycle) and ISO/IEC 15288 (system life cycle). Verify the current ISO/IEC 33001 family structure before treating any clause identifier as a current requirement.
+ISO/IEC 33001:2015 was published as the first edition, replacing ISO/IEC 15504-1:2004 and related parts. The standard is part of the ISO/IEC 330xx family that supports process quality assessment using process reference models such as ISO/IEC/IEEE 12207 (software life cycle) and ISO/IEC/IEEE 15288 (system life cycle). Verify the current ISO/IEC 33001 family structure before treating any clause identifier as a current requirement.
 
 ## Governance workflow and controls
 
@@ -16,7 +16,7 @@ Define which processes are in scope, which organizational units are in scope, an
 
 ### 2. Select a process reference model
 
-Select a process reference model appropriate to the assessment scope. Common choices include ISO/IEC 12207 (software), ISO/IEC 15288 (systems), ISO/IEC 33020 (process measurement framework). Document the choice and version.
+Select a process reference model appropriate to the assessment scope. Common choices include ISO/IEC/IEEE 12207 (software), ISO/IEC/IEEE 15288 (systems), ISO/IEC 33020 (process measurement framework). Document the choice and version.
 
 ### 3. Select or develop a process assessment model
 
@@ -63,7 +63,7 @@ Common defects include assessor competence gaps, assessments that don't drive im
 - ISO/IEC 33001:2015, Information technology — Process assessment — Concepts and terminology, first edition.
 - ISO/IEC 33002, Information technology — Process assessment — Requirements for performing process assessment.
 - ISO/IEC 33003, Information technology — Process assessment — Requirements for process measurement frameworks.
-- ISO/IEC 12207:2017 (or current edition), Systems and software engineering — Software life cycle processes.
+- ISO/IEC/IEEE 12207:2017 (or current edition), Systems and software engineering — Software life cycle processes.
 
 ## Scope note
 

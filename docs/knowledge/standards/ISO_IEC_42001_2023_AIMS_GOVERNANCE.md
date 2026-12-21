@@ -2,7 +2,7 @@
 
 ## Purpose
 
-ISO/IEC 42001:2023 (first edition, 2023-12-18) specifies the requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS). It is the first globally recognised AI management-system standard and aligns with ISO/IEC 27001 (ISMS) and ISO/IEC 9001 (QMS). Governance ensures that ORCHORDS sites that develop, integrate, or operate AI systems apply a documented AIMS that produces a statement of applicability, demonstrates responsible AI practices, and aligns with EU AI Act (Regulation 2024/1689) harmonised-standard expectations.
+ISO/IEC 42001:2023 (first edition, 2023-12-18) specifies the requirements for establishing, implementing, maintaining, and continually improving an Artificial Intelligence Management System (AIMS). It is the first globally recognised AI management-system standard and aligns with ISO/IEC 27001 (ISMS) and ISO 9001 (QMS). Governance ensures that ORCHORDS sites that develop, integrate, or operate AI systems apply a documented AIMS that produces a statement of applicability, demonstrates responsible AI practices, and aligns with EU AI Act (Regulation 2024/1689) harmonised-standard expectations.
 
 ## Current context and source status
 
@@ -26,7 +26,7 @@ ISO/IEC 42001:2023 was published on 2023-12-18 and is the candidate harmonised s
 
 - Define the AIMS scope (which AI systems, which business units, which jurisdictions); publish the scope statement.
 - Assign top-management accountability for the AIMS; record accountability in a named role.
-- Integrate AIMS objectives with the ISMS (ISO/IEC 27001) and QMS (ISO/IEC 9001) where overlap exists.
+- Integrate AIMS objectives with the ISMS (ISO/IEC 27001) and QMS (ISO 9001) where overlap exists.
 
 ### 2. AI policy (Clause 5.2 + Annex A.5.1)
 
@@ -66,4 +66,4 @@ ISO/IEC 42001:2023 was published on 2023-12-18 and is the candidate harmonised s
 - Conduct management review at least annually; record the review outcome and the actions assigned.
 - Pursue certification when the business case supports it; align the certification scope with the published AIMS scope.
 
-References: ISO/IEC 42001:2023; ISO/IEC 27001:2022; ISO/IEC 27005:2022; ISO/IEC 9001:2015; EU AI Act (Regulation 2024/1689); OECD AI Principles; UNESCO Recommendation on the Ethics of AI; `https://www.iso.org/standard/81230.html`.
+References: ISO/IEC 42001:2023; ISO/IEC 27001:2022; ISO/IEC 27005:2022; ISO 9001:2015; EU AI Act (Regulation 2024/1689); OECD AI Principles; UNESCO Recommendation on the Ethics of AI; `https://www.iso.org/standard/81230.html`.

@@ -1,12 +1,12 @@
-# ISO/IEC 31000:2018 Risk Management Governance
+# ISO 31000:2018 Risk Management Governance
 
 ## Purpose
 
-ISO/IEC 31000:2018 provides principles, framework, and process for risk management. Governance ensures that ORCHORDS applies the principles and the six-stage process (communication and consultation, scope/context/criteria, risk assessment, risk treatment, monitoring and review, recording and reporting) consistently across business, security, and AI risk domains.
+ISO 31000:2018 provides principles, framework, and process for risk management. Governance ensures that ORCHORDS applies the principles and the six-stage process (communication and consultation, scope/context/criteria, risk assessment, risk treatment, monitoring and review, recording and reporting) consistently across business, security, and AI risk domains.
 
 ## Current context and source status
 
-ISO/IEC 31000:2018 supersedes the 2009 edition. The 2018 edition is principle-based rather than prescriptive and aligns with ISO/IEC 27005:2022 and ISO/IEC 23894:2023 for security and AI risk respectively. Verify current revision status before adopting a new revision.
+ISO 31000:2018 supersedes the 2009 edition. The 2018 edition is principle-based rather than prescriptive and aligns with ISO/IEC 27005:2022 and ISO/IEC 23894:2023 for security and AI risk respectively. Verify current revision status before adopting a new revision.
 
 ## Governance workflow and controls
 

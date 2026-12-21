@@ -21,7 +21,7 @@ Two editions matter to this card, because the role of the document changed betwe
 - ISO/IEC 27007, Guidelines for information security management systems auditing.
 - ISO/IEC TS 27008, Guidelines for the assessment of information security controls.
 - ISO/IEC 27021, Competence requirements for information security management systems professionals.
-- ISO/IEC 27022, Guidance on information security management system processes.
+- ISO/IEC TS 27022, Guidance on information security management system processes.
 - ISO/IEC 27028, Guidance on using information security control attributes.
 
 ## 3. Terms and definitions

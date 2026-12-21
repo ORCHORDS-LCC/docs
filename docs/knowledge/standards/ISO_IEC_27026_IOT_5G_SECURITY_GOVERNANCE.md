@@ -1,9 +1,9 @@
-# ISO/IEC 27026 — IoT and 5G Network Security Guideline Governance
+# ISO 27026 — IoT and 5G Network Security Guideline Governance
 
 ## 1. Scope
 
 This card governs how `orchords-docs` evaluates security guidance for Internet of Things
-(IoT) devices and 5G network equipment against ISO/IEC 27026 (current edition at time of
+(IoT) devices and 5G network equipment against ISO 27026 (current edition at time of
 adoption). It is the reference input for any KB card that touches consumer or industrial
 IoT endpoints, private 5G campuses, public 5G mobile networks, network slicing,
 edge-cloud anchors, or the device identity and key-management functions that bind them.
@@ -18,16 +18,16 @@ content constitutes requirements of this card. For dated references, only the ed
 applies. For undated references, the latest edition of the referenced document (including
 any amendments) applies.
 
-- ISO/IEC 27026, Security techniques — Guidelines for IoT and 5G network security
+- ISO 27026, Security techniques — Guidelines for IoT and 5G network security
   (current edition at time of adoption).
 - ISO/IEC 27001:2022, Information security, cybersecurity and privacy protection —
   Information security management systems — Requirements.
 - ISO/IEC 27002:2022, Information security, cybersecurity and privacy protection — Information
   security controls.
 - ETSI EN 303 645 V2.1.1, Cyber Security for Consumer Internet of Things: Baseline
-  Requirements — the consumer IoT baseline that ISO/IEC 27026 cross-references.
+  Requirements — the consumer IoT baseline that ISO 27026 cross-references.
 - ETSI TS 103 701, Implementation of the EN 303 645 provisions — implementation detail
-  used by ISO/IEC 27026 for the consumer-IoT subset.
+  used by ISO 27026 for the consumer-IoT subset.
 
 ## 3. Terms and definitions
 
@@ -44,7 +44,7 @@ For the purposes of this card, the following terms apply.
 
 ## 4. IoT and 5G threat landscape
 
-The KB records the threat landscape that ISO/IEC 27026 guides the operator against.
+The KB records the threat landscape that ISO 27026 guides the operator against.
 Threats are enumerated topically so that each reference card can cite the most relevant
 subset.
 
@@ -80,7 +80,7 @@ The catalogue imports from ISO/IEC 27002:2022 and adds IoT/5G overlays.
 
 ## 6. Privacy and identity controls
 
-The privacy and identity layer in ISO/IEC 27026 supplements ISO/IEC 27001:2022 Annex A
+The privacy and identity layer in ISO 27026 supplements ISO/IEC 27001:2022 Annex A
 controls on identity, cryptography, and compliance. The KB enforces the following baseline.
 
 - 6.1 Subscriber-identifier handling — use of SUCI (not SUPI) on the radio path; the SUPI
@@ -98,11 +98,11 @@ controls on identity, cryptography, and compliance. The KB enforces the followin
 Implementation guidance is the layer the KB adopts across reference architecture and
 playbook cards.
 
-- 7.1 Adoption pathway — first map ISO/IEC 27026 controls onto the existing ISMS
+- 7.1 Adoption pathway — first map ISO 27026 controls onto the existing ISMS
   Statement of Applicability, then onto the IoT and 5G deployment evidence; gaps are
   handled under a dated change ticket.
 - 7.2 Consumer-IoT hand-off — any consumer-grade endpoint in a KB reference must cite the
-  ETSI EN 303 645 provisions it satisfies; gaps are flagged against ISO/IEC 27026 as
+  ETSI EN 303 645 provisions it satisfies; gaps are flagged against ISO 27026 as
   well.
 - 7.3 5G deployment hand-off — any 5G reference card must document the slice model, the
   identity model (SUPI/SUCI), and the audit-log surface that the operator exposes to the

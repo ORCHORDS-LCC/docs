@@ -33,7 +33,7 @@ IEC 62443-2-1 is one part of the 62443 series. Governance should record the oper
 - IEC 62443-3-3 (system security requirements and security levels);
 - IEC 62443-4-1 (secure product development lifecycle requirements);
 - IEC 62443-4-2 (component security requirements); and
-- ISO/IEC 62443 (cross-series common frameworks, where jointly maintained).
+- IEC 62443 (cross-series common frameworks, where jointly maintained).
 
 A claim that "the IACS complies with IEC 62443" should specify the part, the edition of each part consulted, and the security level targeted under IEC 62443-3-3.
 
