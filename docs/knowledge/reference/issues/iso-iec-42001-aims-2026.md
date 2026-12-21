@@ -8,7 +8,7 @@
 
 ## Symptom
 
-ISO/IEC 42001:2023 is the world's first certifiable management system standard for AI. It defines requirements for an Artificial Intelligence Management System (AIMS). Customers in regulated industries (finance, healthcare, public sector) increasingly require ISO 42001 certification as a procurement condition. ISO 42006:2025 sets the requirements for certification bodies, tightening audit quality in 2025-2026.
+ISO/IEC 42001:2023 is the world's first certifiable management system standard for AI. It defines requirements for an Artificial Intelligence Management System (AIMS). Customers in regulated industries (finance, healthcare, public sector) increasingly require ISO 42001 certification as a procurement condition. ISO/IEC 42006:2023 sets the requirements for certification bodies, tightening audit quality in 2025-2026.
 
 ## Root cause
 

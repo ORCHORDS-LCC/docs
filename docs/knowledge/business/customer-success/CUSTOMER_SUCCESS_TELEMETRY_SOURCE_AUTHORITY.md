@@ -42,6 +42,6 @@ An authoritative source is authoritative about what it measures, not about truth
 ## Canonical sources
 
 - [NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — event classification, evidence handling, and escalation discipline for telemetry divergence handling.
-- [ISO/IEC 8000-8 Data quality](https://www.iso.org/standard/78939.html) — fundamentals of data quality applicable to authoritative-source designation and reconciliation.
+- [ISO 8000-8 Data quality](https://www.iso.org/standard/78939.html) — fundamentals of data quality applicable to authoritative-source designation and reconciliation.
 
 Local procedures should track the edition in force; confirm standard currency before citing the ISO entry.

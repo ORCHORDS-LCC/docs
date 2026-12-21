@@ -21,7 +21,7 @@ Reference card for Intermediate System to Intermediate System (IS-IS) routing pr
 | --- | --- |
 | Primary document | RFC 1195, "Use of OSI IS-IS for Routing in TCP/IP and Dual Environments" |
 | Status | Internet Standard (Proposed Standard originally; widely deployed) |
-| ISO document | ISO 10589 |
+| ISO document | ISO/IEC 10589 |
 | IPv6 extension | RFC 5308, "Routing IPv6 with IS-IS" |
 | Selected updates | RFC 3277, RFC 3786, RFC 4444, RFC 4972, RFC 5301, RFC 5303, RFC 5304, RFC 5310, RFC 6165, RFC 6232, RFC 7356, RFC 7602, RFC 7794, RFC 8570, RFC 8919, RFC 9130, RFC 9472 |
 | PDU types | LSP, CSNP, PSNP, Hello |
@@ -51,7 +51,7 @@ This guide is used as a reference for IS-IS documentation and design reviews. It
 
 ## Implementation Notes
 
-- RFC 1195 extends ISO 10589 IS-IS to carry IPv4 reachability; IPv6 requires RFC 5308 (or RFC 5120 multi-topology).
+- RFC 1195 extends ISO/IEC 10589 IS-IS to carry IPv4 reachability; IPv6 requires RFC 5308 (or RFC 5120 multi-topology).
 - Wide metrics (RFC 3784, later RFCs) are recommended over narrow metrics.
 - Authentication (RFC 5304 / RFC 5310) should be configured on all adjacencies; use rotating keys.
 - Micro-loops can be reduced with RFC 6976 / RFC 8500 mechanisms where supported.

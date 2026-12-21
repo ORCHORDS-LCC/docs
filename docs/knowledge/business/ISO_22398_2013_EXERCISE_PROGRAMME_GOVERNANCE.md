@@ -1,8 +1,8 @@
-# ISO 22398:2019 Exercises and Testing Programme Governance
+# ISO 22398:2013 Exercises and Testing Programme Governance
 
 ## Purpose
 
-Govern the application of ISO 22398:2019 (security and resilience — community resilience — guidelines for conducting exercises) adapted to organizational resilience exercises, so that exercises are designed instruments with defined objectives, controlled conditions, and evaluated outcomes — producing evidence about response capability rather than unstructured rehearsals that test nothing in particular.
+Govern the application of ISO 22398:2013 (security and resilience — community resilience — guidelines for conducting exercises) adapted to organizational resilience exercises, so that exercises are designed instruments with defined objectives, controlled conditions, and evaluated outcomes — producing evidence about response capability rather than unstructured rehearsals that test nothing in particular.
 
 ## Scope
 
@@ -50,7 +50,7 @@ This article is part of the business leaf. Cross-reference: `BUSINESS_CONTINUITY
 
 ## Canonical sources
 
-- ISO 22398:2019 — Security and resilience — Community resilience — Guidelines for conducting exercises: https://www.iso.org/obp/ui/#iso:std:iso:22398:ed-1
+- ISO 22398:2013 — Security and resilience — Community resilience — Guidelines for conducting exercises: https://www.iso.org/standard/50294.html
 - ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements: https://www.iso.org/obp/ui/#iso:std:iso:22301:ed-2
 - Homeland Security Exercise and Evaluation Program (HSEEP): https://www.fema.gov/emergency-managers/national-preparedness/exercises
 - NIST SP 800-84 — Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities: https://csrc.nist.gov/publications/detail/sp/800-84/final

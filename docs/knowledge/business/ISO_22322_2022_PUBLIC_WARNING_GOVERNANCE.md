@@ -16,7 +16,7 @@ Establish governance on the ISO 22322:2022 edition (second edition, December 202
 - Primary source attempted: ISO catalogue entry https://www.iso.org/standard/83514.html (returned HTTP 403 / not directly retrievable; reconfirmation requires an authenticated ISO subscription for the PDF body).
 - Wikipedia (en.wikipedia.org/wiki/ISO_22322) provides the editorial editions table, reflecting ISO 22322:2015 (1st ed.) and ISO 22322:2022 (2nd ed.); useful as a secondary index but not authoritative on substance.
 - iTeh mirror sample text provides the scope statement for the 2022 edition: "This document gives guidance on developing, managing and implementing public warning before, during and after incidents."
-- Companion standards in the ISO 223xx series under ISO/TC 292: ISO 22300 (vocabulary), ISO 22301 (BCMS), ISO 22320 (incident management), ISO 22324 (colour-coded alerting), ISO 22325 (emergency response capability), ISO 22326 (capability maturity), ISO/TR 22351 (emergency and continuity), ISO 22361 (crisis management), ISO 22317 (business impact analysis), ISO 22398 (exercises programme).
+- Companion standards in the ISO 223xx series under ISO/TC 292: ISO 22300 (vocabulary), ISO 22301 (BCMS), ISO 22320 (incident management), ISO 22324 (colour-coded alerting), ISO 22325 (emergency response capability), ISO 22326 (capability maturity), ISO/TR 22351 (emergency and continuity), ISO 22361 (crisis management), ISO/TS 22317 (business impact analysis), ISO 22398 (exercises programme).
 
 ## Scope note
 

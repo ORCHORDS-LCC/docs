@@ -45,4 +45,4 @@ This article summarizes project-neutral business use of ISO 31000:2018. It does 
 ## Canonical sources
 
 - ISO 31000:2018 — Risk management — Guidelines: https://www.iso.org/standard/65694.html
-- ISO/IEC 31010:2019 — Risk management — Risk assessment techniques: https://www.iso.org/standard/72140.html
+- IEC 31010:2019 — Risk management — Risk assessment techniques: https://www.iso.org/standard/72140.html

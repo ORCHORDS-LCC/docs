@@ -2,7 +2,7 @@
 
 ## Scope
 
-This article governs how the support knowledge base retires an article that is no longer accurate or relevant, and how it directs readers who relied on the retired article to the replacement. It applies to every knowledge article in the support corpus regardless of audience (customer-facing, partner-facing, internal agent runbook). It does not apply to short-lived operational notices such as incident updates or status messages, which use a different lifecycle. The discipline follows the content maintenance principles codified in ISO 26514 for user documentation and ISO 26515 for developer documentation, which together describe how documentation evolves with the product it describes.
+This article governs how the support knowledge base retires an article that is no longer accurate or relevant, and how it directs readers who relied on the retired article to the replacement. It applies to every knowledge article in the support corpus regardless of audience (customer-facing, partner-facing, internal agent runbook). It does not apply to short-lived operational notices such as incident updates or status messages, which use a different lifecycle. The discipline follows the content maintenance principles codified in ISO/IEC/IEEE 26514 for user documentation and ISO/IEC/IEEE 26515 for developer documentation, which together describe how documentation evolves with the product it describes.
 
 The decision to deprecate an article is reached through a documented review. Reviewers weigh accuracy (does the article still describe current behaviour), relevance (is the underlying topic still supported), and reach (how many readers are still arriving at the article). The outcome of the review is either no action, a refresh in place, or a deprecation with migration. This article focuses on the third outcome.
 
@@ -45,6 +45,6 @@ The approach also assumes the organisation can identify the inbound links reliab
 ## Canonical sources
 
 - ISO/IEC 26514:2008, Systems and software engineering — Requirements for designers and developers of user documentation (publisher and title only; ISO standards pages return access-controlled responses to automated clients).
-- ISO/IEC 26515:2018, Systems and software engineering — Developing information for (and with) users in a regulated environment (publisher and title only; ISO standards pages return access-controlled responses to automated clients).
+- ISO/IEC/IEEE 26515:2018, Systems and software engineering — Developing information for (and with) users in a regulated environment (publisher and title only; ISO standards pages return access-controlled responses to automated clients).
 - NIST SP 800-53 Rev. 5, Information and Document Management control family, https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - W3C, Technical Report publication conventions, https://www.w3.org/TR/

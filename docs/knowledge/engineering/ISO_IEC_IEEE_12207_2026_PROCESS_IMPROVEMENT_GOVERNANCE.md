@@ -1,12 +1,12 @@
-# ISO/IEC/IEEE 12207:2024 Process Improvement Governance
+# ISO/IEC/IEEE 12207:2026 Process Improvement Governance
 
 ## Purpose
 
-ISO/IEC/IEEE 12207:2024, "Systems and Software Engineering — Software Life Cycle Processes," updates the joint ISO/IEC/IEEE edition to align with current practice and to integrate process improvement guidance into the standard's process model. This article governs how an engineering organization applies the 2024 edition of 12207 to define, measure, and improve its software processes so that improvement efforts are anchored to the standard's structure rather than to ad-hoc maturity initiatives.
+ISO/IEC/IEEE 12207:2026, "Systems and Software Engineering — Software Life Cycle Processes," updates the joint ISO/IEC/IEEE edition to align with current practice and to integrate process improvement guidance into the standard's process model. This article governs how an engineering organization applies the 2024 edition of 12207 to define, measure, and improve its software processes so that improvement efforts are anchored to the standard's structure rather than to ad-hoc maturity initiatives.
 
 ## Scope
 
-The standard applies to the software life-cycle processes in any organization. Within this knowledge base, the article covers the process model, the agreement / organizational / technical management process groups, the integration of process improvement with the model's processes, and the documentation of process assets. It does not cover a specific process-improvement method (CMMI, ISO 33000-based assessment); readers should select a method that fits their context.
+The standard applies to the software life-cycle processes in any organization. Within this knowledge base, the article covers the process model, the agreement / organizational / technical management process groups, the integration of process improvement with the model's processes, and the documentation of process assets. It does not cover a specific process-improvement method (CMMI, ISO/IEC 330xx-based assessment); readers should select a method that fits their context.
 
 ## Workflow
 
@@ -35,9 +35,9 @@ ISO/IEC/IEEE 12207 provides the process framework; it does not prescribe how to 
 
 ## Scope note
 
-This article summarizes project-neutral engineering use of ISO/IEC/IEEE 12207:2024. It does not assert any specific organization's process improvement outcomes or claim any capability level.
+This article summarizes project-neutral engineering use of ISO/IEC/IEEE 12207:2026. It does not assert any specific organization's process improvement outcomes or claim any capability level.
 
 ## Canonical sources
 
-- ISO/IEC/IEEE 12207:2024 — Systems and Software Engineering — Software Life Cycle Processes: https://www.iso.org/standard/86916.html
-- ISO 33000 series — Information technology — Process assessment: https://www.iso.org/standard/54145.html
+- ISO/IEC/IEEE 12207:2026 — Systems and Software Engineering — Software Life Cycle Processes: https://www.iso.org/standard/90219.html
+- ISO/IEC 33001:2015 — Information technology — Process assessment — Concepts and terminology: https://www.iso.org/standard/54175.html

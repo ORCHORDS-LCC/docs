@@ -4,7 +4,7 @@
 
 Records management establishes the policies, processes, and controls needed to create, capture, organise, use, retain, and dispose of records in a way that supports business continuity, accountability, regulatory compliance, and the evidentiary value of organisational memory. ISO 15489 is the international standard that defines records management as a discipline distinct from general information management and document control.
 
-This article provides a public, project-neutral method for adopting the records-management controls described in ISO 15489-1:2016 ("Information and documentation — Records management — Part 1: Concepts and principles") and the implementation guidance in ISO 15489-2:2018 ("Part 2: Guidance on the application of ISO 15489-1"). It does not certify any organisation and does not replace the published standard's normative text.
+This article provides a public, project-neutral method for adopting the records-management controls described in ISO 15489-1:2016 ("Information and documentation — Records management — Part 1: Concepts and principles") and the implementation guidance in ISO/TR 15489-2:2001 (withdrawn) ("Part 2: Guidance on the application of ISO 15489-1"). It does not certify any organisation and does not replace the published standard's normative text.
 
 ## Scope
 
@@ -71,7 +71,7 @@ ISO 15489 is a management and process standard. It does not prescribe any specif
 ## Canonical sources
 
 - ISO — ISO 15489-1:2016, Information and documentation — Records management — Part 1: Concepts and principles: https://www.iso.org/standard/62542.html
-- ISO — ISO 15489-2:2018, Information and documentation — Records management — Part 2: Guidelines: https://www.iso.org/standard/63941.html
+- ISO — ISO/TR 15489-2:2001, Information and documentation — Records management — Part 2: Guidelines (Technical Report; withdrawn): https://www.iso.org/standard/35845.html
 
 ## Scope note
 

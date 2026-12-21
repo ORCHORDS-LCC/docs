@@ -47,7 +47,7 @@ Applies to the studio's security exercise program where NCSC-UK guidance is the 
 
 ## Scope note
 
-This article is part of the security leaf. Cross-reference: `ISO_22398_2019_EXERCISE_PROGRAMME_GOVERNANCE.md` (business leaf), `NIST_SP_800_61_R3_INCIDENT_RESPONSE_TIMELINE_GOVERNANCE.md` (operations leaf), and `ENISA_THREAT_LANDSCAPE_ANNUAL_ASSESSMENT_GOVERNANCE.md`.
+This article is part of the security leaf. Cross-reference: `ISO_22398_2013_EXERCISE_PROGRAMME_GOVERNANCE.md` (business leaf), `NIST_SP_800_61_R3_INCIDENT_RESPONSE_TIMELINE_GOVERNANCE.md` (operations leaf), and `ENISA_THREAT_LANDSCAPE_ANNUAL_ASSESSMENT_GOVERNANCE.md`.
 
 ## Canonical sources
 
@@ -55,4 +55,4 @@ This article is part of the security leaf. Cross-reference: `ISO_22398_2019_EXER
 - NCSC-UK — Guidance on cyber exercises: https://www.ncsc.gov.uk/section/advice-guidance/all-topics
 - CISA — Tabletop Exercise Packages: https://www.cisa.gov/topics/cyber-threats-and-advisories/exercises
 - NIST SP 800-84 — Guide to Test, Training, and Exercise Programs: https://csrc.nist.gov/publications/detail/sp/800-84/final
-- ISO 22398:2019 — Guidelines for conducting exercises: https://www.iso.org/obp/ui/#iso:std:iso:22398:ed-1
+- ISO 22398:2013 — Guidelines for conducting exercises: https://www.iso.org/standard/50294.html

@@ -42,7 +42,7 @@ Deduplication quality is bounded by source data quality; inconsistent self-ident
 
 ## Canonical sources
 
-- [ISO/IEC 8000-110 Master data](https://www.iso.org/standard/78941.html) — exchange of master data and attribute-level quality management for record matching and survivorship.
+- [ISO 8000-110 Master data](https://www.iso.org/standard/78941.html) — exchange of master data and attribute-level quality management for record matching and survivorship.
 - [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — incident-handling discipline applied to merge-failure response and evidence preservation.
 
 Confirm the ISO standard's currency on iso.org before local adoption; local procedures should track the edition in force.

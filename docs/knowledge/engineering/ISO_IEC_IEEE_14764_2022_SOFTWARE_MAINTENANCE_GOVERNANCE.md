@@ -1,8 +1,8 @@
-# ISO/IEC 14764:2022 Software Maintenance Governance
+# ISO/IEC/IEEE 14764:2022 Software Maintenance Governance
 
 ## Purpose
 
-ISO/IEC 14764:2022, "Information technology — Software Maintenance," updates the maintenance process described in the ISO/IEC 14764 standard to provide a detailed maintenance reference model, including the process structure for problem and modification analysis, implementation, maintenance review/acceptance, and the migration process. This article governs the application of the maintenance process so that software maintenance activities are performed as controlled changes rather than as ad-hoc edits, and so the maintenance process is auditable.
+ISO/IEC/IEEE 14764:2022, "Information technology — Software Maintenance," updates the maintenance process described in the ISO/IEC/IEEE 14764 standard to provide a detailed maintenance reference model, including the process structure for problem and modification analysis, implementation, maintenance review/acceptance, and the migration process. This article governs the application of the maintenance process so that software maintenance activities are performed as controlled changes rather than as ad-hoc edits, and so the maintenance process is auditable.
 
 ## Scope
 
@@ -32,12 +32,12 @@ Common failure modes: maintenance changes are performed without an analysis step
 
 ## Limitations
 
-ISO/IEC 14764 defines the maintenance process; it does not prescribe the technical approach to any specific maintenance activity. The standard assumes a project context that includes change control and configuration management; teams lacking those baselines cannot apply the maintenance process effectively. The standard does not address retire-and-replace decisions; project policy must cover that case.
+ISO/IEC/IEEE 14764 defines the maintenance process; it does not prescribe the technical approach to any specific maintenance activity. The standard assumes a project context that includes change control and configuration management; teams lacking those baselines cannot apply the maintenance process effectively. The standard does not address retire-and-replace decisions; project policy must cover that case.
 
 ## Scope note
 
-This article summarizes project-neutral engineering use of ISO/IEC 14764:2022. It does not assert any specific project's maintenance conformance or claim any specific maintenance outcome.
+This article summarizes project-neutral engineering use of ISO/IEC/IEEE 14764:2022. It does not assert any specific project's maintenance conformance or claim any specific maintenance outcome.
 
 ## Canonical sources
 
-- ISO/IEC 14764:2022 — Information technology — Software Maintenance: https://www.iso.org/standard/80681.html
+- ISO/IEC/IEEE 14764:2022 — Information technology — Software Maintenance: https://www.iso.org/standard/80710.html
