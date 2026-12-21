@@ -42,7 +42,7 @@ A logical model cannot resolve genuine business ambiguity — whether franchises
 
 ## Canonical sources
 
-- [ISO/IEC 8000-110 Master data](https://www.iso.org/standard/78941.html) — master data exchange, attribute authority, and quality characteristics for a joined view.
+- [ISO 8000-110 Master data](https://www.iso.org/standard/78941.html) — master data exchange, attribute authority, and quality characteristics for a joined view.
 - [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — controlled response and evidence-preservation structure applied to mapping-corruption events.
 
 Confirm standard currency on iso.org before local adoption; local procedures should track the editions in force.

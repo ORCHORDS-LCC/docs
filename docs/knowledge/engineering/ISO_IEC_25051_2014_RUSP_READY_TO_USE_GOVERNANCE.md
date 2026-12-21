@@ -55,4 +55,4 @@ This article is part of the engineering leaf. Cross-reference: `ISO_IEC_25040_20
 - ISO/IEC 25010:2011 — SQuaRE — System and software quality models: https://www.iso.org/obp/ui/#iso:std:iso-iec:25010:ed-1
 - ISO/IEC 25040 — SQuaRE — Evaluation process: https://www.iso.org/obp/ui/#iso:std:iso-iec:25040
 - ISO/IEC/IEEE 29119-3 — Test documentation: https://www.iso.org/obp/ui/#iso:std:iso-iec-ieee:29119:-3
-- ISO/IEC 26514 — User documentation: https://www.iso.org/obp/ui/#iso:std:iso-iec:26514
+- ISO/IEC/IEEE 26514:2022 — Systems and software engineering — Design and development of information for users: https://www.iso.org/standard/77451.html

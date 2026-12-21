@@ -47,4 +47,4 @@ This article summarizes project-neutral engineering use of ISO/IEC 5338:2023. It
 ## Canonical sources
 
 - ISO/IEC 5338:2023 — Information technology — Artificial intelligence — AI system life cycle processes: https://www.iso.org/standard/86607.html
-- ISO/IEC/IEEE 12207:2024 — Systems and software engineering — Software life cycle processes: https://www.iso.org/standard/86916.html
+- ISO/IEC/IEEE 12207:2026 — Systems and software engineering — Software life cycle processes: https://www.iso.org/standard/90219.html

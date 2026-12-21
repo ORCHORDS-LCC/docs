@@ -1,8 +1,8 @@
-# ISO 32000-2:2024 PDF 2.0 Specification Template Governance
+# ISO 32000-2:2020 PDF 2.0 Specification Template Governance
 
 ## Purpose
 
-ISO 32000-2:2024, "Document management — Portable document format — Part 2: PDF 2.0," specifies PDF 2.0 as the successor to PDF 1.7 (which ISO 32000-1 standardized). PDF 2.0 maintains the core PDF structure (objects, file structure, document structure, cross-reference, trailer) and introduces improvements to encryption, signatures, annotations, accessibility, and tag structure. This article governs the application of ISO 32000-2 as a template for producing and validating PDF documents, including their conformance claims.
+ISO 32000-2:2020, "Document management — Portable document format — Part 2: PDF 2.0," specifies PDF 2.0 as the successor to PDF 1.7 (which ISO 32000-1 standardized). PDF 2.0 maintains the core PDF structure (objects, file structure, document structure, cross-reference, trailer) and introduces improvements to encryption, signatures, annotations, accessibility, and tag structure. This article governs the application of ISO 32000-2 as a template for producing and validating PDF documents, including their conformance claims.
 
 ## Scope
 
@@ -38,8 +38,8 @@ ISO 32000-2 is the format specification; it does not certify any specific produc
 
 ## Scope note
 
-This article summarizes project-neutral use of ISO 32000-2:2024 as a template. It does not assert any specific PDF producer's conformance or claim any certification outcome.
+This article summarizes project-neutral use of ISO 32000-2:2020 as a template. It does not assert any specific PDF producer's conformance or claim any certification outcome.
 
 ## Canonical sources
 
-- ISO 32000-2:2024 — Document management — Portable document format — Part 2: PDF 2.0: https://www.iso.org/standard/63534.html
+- ISO 32000-2:2020 — Document management — Portable document format — Part 2: PDF 2.0: https://www.iso.org/standard/75839.html

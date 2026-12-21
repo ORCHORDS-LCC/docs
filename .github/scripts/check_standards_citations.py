@@ -19,7 +19,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 REGISTRY = ROOT / "registry" / "standards_registry.csv"
-DEFAULT_PATH = "docs/knowledge/standards"
+EXEMPTIONS = ROOT / "registry" / "citation_exemptions.txt"
+DEFAULT_PATH = "docs"
+# Files that deliberately quote invalid designators while recording corrections.
+SKIP_NAMES = {"CHANGELOG.md"}
 
 FAIL_STATUSES = {"invalid_designator", "invalid_edition", "not_a_standard"}
 WARN_STATUSES = {"verify", "draft_not_published"}
@@ -27,8 +30,7 @@ WARN_STATUSES = {"verify", "draft_not_published"}
 _WS = re.compile(r"[\s\u00a0]+")
 
 ISO_RE = re.compile(
-    r"ISO(?:/(?:IEC|IEEE|IWA))?(?: (?:TS|TR))?\s+\d{3,5}(?:-\d+)?(?::\d{4})?(?![0-9A-Za-z])"
-    r"|ISO/(?:TS|TR)\s+\d{3,5}(?:-\d+)?(?::\d{4})?(?![0-9A-Za-z])"
+    r"ISO(?:/(?:IEC|IEEE|IWA|TS|TR))*(?:\s+(?:TS|TR))?\s+\d{3,5}(?:-\d+)?(?::\d{4})?(?![0-9A-Za-z])"
 )
 NIST_RE = re.compile(
     r"NIST\s+(?:SP|IR|CSWP|FIPS|AI|TN|TR)\s+\d{3}(?:-\d+)?[A-Za-z]?"
@@ -46,8 +48,26 @@ def load_registry(path: Path = REGISTRY) -> dict[str, str]:
         return {normalise(row["key"]): row["status"] for row in csv.DictReader(fh)}
 
 
+def load_exemptions(path: Path = EXEMPTIONS) -> set[tuple[str, str]]:
+    """Load allowed (path, identifier) pairs, one per line, tab or pipe separated."""
+    if not path.exists():
+        return set()
+    allowed: set[tuple[str, str]] = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = [p.strip() for p in re.split(r"\t|\s\|\s", line)]
+        if len(parts) < 2:
+            continue
+        allowed.add((parts[0], normalise(parts[1])))
+    return allowed
+
+
 def iter_markdown(root: Path):
     for path in sorted(root.rglob("*.md")):
+        if path.name in SKIP_NAMES:
+            continue
         yield path
 
 
@@ -59,18 +79,26 @@ def changed_files(base: str) -> list[Path]:
         )
     except Exception:
         return []
-    return [ROOT / line for line in out.splitlines() if line.endswith(".md") and (ROOT / line).exists()]
+    return [ROOT / line for line in out.splitlines()
+            if line.endswith(".md") and (ROOT / line).exists() and Path(line).name not in SKIP_NAMES]
 
 
-def check(paths, registry, strict: bool = False):
+def check(paths, registry, strict: bool = False, exemptions: set[tuple[str, str]] | None = None):
     errors, warnings, unknown = [], [], {}
+    exemptions = exemptions or set()
     for path in paths:
         try:
             text = path.read_text(encoding="utf-8", errors="ignore")
         except OSError:
             continue
+        try:
+            rel = path.resolve().relative_to(ROOT).as_posix()
+        except ValueError:
+            rel = path.as_posix()
         for m in CITE_RE.finditer(text):
             key = normalise(m.group(0))
+            if (rel, key) in exemptions:
+                continue
             status = registry.get(key)
             if status is None:
                 unknown[key] = unknown.get(key, 0) + 1
@@ -92,6 +120,7 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
 
     registry = load_registry()
+    exemptions = load_exemptions()
     if args.changed_base:
         files = changed_files(args.changed_base)
         strict = True
@@ -100,9 +129,9 @@ def main(argv=None) -> int:
         files = [target] if target.is_file() else list(iter_markdown(target))
         strict = args.strict
 
-    errors, warnings, unknown = check(files, registry, strict=strict)
+    errors, warnings, unknown = check(files, registry, strict=strict, exemptions=exemptions)
 
-    print(f"scanned {len(files)} file(s); registry entries: {len(registry)}")
+    print(f"scanned {len(files)} file(s); registry entries: {len(registry)}; exemptions: {len(exemptions)}")
     for path, key, status in errors[:50]:
         print(f"ERROR   {path.relative_to(ROOT)}: {key} [{status}]")
     if len(errors) > 50:

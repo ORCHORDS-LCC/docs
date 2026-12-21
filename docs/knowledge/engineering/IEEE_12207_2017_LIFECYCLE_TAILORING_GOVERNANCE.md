@@ -6,7 +6,7 @@ IEEE 12207-2017, "International Standard â€” Systems and Software Engineering â€
 
 ## Scope
 
-The standard applies to software life-cycle processes in any context where the project benefits from a defined process model. Within this knowledge base, the article covers the tailoring conditions (environment, size, criticality, regulatory regime), the obligations that must be preserved when tailoring, the documentation of tailoring decisions, and the relationship between the tailored process and the project's quality plan. It does not cover tailoring of related standards (ISO/IEC 15288 for systems; project readers should consult that standard separately).
+The standard applies to software life-cycle processes in any context where the project benefits from a defined process model. Within this knowledge base, the article covers the tailoring conditions (environment, size, criticality, regulatory regime), the obligations that must be preserved when tailoring, the documentation of tailoring decisions, and the relationship between the tailored process and the project's quality plan. It does not cover tailoring of related standards (ISO/IEC/IEEE 15288 for systems; project readers should consult that standard separately).
 
 ## Workflow
 

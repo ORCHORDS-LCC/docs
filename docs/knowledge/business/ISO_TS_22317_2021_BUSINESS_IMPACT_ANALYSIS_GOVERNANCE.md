@@ -1,8 +1,8 @@
-# ISO 22317:2019 Business Impact Analysis Governance
+# ISO/TS 22317:2021 Business Impact Analysis Governance
 
 ## Purpose
 
-Govern the application of ISO 22317:2019 (security and resilience — business continuity management systems — guidelines for business impact analysis, BIA) so that business impact analysis is performed as a structured method: impacts assessed against time, prioritization derived from evidence, and resource requirements identified — producing the recovery priorities and objectives that continuity strategies must satisfy.
+Govern the application of ISO/TS 22317:2021 (security and resilience — business continuity management systems — guidelines for business impact analysis, BIA) so that business impact analysis is performed as a structured method: impacts assessed against time, prioritization derived from evidence, and resource requirements identified — producing the recovery priorities and objectives that continuity strategies must satisfy.
 
 ## Scope
 
@@ -47,12 +47,12 @@ Applies to the studio's BIA activity within the business continuity management s
 
 ## Scope note
 
-This article is part of the business leaf. Cross-reference: `BUSINESS_CONTINUITY_MANAGEMENT_SYSTEM.md`, `ISO_22398_2019_EXERCISE_PROGRAMME_GOVERNANCE.md`, and `ITIL_4_SERVICE_CONTINUITY_MANAGEMENT_PRACTICE_GOVERNANCE.md` (operations leaf).
+This article is part of the business leaf. Cross-reference: `BUSINESS_CONTINUITY_MANAGEMENT_SYSTEM.md`, `ISO_22398_2013_EXERCISE_PROGRAMME_GOVERNANCE.md`, and `ITIL_4_SERVICE_CONTINUITY_MANAGEMENT_PRACTICE_GOVERNANCE.md` (operations leaf).
 
 ## Canonical sources
 
-- ISO 22317:2019 — Security and resilience — Business continuity management systems — Guidelines for business impact analysis: https://www.iso.org/obp/ui/#iso:std:iso:22317:ed-2
+- ISO/TS 22317:2021 — Security and resilience — Business continuity management systems — Guidelines for business impact analysis: https://www.iso.org/standard/79000.html
 - ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements: https://www.iso.org/obp/ui/#iso:std:iso:22301:ed-2
-- ISO 22398:2019 — Guidelines for conducting exercises: https://www.iso.org/obp/ui/#iso:std:iso:22398:ed-1
+- ISO 22398:2013 — Guidelines for conducting exercises: https://www.iso.org/standard/50294.html
 - NIST SP 800-34 Rev 1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final
 - DRI International — Professional Practices for Business Continuity Management: https://drii.org/

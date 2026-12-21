@@ -124,7 +124,7 @@ The 2026 default for any AI deployment serving EU users or US listed companies: 
 
 ## The Green Software Foundation SCI
 
-The Software Carbon Intensity (SCI) is the ISO 21031-equivalent for software.
+The Software Carbon Intensity (SCI) is the ISO/IEC 21031-equivalent for software.
 
 SCI = (E × I) / R
 

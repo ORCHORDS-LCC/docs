@@ -41,6 +41,38 @@ class GateTests(unittest.TestCase):
         err, _, _ = self._run("See ISO 99999:2020.", strict=True)
         self.assertTrue(err)
 
+    def test_joint_designations_are_matched(self):
+        errors, _, unknown = self._run("See ISO/IEC/IEEE 12207:2026 and ISO/TS 22317:2021.")
+        self.assertEqual(errors, [])
+        self.assertEqual(unknown, {})
+        errors, _, _ = self._run("See ISO/IEC/IEEE 12207:2024.")
+        self.assertEqual([e[1] for e in errors], ["ISO/IEC/IEEE 12207:2024"])
+
+    def test_exemptions_skip_known_corrective_mentions(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "card.md"
+            p.write_text("There is no ISO/IEC 27035-3:2023.", encoding="utf-8")
+            rel = (p.resolve()).as_posix()
+            errors, _, _ = self._run("There is no ISO/IEC 27035-3:2023.")
+            self.assertTrue(errors)
+            errors, _, _ = gate.check([p], self.registry, exemptions={(rel, "ISO/IEC 27035-3:2023")})
+            self.assertEqual(errors, [])
+
+    def test_changelog_is_skipped(self):
+        with tempfile.TemporaryDirectory() as td:
+            (Path(td) / "CHANGELOG.md").write_text("ISO/IEC 9001 was wrong.", encoding="utf-8")
+            (Path(td) / "card.md").write_text("See ISO/IEC 27001:2022.", encoding="utf-8")
+            names = [p.name for p in gate.iter_markdown(Path(td))]
+            self.assertEqual(names, ["card.md"])
+
+    def test_exemptions_file_is_loadable(self):
+        exemptions = gate.load_exemptions()
+        self.assertIn(
+            ("docs/knowledge/security/ISO_IEC_27035_3_2023_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md",
+             "ISO/IEC 27035-3:2023"),
+            exemptions,
+        )
+
     def test_registry_has_no_invalid_self_references(self):
         self.assertIn("ISO 19011:2018", self.registry)
         self.assertEqual(self.registry["ISO 19011:2018"], "published")

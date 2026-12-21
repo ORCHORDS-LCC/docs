@@ -1,0 +1,9 @@
+# (path, identifier, reason) triples - one per line, tab separated.
+# An exemption allows an invalid identifier to appear in one file because the text
+# explicitly documents that it is wrong (status corrections) or quotes an external
+# description. Keep this list tiny; fix the citation instead of adding a row.
+#
+# path	identifier	reason
+docs/knowledge/security/ISO_IEC_27035_3_2023_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md	ISO/IEC 27035-3:2023	status-correction section states no such edition exists
+docs/knowledge/business/ISO_22322_2022_PUBLIC_WARNING_GOVERNANCE.md	ISO 22322:2024	status note states no such edition exists
+docs/knowledge/lessons/CVE_2008-2807_VULNERABILITY_DERIVED_LESSON.md	ISO 8859	quoted CVE description of a legacy encoding

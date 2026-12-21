@@ -1,6 +1,6 @@
 # national-id-document-validation-2026
 
-**Issue:** Products that collect government identifiers — national ID numbers, personal codes, tax IDs, passport numbers — for KYC, onboarding, or verification face a validation problem that is per-country by construction. Formats range from 10 to 18 characters, embed birthdates and gender (China's Resident ID), or carry modulo-11 or ISO 7064 check digits (Latvia, Brazil CPF, China). A single regex shipped worldwide rejects valid identifiers, accepts invalid ones, and frustrates users at the highest-friction step of onboarding. Because these numbers are PII with legal handling constraints, validation must also be designed around data minimization: validate format and checksum in the browser, transmit sparingly, mask in display, and log never.
+**Issue:** Products that collect government identifiers — national ID numbers, personal codes, tax IDs, passport numbers — for KYC, onboarding, or verification face a validation problem that is per-country by construction. Formats range from 10 to 18 characters, embed birthdates and gender (China's Resident ID), or carry modulo-11 or ISO/IEC 7064 check digits (Latvia, Brazil CPF, China). A single regex shipped worldwide rejects valid identifiers, accepts invalid ones, and frustrates users at the highest-friction step of onboarding. Because these numbers are PII with legal handling constraints, validation must also be designed around data minimization: validate format and checksum in the browser, transmit sparingly, mask in display, and log never.
 
 **Date:** 2026-08-15
 **Repo:** example-org/example-repo
@@ -13,7 +13,7 @@
 
 2. **Embedded semantics.** Many identifiers encode birthdate and sometimes gender (Chinese, Nordic, and several Eastern European personal codes). This means format validation can also sanity-check the embedded date — and it means displaying or storing these numbers leaks more than an arbitrary ID, which raises the privacy stakes.
 
-3. **Check-digit algorithms.** Modulo-10, modulo-11 (with different weight tables per country), Verhoeff, and ISO 7064 MOD 11-2 all appear. Reusing one country's checksum routine for another silently accepts mistyped numbers; the algorithm is part of each country's rule set.
+3. **Check-digit algorithms.** Modulo-10, modulo-11 (with different weight tables per country), Verhoeff, and ISO/IEC 7064 MOD 11-2 all appear. Reusing one country's checksum routine for another silently accepts mistyped numbers; the algorithm is part of each country's rule set.
 
 4. **Official versus informal names.** The label users recognize differs per market (CPF in Brazil, SSN/SIN in North America, Aadhaar in India, NINO in the UK). Field labels must come from the localized strings, keyed by country, not a generic "Government ID" placeholder everywhere.
 
