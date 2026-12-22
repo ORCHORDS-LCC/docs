@@ -286,11 +286,12 @@ This family contains internal documentation conventions and guidance mapped to e
 - [CIS Kubernetes Benchmark v1.9 Governance](CIS_KUBERNETES_BENCHMARK_V1_9_GOVERNANCE.md)
 - [ISO/IEC 27035-1:2023 Information Security Incident Management Governance](ISO_IEC_27035_1_2023_INCIDENT_GOVERNANCE.md)
 
-## 2026-09-07 NIST SP 800-215 DPA hardening, DORA Regulation (EU) 2022/2554, and ISO/IEC 27033-7:2023 wireless IP network security governance cards (Batch 99)
+## 2026-09-07 NIST SP 800-215 DPA hardening and DORA Regulation (EU) 2022/2554 governance cards (Batch 99)
+
+> Correction (2026-12-22): the card formerly in this batch claiming ISO/IEC 27033-7:2023 covers wireless IP network security was withdrawn. Part 7 covers network virtualization security; wireless IP network access is Part 6 (ISO/IEC 27033-6:2016), covered by the ISO/IEC 27033 series card.
 
 - [NIST SP 800-215 Guide to DPA Hardening Governance](NIST_SP_800_215_DPA_HARDENING_GOVERNANCE.md)
 - [Digital Operational Resilience Act (DORA) Regulation (EU) 2022/2554 Governance](DORA_2022_2554_GOVERNANCE.md)
-- [ISO/IEC 27033-7:2023 Network Security — Wireless IP Network Security Governance](ISO_IEC_27033_7_2023_WIRELESS_IP_GOVERNANCE.md)
 
 ## 2026-09-07 ISO/IEC 38507:2022 AI governance, ISO/IEC TS 27007:2020 auditor guidelines, and ISO/IEC 38500:2024 corporate IT governance cards (Batch 100)
 
@@ -334,10 +335,10 @@ This family contains internal documentation conventions and guidance mapped to e
 - [ISO/IEC 27050-1:2019 — Electronic Discovery (e-Discovery) Governance](ISO_IEC_27050_1_2019_EDISCOVERY_GOVERNANCE.md)
 - [NIST SP 800-167 — Guide to Application Whitelisting Governance](NIST_SP_800_167_2015_APPLICATION_WHITELISTING_GOVERNANCE.md)
 
-## 2026-09-08 NIST SP 800-88 R1 media sanitization, ISO/IEC 27046:2016 big data security implementation, and NIST SP 800-181 R1 NICE workforce framework governance cards (Batch 107)
+## 2026-09-08 NIST SP 800-88 R1 media sanitization, ISO/IEC 27046 publication-status notice, and NIST SP 800-181 R1 NICE workforce framework governance cards (Batch 107)
 
 - [NIST SP 800-88 Rev. 1 — Guidelines for Media Sanitization Governance](NIST_SP_800_88_R1_MEDIA_SANITIZATION_GOVERNANCE.md)
-- [ISO/IEC 27046:2016 — Big Data Security and Privacy Implementation Guidelines Governance](ISO_IEC_27046_2016_BIG_DATA_SECURITY_IMPLEMENTATION_GOVERNANCE.md)
+- [ISO/IEC 27046 — Big Data Security and Privacy Implementation Guidelines Governance Notice](ISO_IEC_27046_2016_BIG_DATA_SECURITY_IMPLEMENTATION_GOVERNANCE.md)
 - [NIST SP 800-181 Rev. 1 — NICE Workforce Framework for Cybersecurity Governance](NIST_SP_800_181_R1_NICE_FRAMEWORK_GOVERNANCE.md)
 
 ## 2026-09-08 ISO/IEC 27011:2016 telecom ISMS and ISO/IEC 27019:2017 energy utility ISMS governance cards (Batch 108)
@@ -2030,7 +2031,6 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ISO IEC 27032 2023 CYBER GUIDANCE GOVERNANCE](ISO_IEC_27032_2023_CYBER_GUIDANCE_GOVERNANCE.md)
 - [ISO IEC 27033 1 NETWORK SECURITY VERSION TRANSITION GOVERNANCE](ISO_IEC_27033_1_NETWORK_SECURITY_VERSION_TRANSITION_GOVERNANCE.md)
 - [ISO IEC 27033 2022 NETWORK GOVERNANCE](ISO_IEC_27033_2022_NETWORK_GOVERNANCE.md)
-- [ISO IEC 27033 7 2023 WIRELESS IP GOVERNANCE](ISO_IEC_27033_7_2023_WIRELESS_IP_GOVERNANCE.md)
 - [ISO IEC 27034 1 2011 APP SECURITY GOVERNANCE](ISO_IEC_27034_1_2011_APP_SECURITY_GOVERNANCE.md)
 - [ISO IEC 27035 1 2023 INCIDENT GOVERNANCE](ISO_IEC_27035_1_2023_INCIDENT_GOVERNANCE.md)
 - [ISO IEC 27035 1 2023 INCIDENT MANAGEMENT GOVERNANCE](ISO_IEC_27035_1_2023_INCIDENT_MANAGEMENT_GOVERNANCE.md)

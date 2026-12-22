@@ -16,3 +16,4 @@ docs/knowledge/standards/ISO_IEC_27033_2022_NETWORK_GOVERNANCE.md	ISO/IEC 27033-
 docs/knowledge/standards/ISO_IEC_27033_2022_NETWORK_GOVERNANCE.md	ISO/IEC 27033-7:2024	status correction states no 2024 edition exists
 docs/knowledge/standards/ISO_IEC_38500_2015_IT_GOVERNANCE_GOVERNANCE.md	ISO/IEC 38500-1	status correction states the numbered parts do not exist
 docs/knowledge/standards/ISO_IEC_38500_2015_IT_GOVERNANCE_GOVERNANCE.md	ISO/IEC 38500-7	status correction states the numbered parts do not exist
+docs/knowledge/standards/ISO_IEC_27046_2016_BIG_DATA_SECURITY_IMPLEMENTATION_GOVERNANCE.md	ISO/IEC 27046:2016	status correction states the standard was never published
