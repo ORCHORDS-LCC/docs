@@ -34,7 +34,7 @@ ISO_RE = re.compile(
 )
 NIST_RE = re.compile(
     r"NIST\s+(?:SP|IR|CSWP|FIPS|AI|TN|TR)\s+\d{3,4}(?:-\d+)?[A-Za-z]?(?:-\d+)?"
-    r"(?:\s*Rev\.?\s*\d+)?(?![0-9A-Za-z])"
+    r"(?:[rR]\d+)?(?:\s*Rev\.?\s*\d+)?(?![0-9A-Za-z])"
 )
 CITE_RE = re.compile(ISO_RE.pattern + "|" + NIST_RE.pattern)
 

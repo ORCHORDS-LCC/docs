@@ -54,6 +54,9 @@ class GateTests(unittest.TestCase):
         self.assertEqual(unknown, {})
         errors, _, _ = self._run("See NIST FIPS 180-5 and NIST SP 800-37 Rev. 3.")
         self.assertEqual(sorted(e[1] for e in errors), ["NIST FIPS 180-5", "NIST SP 800-37 Rev. 3"])
+        errors, _, unknown = self._run("See NIST SP 800-161r1 and NIST SP 800-53r5.")
+        self.assertEqual(errors, [])
+        self.assertEqual(unknown, {})
 
     def test_exemptions_skip_known_corrective_mentions(self):
         with tempfile.TemporaryDirectory() as td:

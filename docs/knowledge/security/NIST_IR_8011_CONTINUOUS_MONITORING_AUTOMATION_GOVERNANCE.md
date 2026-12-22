@@ -1,8 +1,8 @@
-# NIST IR 8011 Continuous Monitoring Automation Governance
+# NIST IR 8011 Security Control Assessment Automation Governance
 
 ## Purpose
 
-Govern the application of the NIST IR 8011 series (Automation Support for Security Control Monitoring) so that continuous monitoring is implemented as an automated, data-driven discipline: defined control correlates and metrics collected by automation, analyzed against thresholds, and fed to risk decisions — replacing point-in-time assessment sampling.
+Govern the application of the NIST IR 8011 series (Automation Support for Security Control Assessments) so that security control assessment and ongoing monitoring are implemented as an automated, data-driven discipline: defined control correlates and metrics collected by automation, analyzed against thresholds, and fed to risk decisions — replacing point-in-time assessment sampling.
 
 ## Scope
 
@@ -41,7 +41,7 @@ Applies to the studio's continuous monitoring program for security controls. Cov
 
 ## Limitations
 
-- IR 8011 addresses automation of monitoring; the program strategy — what to monitor and why — comes from SP 800-137.
+- IR 8011 addresses automation of security control assessments; the program strategy — what to monitor and why — comes from SP 800-137.
 - Automation coverage is incomplete for judgment-heavy controls; those remain assessed periodically rather than continuously.
 - Metric sprawl is the failure mode: every metric adds maintenance; monitor the controls that matter to risk decisions.
 
@@ -51,8 +51,10 @@ This article is part of the security leaf. Cross-reference: `MITRE_ATTACK_ENTERP
 
 ## Canonical sources
 
-- NIST IR 8011 Vol 1 — Automation Support for Security Control Monitoring: https://csrc.nist.gov/pubs/ir/8011/vol-1/final
-- NIST IR 8011 Vol 2 — Identification and Authentication: https://csrc.nist.gov/pubs/ir/8011/vol-2/1/final
+- NIST IR 8011 Vol. 1 — Automation Support for Security Control Assessments: Volume 1: Overview: https://csrc.nist.gov/pubs/ir/8011/v1/final
+- NIST IR 8011 Vol. 2 — Automation Support for Security Control Assessments: Hardware Asset Management: https://csrc.nist.gov/pubs/ir/8011/v2/final
+- NIST IR 8011 Vol. 3 — Automation Support for Security Control Assessments: Software Asset Management: https://csrc.nist.gov/pubs/ir/8011/v3/final
+- NIST IR 8011 Vol. 4 — Automation Support for Security Control Assessments: Software Vulnerability Management: https://csrc.nist.gov/pubs/ir/8011/v4/final
 - NIST SP 800-137 — Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-137/final
 - NIST SP 800-137A — Managing ISCM Programs (draft line): https://csrc.nist.gov/pubs/sp/800/137a/ipd
 - NIST SP 800-37 Rev 2 — Risk Management Framework: https://csrc.nist.gov/pubs/sp/800-37/rev-2/final
