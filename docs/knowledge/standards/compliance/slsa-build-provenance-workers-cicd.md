@@ -8,7 +8,7 @@
 
 ## Symptom / Use-case
 
-A software supply chain audit (NIST SP 800-161 Rev. 11, EU Cyber Resilience Act Article 13, FedRAMP Rev 5 SA-12) asks you to demonstrate that the Cloudflare Worker code running in production was built from the exact source commit it claims, was not tampered with between the build and the deployment, and that the build itself ran in a verifiable, isolated environment. Without provenance attestations, you can only provide "trust me" assertions. Downstream enterprise customers and government procurement officers increasingly require SLSA Build Level 2 or 3 as a contractual condition.
+A software supply chain audit (NIST SP 800-161 Rev. 1, EU Cyber Resilience Act Article 13, FedRAMP Rev 5 SA-12) asks you to demonstrate that the Cloudflare Worker code running in production was built from the exact source commit it claims, was not tampered with between the build and the deployment, and that the build itself ran in a verifiable, isolated environment. Without provenance attestations, you can only provide "trust me" assertions. Downstream enterprise customers and government procurement officers increasingly require SLSA Build Level 2 or 3 as a contractual condition.
 
 ---
 
@@ -320,6 +320,6 @@ cat sbom.cdx.json | jq '.metadata.timestamp'
 - SLSA GitHub Generator — https://github.com/slsa-framework/slsa-github-generator
 - in-toto specification — https://in-toto.io/
 - Sigstore Cosign / Rekor transparency log — https://www.sigstore.dev/
-- NIST SP 800-161 Rev. 11 — Cybersecurity Supply Chain Risk Management for Systems and Organizations
+- NIST SP 800-161 Rev. 1 — Cybersecurity Supply Chain Risk Management for Systems and Organizations
 - EU Cyber Resilience Act (2024/2847) Article 13 — security requirements for products with digital elements
 - Cloudflare Workers Versions and Deployments API — https://developers.cloudflare.com/workers/configuration/versions-and-deployments/

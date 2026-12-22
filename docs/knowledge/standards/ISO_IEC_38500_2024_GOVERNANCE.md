@@ -2,12 +2,12 @@
 
 ## 1. Scope
 
-This card governs ORCHORDS adoption of ISO/IEC 38500:2024 ("Information technology — Governance of IT for the organization") for board-level and executive-level governance of information technology. It supersedes the 2015 edition and aligns with ISO/IEC 38500-1 (concepts) and ISO/IEC 38500-2 (framework and model).
+This card governs ORCHORDS adoption of ISO/IEC 38500:2024 ("Information technology — Governance of IT for the organization") for board-level and executive-level governance of information technology. It supersedes the 2015 edition and is supported by ISO/IEC TS 38501:2015 (implementation guide) and ISO/IEC TR 38502:2017 (framework and model); ISO/IEC 38500 has no numbered parts.
 
 ## 2. Normative references
 
 - ISO/IEC 38500:2024 (third edition).
-- ISO/IEC 38505:2017 — Governance of data.
+- ISO/IEC 38505-1:2017 — Governance of data.
 - ISO/IEC 38507:2022 — Governance implications of AI.
 - ISO/IEC 30121:2015 — Governance of digital forensic risk framework.
 - COBIT 2019 — ISACA's governance of enterprise IT framework (mapping reference).

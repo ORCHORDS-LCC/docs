@@ -1,29 +1,33 @@
 ---
-title: ISO/TS 22600:2014 Health Informatics — Privilege Management and Access Control Governance
+title: ISO 22600:2014 Health Informatics — Privilege Management and Access Control Governance
 owner: Knowledge Engineering
 status: approved
 classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/TS 22600-1:2014 (Principles and policies), ISO/TS 22600-2:2014 (Formal models), ISO/TS 22600-3:2014 (Implementation guidance); https://www.iso.org/standard/62653.html, https://www.iso.org/standard/62654.html, https://www.iso.org/standard/62655.html
+source: ISO 22600-1:2014 (Principles and policies), ISO 22600-2:2014 (Formal models), ISO 22600-3:2014 (Implementation guidance); https://www.iso.org/standard/62653.html, https://www.iso.org/standard/62654.html, https://www.iso.org/standard/62655.html
 ---
 
-# ISO/TS 22600:2014 Health Informatics — Privilege Management and Access Control Governance
+# ISO 22600:2014 Health Informatics — Privilege Management and Access Control Governance
 
 ## Scope
 
-This card governs how `orchords-docs` evaluates health-informatics reference architectures against ISO/TS 22600:2014 — the technical specification for privilege management and access control. It is the reference input for any KB card that touches healthcare data (PHI / ePHI), clinical information systems, or healthcare interoperability standards.
+This card governs how `orchords-docs` evaluates health-informatics reference architectures against ISO 22600:2014 — the technical specification for privilege management and access control. It is the reference input for any KB card that touches healthcare data (PHI / ePHI), clinical information systems, or healthcare interoperability standards.
+
+## Status correction
+
+Earlier revisions of this card used the ISO/TS 22600 prefix. The 2006 editions were Technical Specifications, but the current 2014 editions are full International Standards: ISO 22600-1:2014, ISO 22600-2:2014, and ISO 22600-3:2014. Corrected on 2026-12-22.
 
 ## Why this card exists
 
-ISO/TS 22600 is the bridge between the ISO/IEC 27000 series (general ISMS) and the HL7 / IHE / ISO 13606 health-informatics stack. Without a card binding to 22600, the KB recommends health-care patterns that the auditor cannot reconcile to the standard.
+ISO 22600 is the bridge between the ISO/IEC 27000 series (general ISMS) and the HL7 / IHE / ISO 13606 health-informatics stack. Without a card binding to 22600, the KB recommends health-care patterns that the auditor cannot reconcile to the standard.
 
 ## Document set
 
-- **ISO/TS 22600-1:2014** — Principles and policies (overview, concepts).
-- **ISO/TS 22600-2:2014** — Formal models (RBAC, attribute-based access control).
-- **ISO/TS 22600-3:2014** — Implementation guidance (data structures, certificate format, message exchange).
+- **ISO 22600-1:2014** — Principles and policies (overview, concepts).
+- **ISO 22600-2:2014** — Formal models (RBAC, attribute-based access control).
+- **ISO 22600-3:2014** — Implementation guidance (data structures, certificate format, message exchange).
 
 References: `https://www.iso.org/standard/62653.html` (Part 1), `https://www.iso.org/standard/62654.html` (Part 2), `https://www.iso.org/standard/62655.html` (Part 3).
 
@@ -40,7 +44,7 @@ References: `https://www.iso.org/standard/62653.html` (Part 1), `https://www.iso
 
 ## Privilege Management Infrastructure (PMI)
 
-ISO/TS 22600 specifies a PMI that mirrors the PKI concept:
+ISO 22600 specifies a PMI that mirrors the PKI concept:
 
 - **Attribute Authority (AA)** — issues privilege attributes to subjects.
 - **Privilege Holder (PH)** — the subject that holds the privilege attribute.
@@ -52,7 +56,7 @@ The PMI uses X.509 attribute certificates (RFC 5755) to bind role + privilege + 
 
 ## RBAC and ABAC
 
-ISO/TS 22600 supports both:
+ISO 22600 supports both:
 
 - **RBAC (Role-Based Access Control)** — permissions are assigned to roles, roles are assigned to users. Static decision.
 - **ABAC (Attribute-Based Access Control)** — decisions are based on attributes of subject, object, action, environment. Dynamic decision.
@@ -84,7 +88,7 @@ A reference architecture that handles PHI must specify which model is in scope. 
 
 ## Mandatory pre-flight (before adopting a new health-informatics component)
 
-1. The component is conformant to ISO/TS 22600 (or a profile thereof).
+1. The component is conformant to ISO 22600 (or a profile thereof).
 2. The role catalog is published and reviewed.
 3. The PMI hierarchy is documented (Root AA, Subordinate AAs, leaf AAs).
 4. Break-glass access is governed by the policy above.
@@ -113,9 +117,9 @@ Every 180 days:
 
 ## Sources
 
-- ISO/TS 22600-1:2014: `https://www.iso.org/standard/62653.html`
-- ISO/TS 22600-2:2014: `https://www.iso.org/standard/62654.html`
-- ISO/TS 22600-3:2014: `https://www.iso.org/standard/62655.html`
+- ISO 22600-1:2014: `https://www.iso.org/standard/62653.html`
+- ISO 22600-2:2014: `https://www.iso.org/standard/62654.html`
+- ISO 22600-3:2014: `https://www.iso.org/standard/62655.html`
 - RFC 5755 (Attribute Certificate Profile): `https://www.rfc-editor.org/rfc/rfc5755`
 - ISO 13606-1:2019 (EHR communication): `https://www.iso.org/standard/67868.html`
 - HL7 FHIR Consent resource: `http://hl7.org/fhir/consent.html`

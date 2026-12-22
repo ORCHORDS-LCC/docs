@@ -18,6 +18,6 @@ Enable a system to swap cryptographic algorithms, key lengths, and primitives wi
 ## Source basis
 
 - NIST SP 800-131A Rev. 2 (March 2024).
-- NIST FIPS 140-3, FIPS 180-5, FIPS 186-5, FIPS 197, FIPS 202, FIPS 203, FIPS 204, FIPS 205.
+- NIST FIPS 140-3, FIPS 180-4, FIPS 186-5, FIPS 197, FIPS 202, FIPS 203, FIPS 204, FIPS 205.
 - NSA CNSA 2.0.
 - IETF RFC 7696 (Guidelines for Cryptographic Algorithm Agility).

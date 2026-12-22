@@ -48,6 +48,13 @@ class GateTests(unittest.TestCase):
         errors, _, _ = self._run("See ISO/IEC/IEEE 12207:2024.")
         self.assertEqual([e[1] for e in errors], ["ISO/IEC/IEEE 12207:2024"])
 
+    def test_nist_long_and_suffixed_designators_are_matched(self):
+        errors, _, unknown = self._run("See NIST IR 8259A and NIST SP 800-63B-4.")
+        self.assertEqual(errors, [])
+        self.assertEqual(unknown, {})
+        errors, _, _ = self._run("See NIST FIPS 180-5 and NIST SP 800-37 Rev. 3.")
+        self.assertEqual(sorted(e[1] for e in errors), ["NIST FIPS 180-5", "NIST SP 800-37 Rev. 3"])
+
     def test_exemptions_skip_known_corrective_mentions(self):
         with tempfile.TemporaryDirectory() as td:
             p = Path(td) / "card.md"

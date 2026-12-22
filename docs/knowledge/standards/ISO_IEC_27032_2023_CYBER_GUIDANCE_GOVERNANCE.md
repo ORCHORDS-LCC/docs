@@ -8,7 +8,7 @@ This card governs ORCHORDS adoption of ISO/IEC 27032:2023 ("Information technolo
 
 - ISO/IEC 27032:2023 (third edition).
 - ISO/IEC 27001:2022, ISO/IEC 27002:2022.
-- NIST SP 800-44 Rev. 2 (public web server security).
+- NIST SP 800-44 Version 2 (public web server security).
 - NIST SP 800-95 (web services security).
 - OWASP ASVS v4.0.
 

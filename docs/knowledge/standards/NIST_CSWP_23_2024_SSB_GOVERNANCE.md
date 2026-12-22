@@ -36,7 +36,7 @@ forcing them to take the producer's word for it.
 | Title | Cybersecurity White Paper: A Reference Architecture for Supply Chain Risk Management |
 | Identifier | NIST CSWP 23 |
 | Publication | October 2024 |
-| Companion | NIST SP 800-218 Rev. 1 (SSDF v1.1), EO 14028, NIST SP 800-161 Rev. 1 |
+| Companion | NIST SP 800-218 (SSDF v1.1), EO 14028, NIST SP 800-161 Rev. 1 |
 | Focus | Supply chain risk management reference architecture, SBOM distribution, provenance |
 | Builds on | CISA ICT SCRM Task Force outputs, NTIA SBOM framing, CycloneDX and SPDX |
 | Audience | Producers, consumers, repository operators, governance authorities |
@@ -105,7 +105,7 @@ even when the answer is `not_affected`.
 - **NIST SP 800-161 Rev. 1 (Cybersecurity Supply Chain Risk Management
   Practices).** CSWP 23 is the architectural companion to SP 800-161.
   Reviews must cite both.
-- **NIST SP 800-218 Rev. 1 (SSDF v1.1).** Practices in the four SSDF
+- **NIST SP 800-218 (SSDF v1.1).** Practices in the four SSDF
   groups (PO, PS, PW, RV) must be referenced when CSWP 23 controls are
   assessed.
 - **ISO/IEC 27036.** External supplier relationships are tracked under
@@ -149,5 +149,5 @@ even when the answer is `not_affected`.
 
 CSWP 23 (October 2024) is the reference architecture. EO 14028
 (May 2021) is the policy driver. SLSA v1.0 (August 2024) is the
-provenance specification. NIST SP 800-161 Rev. 1 and SP 800-218 Rev. 1
+provenance specification. NIST SP 800-161 Rev. 1 and SP 800-218
 are the operational companions.

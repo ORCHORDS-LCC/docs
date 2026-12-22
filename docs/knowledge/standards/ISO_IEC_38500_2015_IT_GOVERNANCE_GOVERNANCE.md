@@ -6,7 +6,7 @@ ISO/IEC 38500:2015 provides principles for the governance of information technol
 
 ## Current context and source status
 
-ISO/IEC 38500:2015 was published as the second edition, replacing ISO/IEC 38500:2008. The standard is a governance standard, not a management system standard; it is not certifiable. It is supported by ISO/IEC 38500-1 through ISO/IEC 38500-7 implementation guides, some of which are still in draft. Verify the current ISO/IEC 38500 family status before treating any sub-standard identifier as a current requirement.
+ISO/IEC 38500:2015 was published as the second edition, replacing ISO/IEC 38500:2008. The standard is a governance standard, not a management system standard; it is not certifiable. It is supported by separate guidance documents — ISO/IEC TS 38501:2015 (Implementation guide) and ISO/IEC TR 38502:2017 (Framework and model). ISO/IEC 38500 has no numbered parts; earlier revisions of this card cited ISO/IEC 38500-1 through ISO/IEC 38500-7, which do not exist. Corrected on 2026-12-22.
 
 ## Governance workflow and controls
 

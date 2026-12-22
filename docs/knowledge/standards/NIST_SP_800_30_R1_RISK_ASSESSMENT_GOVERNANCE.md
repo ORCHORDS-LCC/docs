@@ -52,6 +52,6 @@ Common defects include stale threat intelligence, missing tier-cross-references,
 
 ## Companion documents
 
-- NIST_SP_800_37_R3_RMF_GOVERNANCE.md
+- compliance/nist-sp-800-37r2-risk-management-framework.md
 - ISO_IEC_31000_2018_RISK_MANAGEMENT_GOVERNANCE.md
 - NIST_SP_800_39_R1_RISK_HIERARCHY_GOVERNANCE.md

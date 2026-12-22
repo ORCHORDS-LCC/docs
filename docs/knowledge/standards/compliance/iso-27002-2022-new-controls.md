@@ -21,7 +21,7 @@ The 11 new controls:
 10. 8.23 Web filtering — block known-malicious domains; content filtering on corporate network
 11. 8.28 Secure coding — OWASP guidelines; security code review; SAST/DAST in CI/CD pipeline
 
-Transition deadline: Organizations certified to ISO 27001:2013 had until October 2025 to transition to 27001:2022 (which references 27002:2022). All new certifications use 2022 standard.
+Transition deadline: Organizations certified to ISO/IEC 27001:2013 had until October 2025 to transition to 27001:2022 (which references 27002:2022). All new certifications use 2022 standard.
 
 ## Gotchas
 - Old Annex A numbering no longer valid — SoA must use 2022 control numbers

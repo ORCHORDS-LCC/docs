@@ -35,7 +35,7 @@ Applies to deployments in Germany, services delivered to German public-sector cl
 - The pattern is a governance skeleton; organisations pursuing ISO 27001 certification on the basis of IT-Grundschutz should follow BSI's official cross-mapping.
 
 ## Scope note
-This article is part of the security leaf. Cross-reference: NIST_SP_800_218A_SSDF_TAGGING_GOVERNANCE.md, NIST_IR_8441_CYBERSUPPLY_CHAIN_RISK_GOVERNANCE.md, ISO_IEC_27035_3_2023_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md.
+This article is part of the security leaf. Cross-reference: NIST_SP_800_218A_SSDF_TAGGING_GOVERNANCE.md, ISO_IEC_27035_3_2023_INCIDENT_RESPONSE_EXERCISES_GOVERNANCE.md.
 
 ## Canonical sources
 - BSI IT-Grundschutz (in English): https://www.bsi.bund.de/EN/Themen/ITGrundschutz/itgrundschutz_node.html

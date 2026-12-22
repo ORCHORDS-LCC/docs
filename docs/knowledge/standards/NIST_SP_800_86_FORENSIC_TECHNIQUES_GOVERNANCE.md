@@ -17,7 +17,7 @@ NIST Special Publication 800-86, *Guide to Integrating Forensic Techniques into 
 
 ## Current context and source status
 
-SP 800-86 was published in September 2006 and has not been revised as of September 2026. The 2006 edition remains the normative reference; newer forensic guidance has been issued in NIST IR 8389 and the current ISO/IEC 27037/27042/27043 stack. Profiles that reference SP 800-86 should call out the publication date and identify the companion documents that update the operational guidance.
+SP 800-86 was published in September 2006 and has not been revised as of September 2026. The 2006 edition remains the normative reference; no successor to SP 800-86 has been published, and the current ISO/IEC 27037/27042/27043 stack covers related digital-evidence guidance. Profiles that reference SP 800-86 should call out the publication date and identify the companion documents that update the operational guidance.
 
 ## Governance workflow and controls
 

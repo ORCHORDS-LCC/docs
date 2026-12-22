@@ -8,7 +8,7 @@
 ISO 27001 requires a documented risk assessment process that produces consistent, comparable results. The standard is methodology-agnostic but prescribes required outputs.
 
 ## Pattern / Solution
-Risk assessment framework (ISO 27005-aligned):
+Risk assessment framework (ISO/IEC 27005-aligned):
 
 1. Establish context:
    - Define risk criteria: likelihood scale (1-5), impact scale (1-5), risk appetite threshold

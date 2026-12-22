@@ -6,24 +6,24 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-63B Rev. 3 (June 2017, errata update 2020) — Digital Identity Guidelines — Authentication and Lifecycle; https://pages.nist.gov/800-63-3/sp800-63b.html
+source: NIST SP 800-63B-4 (August 2025) — Digital Identity Guidelines — Authentication and Authenticator Management; https://csrc.nist.gov/pubs/sp/800/63/b/4/final
 ---
 
 # NIST SP 800-63B Digital Identity Guidelines — Authentication and Lifecycle Governance
 
 ## Scope
 
-This card governs how `orchords-docs` evaluates authentication assurance levels and identity lifecycle against NIST SP 800-63B Rev. 3. It is the reference input for any KB card that touches authenticators, password policy, MFA, or session management.
+This card governs how `orchords-docs` evaluates authentication assurance levels and identity lifecycle against NIST SP 800-63B-4 (August 2025), the current revision. Rev. 3 (2017) is superseded and remains only for legacy transitions. It is the reference input for any KB card that touches authenticators, password policy, MFA, or session management.
 
 ## Why this card exists
 
-NIST SP 800-63B Rev. 3 (with 2020 errata) is the canonical US federal authentication guideline. Without an explicit card, the KB cites 800-63B practices that ignore the password complexity pivot (length over entropy rules) and the authenticator taxonomy.
+NIST SP 800-63B-4 (August 2025) is the current US federal authentication guideline; Rev. 3 (2017, with 2020 errata) is superseded. Without an explicit card, the KB cites 800-63B practices that ignore the password complexity pivot (length over entropy rules) and the authenticator taxonomy.
 
 ## Document set
 
-- **NIST SP 800-63B Rev. 3** (June 2017, errata 2020) — Authentication and Lifecycle.
+- **NIST SP 800-63B-4** (August 2025) — Authentication and Authenticator Management.
 
-References: `https://pages.nist.gov/800-63-3/sp800-63b.html`.
+References: `https://csrc.nist.gov/pubs/sp/800/63/b/4/final`.
 
 ## Assurance levels
 
@@ -57,7 +57,7 @@ References: `https://pages.nist.gov/800-63-3/sp800-63b.html`.
 | Knowledge-based auth | NOT PERMITTED |
 | Composition rules | encouraged (longer passphrases) |
 
-References: `https://pages.nist.gov/800-63-3/sp800-63b.html#-5111-memorized-secret-verifiers`.
+References: `https://csrc.nist.gov/pubs/sp/800/63/b/4/final`.
 
 ## Session management
 

@@ -58,4 +58,4 @@ ISO/IEC 27036-2:2022 aligns with ISO/IEC 27002:2022 (controls applicable to supp
 - Track supplier non-conformities in the issue tracker; treat unresolved non-conformities as a procurement-blocker.
 - Report supplier-cybersecurity status to the executive risk committee at a documented cadence (default quarterly).
 
-References: ISO/IEC 27036-2:2022; ISO/IEC 27036-3:2013; ISO/IEC 27036-4:2016; ISO/IEC 27001:2022; ISO/IEC 27002:2022; NIST SP 800-161 Rev. 1 (C-SCRM); NIST SP 800-218 v1.1 (SSDF); EU CRA Regulation 2024/2847.
+References: ISO/IEC 27036-2:2022; ISO/IEC 27036-3:2023; ISO/IEC 27036-4:2016; ISO/IEC 27001:2022; ISO/IEC 27002:2022; NIST SP 800-161 Rev. 1 (C-SCRM); NIST SP 800-218 v1.1 (SSDF); EU CRA Regulation 2024/2847.

@@ -11,7 +11,7 @@ eIDAS 2.0 mandates EU Digital Identity Wallets (EUDIW) that member states must o
 EU Digital Identity Wallet (EUDIW):
 - Mobile app issued by or under supervision of member state
 - Contains: national eID, professional qualifications, diplomas, driving license, prescriptions
-- Architecture: selective disclosure (reveal only needed attributes); ISO 18013-5 / SD-JWT W3C VC
+- Architecture: selective disclosure (reveal only needed attributes); ISO/IEC 18013-5 / SD-JWT W3C VC
 
 Who must accept EUDIW:
 - Very Large Online Platforms (>45M EU users) — mandatory by 2026
