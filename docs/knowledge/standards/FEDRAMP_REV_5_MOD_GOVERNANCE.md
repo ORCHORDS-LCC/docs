@@ -51,7 +51,7 @@ Common defects include treating Rev. 4 controls as identical to Rev. 5 (the renu
 
 - FedRAMP Rev. 5 baseline materials (2023).
 - NIST SP 800-53 Rev. 5 (control catalog reference).
-- NIST SP 800-37 Rev. 3 (RMF).
+- NIST SP 800-37 Rev. 2 (RMF).
 - NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024) (supply chain).
 - FedRAMP Continuous Monitoring Strategy Guide.
 - FIPS 140-3 / SP 800-131A:2024.

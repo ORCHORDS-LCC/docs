@@ -35,7 +35,7 @@ Applies to every software artefact produced by the studio — source files, buil
 - Tagging alone does not validate that the practice is implemented effectively — manual review and evidence inspection are still necessary.
 
 ## Scope note
-This article is part of the security leaf. Cross-reference: NIST_SP_800_161_R1_C_SCRM_PROGRAM_GOVERNANCE.md, NIST_IR_8441_CYBERSUPPLY_CHAIN_RISK_GOVERNANCE.md, NIST_SP_800_61_R3_INCIDENT_LEGAL_COORDINATION_GOVERNANCE.md.
+This article is part of the security leaf. Cross-reference: NIST_SP_800_161_R1_C_SCRM_PROGRAM_GOVERNANCE.md, NIST_SP_800_61_R3_INCIDENT_LEGAL_COORDINATION_GOVERNANCE.md.
 
 ## Canonical sources
 - NIST SP 800-218 (SSDF v1.1): https://csrc.nist.gov/pubs/sp/800/218/final

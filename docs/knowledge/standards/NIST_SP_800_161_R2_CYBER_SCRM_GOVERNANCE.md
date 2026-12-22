@@ -2,7 +2,7 @@
 
 ## Status correction
 
-The file name of this card retains `R2` so that existing cross-references keep resolving. NIST has not published SP 800-161 Rev. 2. The current publication is NIST SP 800-161 Rev. 11-upd1, *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations* (May 2022, including updates as of 11-01-2024). Corrected on 2026-12-12.
+The file name of this card retains `R2` so that existing cross-references keep resolving. NIST has not published SP 800-161 Rev. 2. The current publication is NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024), *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations* (May 2022). Corrected on 2026-12-12; revision-number typo fixed on 2026-12-22.
 
 ## Purpose
 
@@ -10,7 +10,7 @@ NIST SP 800-161 Rev. 1 (May 2022, including updates as of 11-01-2024) provides g
 
 ## Current context and source status
 
-SP 800-161 Rev. 1 supersedes the 2015 first edition and responds to Executive Order 14028. NIST withdrew the original May 2022 version on 1 November 2024 and reissued it with updates; the current publication is NIST SP 800-161 Rev. 11-upd1. It is the canonical reference for C-SCRM practices and overlays. Verify current revision status before treating specific control lists as authoritative.
+SP 800-161 Rev. 1 supersedes the 2015 first edition and responds to Executive Order 14028. NIST withdrew the original May 2022 version on 1 November 2024 and reissued it with updates; the current publication is NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024). It is the canonical reference for C-SCRM practices and overlays. Verify current revision status before treating specific control lists as authoritative.
 
 ## Governance workflow and controls
 

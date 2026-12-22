@@ -28,7 +28,7 @@ NIST SP 800-207A extends NIST SP 800-207 (Zero Trust Architecture) with guidance
 | Primary document | NIST SP 800-207A, *Zero Trust Architecture for Multi-Cloud Environments* |
 | Publisher | NIST Computer Security Resource Center (CSRC) |
 | Status | Published |
-| Companion artifacts | NIST SP 800-207, NIST SP 800-63 Rev. 3, NIST SP 800-53 Rev. 5, NIST SP 800-204C |
+| Companion artifacts | NIST SP 800-207, NIST SP 800-63-4, NIST SP 800-53 Rev. 5, NIST SP 800-204C |
 | Source URL | https://csrc.nist.gov/pubs/sp/800/207/a/final |
 
 ## Current context and source status
@@ -43,7 +43,7 @@ SP 800-207A was published to address multi-cloud adoption patterns that exceeded
 4. Use standardized attribute schemas (for example, SCIM, SAML assertions, OIDC claims) across clouds.
 5. Apply consistent policy enforcement across egress paths, including inter-cloud egress and on-premises egress.
 6. Bind to SP 800-207 for the general zero-trust principles (subject, resource, action, context).
-7. Bind to SP 800-63 Rev. 3 for the identity assurance level (IAL), authenticator assurance level (AAL), and federation assurance level (FAL).
+7. Bind to SP 800-63-4 for the identity assurance level (IAL), authenticator assurance level (AAL), and federation assurance level (FAL).
 8. Bind to SP 800-53 Rev. 5 access-control family for the control catalog.
 9. Document data-residency and regulatory constraints and reflect them in the policy.
 10. Document deviations with approver, scope, expiration, compensating controls, and review schedule.

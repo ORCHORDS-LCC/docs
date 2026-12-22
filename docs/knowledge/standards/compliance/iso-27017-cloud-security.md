@@ -1,6 +1,6 @@
 # iso-27017-cloud-security
 
-**Issue:** Implementing ISO 27017:2015 cloud-specific information security controls
+**Issue:** Implementing ISO/IEC 27017:2015 cloud-specific information security controls
 **Date:** 2026-08-11
 **Status:** documented
 

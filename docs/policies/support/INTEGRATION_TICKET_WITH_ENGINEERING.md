@@ -74,5 +74,5 @@ The integration path SHOULD be audited for cases sent without sufficient evidenc
 
 - ITIL 4 Foundation, *Incident Management* and *Problem Management* practices, https://www.axelos.com/certifications/itl-service-management/itil-4-foundation
 - ISTQB / ISO/IEC/IEEE 29119 series — Software testing standards, https://www.iso.org/standard/81291.html
-- NIST SP 800-218 Rev. 1, *Secure Software Development Framework (SSDF) Version 1.1*, https://csrc.nist.gov/Projects/ssdf
+- NIST SP 800-218 (SSDF v1.1), *Secure Software Development Framework (SSDF) Version 1.1*, https://csrc.nist.gov/Projects/ssdf
 - Project Management Institute, *Practice Standard for Project Configuration Management*, https://www.pmi.org/

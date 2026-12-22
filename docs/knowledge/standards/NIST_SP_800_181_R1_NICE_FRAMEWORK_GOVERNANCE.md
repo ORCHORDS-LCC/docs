@@ -10,7 +10,7 @@ This card governs the application of NIST Special Publication 800-181 Revision 1
 - NIST SP 800-181 (initial) — Workforce Framework for Cybersecurity, 2017.
 - NIST SP 800-55 Rev. 1 — Performance Measurement Guide for Information Security.
 - NIST SP 800-50 Rev. 1 — Building a Cybersecurity and Privacy Learning Program.
-- NIST SP 800-16 Rev. 1 — A Role-Based Model for Federal Information Technology / Cybersecurity Training.
+- NIST SP 800-16 Rev. 1 (Initial Public Draft) — A Role-Based Model for Federal Information Technology / Cybersecurity Training.
 - O*NET / SOC aligned competency references for cross-occupation comparison.
 
 ## 3. Terms and definitions
@@ -28,7 +28,7 @@ This card governs the application of NIST Special Publication 800-181 Revision 1
 
 The NICE Framework is a workforce-focused reference rather than a control framework. It separates the description of cybersecurity work from the personnel processes that staff, develop, and assess that work. NIST SP 800-181 Rev. 1 reorganised the prior 2017 structure around seven Categories and a refined set of Work Roles, while retaining and updating the TKSA building blocks. The Rev. 1 release emphasised modular use: organisations can adopt Categories, Work Roles, or individual TKSAs without committing to the entire taxonomy.
 
-The core concepts align workforce activities to organisational outcomes. Categories group roles by dominant function. Work Roles group the TKSAs required to perform that role. TKSAs provide a measurable substrate for hiring, training, and assessment. The framework is intended to interoperate with learning program design (NIST SP 800-50 Rev. 1), role-based training (NIST SP 800-16 Rev. 1), and performance measurement (NIST SP 800-55 Rev. 1). It does not prescribe job titles or organisational structures, which remain the responsibility of each organisation.
+The core concepts align workforce activities to organisational outcomes. Categories group roles by dominant function. Work Roles group the TKSAs required to perform that role. TKSAs provide a measurable substrate for hiring, training, and assessment. The framework is intended to interoperate with learning program design (NIST SP 800-50 Rev. 1), role-based training (NIST SP 800-16 Rev. 1 draft), and performance measurement (NIST SP 800-55 Rev. 1). It does not prescribe job titles or organisational structures, which remain the responsibility of each organisation.
 
 For governance, the framework functions as a controlled vocabulary. All cybersecurity job descriptions, learning paths, performance goals, and capability assessments should reference NICE Work Roles and TKSAs by their canonical identifiers so that workforce analytics are comparable across teams and over time. Where business-as-usual teams still operate against the 2017 Work Roles, the migration path to Rev. 1 should be explicit, mapping old Work Roles to Rev. 1 roles and identifying the gaps that additional TKSAs fill.
 

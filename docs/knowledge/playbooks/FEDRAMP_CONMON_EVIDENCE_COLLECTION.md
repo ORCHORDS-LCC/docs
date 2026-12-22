@@ -10,7 +10,7 @@ Operate the FedRAMP Rev. 5 continuous-monitoring programme and produce monthly /
    - POA&M update: open items, severity, scheduled close date, residual risk; align to FedRAMP POA&M template.
    - Plan-of-action follow-up: confirm Critical / High remediation within SLA (Critical 30 days; High 90 days; Moderate 180 days).
 3. Quarterly:
-   - Significant-change assessment screening per NIST SP 800-37 Rev. 3; trigger full assessment when warranted.
+   - Significant-change assessment screening per NIST SP 800-37 Rev. 2; trigger full assessment when warranted.
    - Configuration / patch verification (CIS / SCAP where applicable).
 4. Annual:
    - Annual assessment by an accredited 3PAO; deliver Security Assessment Report (SAR).
@@ -24,5 +24,5 @@ Operate the FedRAMP Rev. 5 continuous-monitoring programme and produce monthly /
 
 ## Source basis
 - FedRAMP Rev. 5 baseline materials.
-- NIST SP 800-53 Rev. 5; NIST SP 800-37 Rev. 3; NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024).
+- NIST SP 800-53 Rev. 5; NIST SP 800-37 Rev. 2; NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024).
 - FedRAMP ConMon Strategy Guide; FIPS 140-3; NIST SP 800-131A:2024.

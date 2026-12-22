@@ -13,15 +13,15 @@ source: "NIST FIPS 202 (August 2015); https://csrc.nist.gov/pubs/fips/202/final"
 
 ## Purpose
 
-NIST Federal Information Processing Standard 202, *SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions*, specifies the Keccak-p permutation-based sponge construction used by the SHA-3 hash functions (SHA3-224, SHA3-256, SHA3-384, SHA3-512) and the two extendable-output functions SHAKE128 and SHAKE256. FIPS 202 was published in August 2015 and complements FIPS 180-5.
+NIST Federal Information Processing Standard 202, *SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions*, specifies the Keccak-p permutation-based sponge construction used by the SHA-3 hash functions (SHA3-224, SHA3-256, SHA3-384, SHA3-512) and the two extendable-output functions SHAKE128 and SHAKE256. FIPS 202 was published in August 2015 and complements FIPS 180-4 (which specifies the separate SHA-1 and SHA-2 families).
 
 ## Current context and source status
 
-FIPS 202 (August 2015) is the current SHA-3 Standard. As of September 2026, no successor is in active draft. Profiles should reference FIPS 202 by version together with FIPS 180-5 (which defines the SHA-3 hash function families built on the FIPS 202 permutation).
+FIPS 202 (August 2015) is the current SHA-3 Standard. As of September 2026, no successor is in active draft. Profiles should reference FIPS 202 by version; the SHA-3 hash function families (SHA3-224, SHA3-256, SHA3-384, SHA3-512) and the SHAKE extendable-output functions are defined in FIPS 202 itself, while FIPS 180-4 specifies the separate SHA-2 family.
 
 ## Governance workflow and controls
 
-1. Use SHA-3 hash functions defined in FIPS 180-5 (SHA3-224, SHA3-256, SHA3-384, SHA3-512) for new applications where SHA-3 is mandated or preferred.
+1. Use SHA-3 hash functions defined in FIPS 202 (SHA3-224, SHA3-256, SHA3-384, SHA3-512) for new applications where SHA-3 is mandated or preferred.
 2. Use SHAKE128 or SHAKE256 (defined in FIPS 202) where an extendable-output function is appropriate; pair with a documented output-length policy.
 3. For HMAC construction over SHA-3, use NIST SP 800-107 recommendations and the same key and tag lengths.
 4. For post-quantum signature schemes, use FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) which rely on FIPS 202 SHA-3 functions internally.
@@ -42,7 +42,7 @@ Evidence that omits the cryptographic inventory, the FIPS 140-3 module validatio
 ## Source basis
 
 - NIST FIPS 202 (August 2015) — SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions.
-- NIST FIPS 180-5 (August 2024) — Secure Hash Standard (companion specifying the SHA-3 hash function families).
+- NIST FIPS 180-4 (August 2015) — Secure Hash Standard (SHA-1 and SHA-2 families).
 - NIST FIPS 140-3 — Security Requirements for Cryptographic Modules.
 - NIST SP 800-107 Rev. 1 — Recommendation for Applications Using Approved Hash Algorithms.
 - NIST FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA) — post-quantum signature schemes using SHA-3.

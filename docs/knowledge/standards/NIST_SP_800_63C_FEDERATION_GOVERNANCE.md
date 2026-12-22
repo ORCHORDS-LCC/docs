@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-63C Rev. 3 (June 2017, errata 2020) — Digital Identity Guidelines — Federation and Assertions; https://pages.nist.gov/800-63-3/sp800-63c.html
+source: NIST SP 800-63C-4 (August 2025) — Digital Identity Guidelines — Federation and Assertions; https://csrc.nist.gov/pubs/sp/800/63/c/4/final
 ---
 
 # NIST SP 800-63C Federation and Assertions Governance
@@ -21,11 +21,11 @@ NIST SP 800-63C defines the canonical federal guidance for federated identity, a
 
 ## Document set
 
-- **NIST SP 800-63C** (June 2017, errata 2020) — Federation and Assertions.
+- **NIST SP 800-63C-4** (August 2025) — Federation and Assertions. Rev. 3 (2017) is superseded.
 - **NIST SP 800-63B** — Authentication.
 - **NIST SP 800-63A** — Enrollment and Identity Proofing.
 
-References: `https://pages.nist.gov/800-63-3/sp800-63c.html`.
+References: `https://csrc.nist.gov/pubs/sp/800/63/c/4/final`.
 
 ## Federation assurance levels (FAL)
 

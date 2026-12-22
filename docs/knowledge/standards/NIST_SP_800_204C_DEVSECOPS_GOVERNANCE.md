@@ -8,7 +8,7 @@ This card governs ORCHORDS adoption of NIST Special Publication 800-204C, "Imple
 
 - NIST SP 800-204C, Revision 1 (2024).
 - NIST SP 800-204 (security strategies for microservices).
-- NIST SP 800-218 Rev. 1.1 (SSDF) for foundational practices.
+- NIST SP 800-218 (SSDF v1.1) for foundational practices.
 - CNCF TAG-Security whitepaper on supply-chain security.
 
 ## 3. System-of-systems (SoS) composition principles

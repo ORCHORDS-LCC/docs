@@ -13,7 +13,7 @@ source: "NIST SP 800-131A Rev. 2 (March 2024); https://csrc.nist.gov/pubs/sp/800
 
 ## Purpose
 
-NIST Special Publication 800-131A Rev. 2, *Transitioning the Use of Cryptographic Algorithms and Key Lengths* (March 2024), describes the cryptographic algorithm and key length transitions that NIST recommends for U.S. federal applications and that profiles worldwide commonly adopt. Rev. 2 supersedes Rev. 1 (November 2015) and aligns with FIPS 140-3, FIPS 180-5, FIPS 186-5, FIPS 197, FIPS 202, FIPS 203, FIPS 204, and FIPS 205.
+NIST Special Publication 800-131A Rev. 2, *Transitioning the Use of Cryptographic Algorithms and Key Lengths* (March 2024), describes the cryptographic algorithm and key length transitions that NIST recommends for U.S. federal applications and that profiles worldwide commonly adopt. Rev. 2 supersedes Rev. 1 (November 2015) and aligns with FIPS 140-3, FIPS 180-4, FIPS 186-5, FIPS 197, FIPS 202, FIPS 203, FIPS 204, and FIPS 205.
 
 ## Current context and source status
 
@@ -44,7 +44,7 @@ Evidence that omits the cryptographic inventory, the migration plans, or the FIP
 
 - NIST SP 800-131A Rev. 2 (March 2024) — Cryptographic Algorithm and Key Length Transition.
 - NIST FIPS 140-3 — Security Requirements for Cryptographic Modules.
-- NIST FIPS 180-5, FIPS 186-5, FIPS 197, FIPS 202 — companion algorithm standards.
+- NIST FIPS 180-4, FIPS 186-5, FIPS 197, FIPS 202 — companion algorithm standards.
 - NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA) — post-quantum standards.
 - NIST SP 800-227 — hybrid key establishment.
 - NIST SP 800-228 — hybrid signature modes.

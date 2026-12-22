@@ -8,7 +8,7 @@
 
 ## Controls
 
-Use NIST SP 800-161 Rev. 11 Update 1 as the publication baseline. Inventory products/services, data and privilege, deployment reach, substitutability, concentration, transitive suppliers, update channels, and recovery dependence. Assign criticality before selecting diligence depth. Require stronger provenance, incident notice, continuity, vulnerability, termination, and evidence terms for critical suppliers.
+Use NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024) as the publication baseline. Inventory products/services, data and privilege, deployment reach, substitutability, concentration, transitive suppliers, update channels, and recovery dependence. Assign criticality before selecting diligence depth. Require stronger provenance, incident notice, continuity, vulnerability, termination, and evidence terms for critical suppliers.
 
 ## Verification
 
@@ -20,5 +20,5 @@ Spend is not criticality. A small build plugin may have organization-wide reach.
 
 ## Sources
 
-- [NIST SP 800-161 Rev. 11 Update 1](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final)
+- [NIST SP 800-161 Rev. 1 (includes updates as of 11-01-2024)](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final)
 - [NIST C-SCRM project](https://csrc.nist.gov/Projects/cyber-supply-chain-risk-management)

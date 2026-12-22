@@ -27,7 +27,7 @@ NIST SP 800-207 was published in February 2020. SP 800-207A (multi-cloud extensi
 4. Establish continuous verification: every access request is evaluated, not just the first request in a session.
 5. Establish least-privilege access: subjects receive the minimum permissions required for the current task.
 6. Establish micro-segmentation: network segmentation at the workload or application level, not just the network perimeter.
-7. Bind to NIST SP 800-63 Rev. 3 for the identity assurance level (IAL), authenticator assurance level (AAL), and federation assurance level (FAL).
+7. Bind to NIST SP 800-63-4 for the identity assurance level (IAL), authenticator assurance level (AAL), and federation assurance level (FAL).
 8. Bind to NIST SP 800-53 Rev. 5 access-control family for the control catalog.
 9. Bind to IETF OAuth 2.1 and OpenID Connect Core 1.0 for the authentication and authorization framework.
 10. Bind to FAPI 2.0 for high-risk or regulated APIs.
@@ -53,7 +53,7 @@ Compliance evidence includes:
 
 - Zero-trust architecture document that cites SP 800-207 and identifies the PE, PA, and PEP per resource type.
 - Access-control policy that explicitly binds to SP 800-207.
-- Identity-assurance-level assessment per SP 800-63 Rev. 3.
+- Identity-assurance-level assessment per SP 800-63-4.
 - Micro-segmentation topology with PEP enumeration per workload.
 - Continuous-verification configuration: session TTL, re-authentication triggers, context-aware policy.
 - Audit records of policy decisions and PEP actions.

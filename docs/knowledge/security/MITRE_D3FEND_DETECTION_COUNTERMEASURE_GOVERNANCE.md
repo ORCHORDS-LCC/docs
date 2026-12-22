@@ -35,7 +35,7 @@ Applies to every detection rule, sensor configuration, and security control oper
 - Synthetic test cases cannot replicate all production adversary behaviours; expect drift between test coverage and real incident outcomes.
 
 ## Scope note
-This article is part of the security leaf. Cross-reference: OWASP_API_SECURITY_TOP_10_2023_GOVERNANCE.md, NIST_IR_8441_CYBERSUPPLY_CHAIN_RISK_GOVERNANCE.md, NIST_SP_800_61_R3_INCIDENT_LEGAL_COORDINATION_GOVERNANCE.md.
+This article is part of the security leaf. Cross-reference: OWASP_API_SECURITY_TOP_10_2023_GOVERNANCE.md, NIST_SP_800_61_R3_INCIDENT_LEGAL_COORDINATION_GOVERNANCE.md.
 
 ## Canonical sources
 - MITRE D3FEND Project: https://d3fend.mitre.org/

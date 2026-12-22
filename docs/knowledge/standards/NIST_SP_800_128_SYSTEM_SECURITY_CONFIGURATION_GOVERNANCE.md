@@ -12,7 +12,7 @@ This card governs the adoption of NIST Special Publication 800-128, *Guide for S
 - NIST SP 800-70 Rev. 4 — *National Checklist Program for IT Products*.
 - CIS Benchmarks — platform-specific technical baselines.
 - CIS Critical Security Controls v8 — Safeguard 4 (Secure Configuration) and Safeguard 11 (Data Recovery).
-- NIST SP 800-37 Rev. 3 — Risk Management Framework (configuration as a system-state artifact).
+- NIST SP 800-37 Rev. 2 — Risk Management Framework (configuration as a system-state artifact).
 
 ## 3. Terms and definitions
 

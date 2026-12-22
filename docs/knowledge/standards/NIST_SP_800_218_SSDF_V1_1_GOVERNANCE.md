@@ -1,8 +1,8 @@
-# NIST SP 800-218 Rev. 1.1 Secure Software Development Framework (SSDF) Governance
+# NIST SP 800-218 Secure Software Development Framework (SSDF) Governance
 
 ## Purpose
 
-NIST Special Publication 800-218 Revision 1.1 (February 2022) describes the Secure Software Development Framework (SSDF), a set of practices for integrating security throughout the secure software development life cycle (SDLC). Governance ensures that ORCHORDS software producers and acquirers apply SSDF v1.1 practices in a manner consistent with US federal procurement requirements (Executive Order 14028, OMB M-22-18, M-23-16) and with the NIST SP 800-218A v1.0 (March 2024) SSDF profile for federal procurement, and that SSDF attestations are produced from documented, testable evidence.
+NIST Special Publication 800-218, *Secure Software Development Framework (SSDF) Version 1.1* (February 2022), describes the Secure Software Development Framework (SSDF), a set of practices for integrating security throughout the secure software development life cycle (SDLC). Governance ensures that ORCHORDS software producers and acquirers apply SSDF v1.1 practices in a manner consistent with US federal procurement requirements (Executive Order 14028, OMB M-22-18, M-23-16) and with the NIST SP 800-218A v1.0 (March 2024) SSDF profile for federal procurement, and that SSDF attestations are produced from documented, testable evidence.
 
 ## Current context and source status
 
@@ -63,4 +63,4 @@ SSDF v1.1 supersedes SP 800-218 v1.0 and aligns with the practices called out in
 - Feed audit findings into the SSDF control matrix; treat deltas as controlled changes.
 - Report SSDF coverage to the executive risk committee at a documented cadence (default quarterly).
 
-References: NIST SP 800-218 Rev. 1.1; NIST SP 800-218A v1.0, v1.1; Executive Order 14028; OMB M-22-18, M-23-16; `https://csrc.nist.gov/projects/ssdf`.
+References: NIST SP 800-218 (SSDF v1.1); NIST SP 800-218A v1.0, v1.1; Executive Order 14028; OMB M-22-18, M-23-16; `https://csrc.nist.gov/projects/ssdf`.
