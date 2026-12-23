@@ -25,7 +25,7 @@ NIST SP 800-204 is the canonical reference for microservices security in the US 
 - **NIST SP 800-204B** — Attribute-based Access Control for Microservices-based Applications (April 2022).
 - **NIST SP 800-204C** — Implementation of DevSecOps for a Microservices-based Application (October 2022).
 - **NIST SP 800-204D** — Microservices-based Application Security (April 2024).
-- **NIST SP 800-204E** (in development) — Security Strategies for Microservice API Gateways.
+- No additional SP 800-204 series part had been published or drafted as of December 2026; the published parts are 800-204 (August 2019), 800-204A (December 2019), 800-204B (April 2022), 800-204C (October 2022) and 800-204D (April 2024).
 
 References: `https://csrc.nist.gov/publications/detail/sp/800-204a/final`.
 

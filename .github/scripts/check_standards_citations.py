@@ -25,6 +25,8 @@ DEFAULT_PATH = "docs"
 SKIP_NAMES = {"CHANGELOG.md"}
 
 FAIL_STATUSES = {"invalid_designator", "invalid_edition", "not_a_standard"}
+# `series_label` (for example "NIST SP 800" or "ISO 14000") names a series or
+# family rather than one document; it is accepted without warning.
 WARN_STATUSES = {"verify", "draft_not_published"}
 
 _WS = re.compile(r"[\s\u00a0]+")

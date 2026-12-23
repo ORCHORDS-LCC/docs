@@ -6,18 +6,18 @@ classification: "public"
 last-reviewed: "2026-08-22"
 review-cycle: "annual"
 next-review: "2027-08-22"
-source: "NIST SP 800-207 (Feb 2020); SP 800-207A; SP 800-63; SP 800-53 Rev. 5"
+source: "NIST SP 800-207 (August 2020); SP 800-207A; SP 800-63; SP 800-53 Rev. 5"
 ---
 
 # NIST SP 800-207 Zero Trust Architecture Version Governance
 
 ## Purpose
 
-NIST SP 800-207, *Zero Trust Architecture* (February 2020), defines the zero-trust model for enterprise security: every access request is authenticated, authorized, and encrypted regardless of network location. Zero trust shifts the trust boundary from the network perimeter to individual subjects, assets, and resources. SP 800-207A extends the architecture to multi-cloud environments. Profiles that govern access control or network architecture should reference SP 800-207 and SP 800-207A and bind to NIST SP 800-63 (identity), NIST SP 800-53 Rev. 5 (access-control family), and the IETF OAuth 2.1 / OpenID Connect Core 1.0 / FAPI 2.0 references.
+NIST SP 800-207, *Zero Trust Architecture* (August 2020), defines the zero-trust model for enterprise security: every access request is authenticated, authorized, and encrypted regardless of network location. Zero trust shifts the trust boundary from the network perimeter to individual subjects, assets, and resources. SP 800-207A extends the architecture to multi-cloud environments. Profiles that govern access control or network architecture should reference SP 800-207 and SP 800-207A and bind to NIST SP 800-63 (identity), NIST SP 800-53 Rev. 5 (access-control family), and the IETF OAuth 2.1 / OpenID Connect Core 1.0 / FAPI 2.0 references.
 
 ## Current context and source status
 
-NIST SP 800-207 was published in February 2020. SP 800-207A (multi-cloud extension) was published later. NIST SP 800-207 Rev. 2 is in development as of September 5, 2026, with proposed refinements to the logical components (policy engine, policy administrator, policy enforcement point).
+NIST SP 800-207 was published on 11 August 2020. SP 800-207A (multi-cloud extension) was published on 13 September 2023. No revision of SP 800-207 had been published or drafted as of December 2026; the August 2020 edition remains the current text.
 
 ## Governance pattern
 

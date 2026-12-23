@@ -1,8 +1,8 @@
 key,scheme,status,note
 IEC 31010,ISO,exists,
 IEC 31010:2019,ISO,published,
-IEC 62443,ISO,verify,unparsed
-ISO 10000,ISO,verify,ISO 10000-series label; no standard with this number (series is ISO 10001-10004)
+IEC 62443,ISO,series_label,industrial automation and control systems security series; parts are published as IEC 62443-x-y
+ISO 10000,ISO,series_label,ISO 10000-series label; no standard with this number (series is ISO 10001-10004)
 ISO 10001,ISO,exists,
 ISO 10001:2018,ISO,published,
 ISO 10002,ISO,exists,
@@ -35,7 +35,7 @@ ISO 13849-1,ISO,exists,
 ISO 13849-1:2015,ISO,superseded,current is 2023
 ISO 13849-1:2023,ISO,published,
 ISO 13849-2:2012,ISO,published,
-ISO 14000,ISO,verify,family label (ISO 14000 family); no standard with this number
+ISO 14000,ISO,series_label,ISO 14000 family label; family overview at https://www.iso.org/standards/popular/iso-14000-family/; no single standard with this number
 ISO 14001,ISO,exists,
 ISO 14001:2004,ISO,superseded,
 ISO 14001:2015,ISO,published,
@@ -226,7 +226,7 @@ ISO 44002:2019,ISO,published,
 ISO 44003,ISO,exists,
 ISO 44003:2021,ISO,published,
 ISO 44004:2021,ISO,published,
-ISO 44008,ISO,draft_not_published,only draft found: ISO/DIS 44008
+ISO 44008,ISO,draft_not_published,"ISO catalogue stage 60.00 (International Standard under publication); edition 1 expected 2027-01, not yet published"
 ISO 45001,ISO,exists,
 ISO 45001:2018,ISO,published,
 ISO 45003,ISO,exists,
@@ -529,7 +529,7 @@ ISO/IEC 27400:2022,ISO,published,
 ISO/IEC 27402,ISO,exists,
 ISO/IEC 27402:2023,ISO,published,
 ISO/IEC 27402:2024,ISO,invalid_edition,
-ISO/IEC 27552,ISO,verify,draft number; never published; published as ISO/IEC 27701
+ISO/IEC 27552,ISO,draft_not_published,"development designation; never published under this number; published as ISO/IEC 27701 (2019, revised 2025)"
 ISO/IEC 27570,ISO,invalid_designator,
 ISO/IEC 27701,ISO,exists,
 ISO/IEC 27701:2019,ISO,published,
@@ -586,16 +586,16 @@ ISO/IEC 38505-1:2023,ISO,superseded,current is 2026
 ISO/IEC 38505:2017,ISO,invalid_designator,published as ISO/IEC 38505-1:2017
 ISO/IEC 38507,ISO,exists,
 ISO/IEC 38507:2022,ISO,published,
-ISO/IEC 42000,ISO,verify,AI standards series label; no single standard with this number
+ISO/IEC 42000,ISO,series_label,informal AI standards series label; no single standard with this number
 ISO/IEC 42001,ISO,exists,
 ISO/IEC 42001:2023,ISO,published,
-ISO/IEC 42003,ISO,draft_not_published,
+ISO/IEC 42003,ISO,draft_not_published,"ISO/IEC AWI 42003 at stage 20.00 (Preparatory); under development, no published edition"
 ISO/IEC 42005,ISO,exists,
 ISO/IEC 42005:2025,ISO,published,
 ISO/IEC 42006,ISO,exists,
 ISO/IEC 42006:2023,ISO,published,
 ISO/IEC 42006:2025,ISO,published,
-ISO/IEC 42007,ISO,draft_not_published,only draft found: ISO/IEC DIS 42007 Information technology — Artificial intell
+ISO/IEC 42007,ISO,draft_not_published,ISO/IEC DIS 42007 at stage 40.60 (conformity assessment schemes for AI systems); misdescribed controls-framework card withdrawn 2026-12-23
 ISO/IEC 5230,ISO,exists,
 ISO/IEC 5230:2020,ISO,published,
 ISO/IEC 5259-1:2024,ISO,published,
@@ -705,15 +705,15 @@ ISO/TS 44005:2026,ISO,published,
 ISO/TS 44006:2023,ISO,published,
 ISO/TS 44007:2025,ISO,published,
 ISO/TS 45001:2014,ISO,invalid_designator,no such TS; ISO 45001:2018 replaced OHSAS 18001:2007
-NIST AI 100,NIST,verify,family label; published parts are AI 100-1 and AI 100-2
+NIST AI 100,NIST,series_label,family label; published parts are AI 100-1 and AI 100-2
 NIST AI 100-1,NIST,exists,AI Risk Management Framework 1.0 (Jan 2023)
 NIST AI 100-2,NIST,exists,"editions=e2023,e2025"
 NIST AI 100-4,NIST,exists,published (Reducing Risks Posed by Synthetic Content)
-NIST AI 600,NIST,verify,family label; published part is AI 600-1
+NIST AI 600,NIST,series_label,family label; published part is AI 600-1
 NIST AI 600-1,NIST,exists,Generative AI Profile (Jul 2024)
-NIST AI 700,NIST,verify,family label; published part is AI 700-1
+NIST AI 700,NIST,series_label,family label; published part is AI 700-1
 NIST AI 800-3,NIST,exists,published (Expanding the AI Evaluation Toolbox with Statistical Models)
-NIST FIPS 140,NIST,verify,family label; current publication is FIPS 140-3
+NIST FIPS 140,NIST,series_label,family label; current publication is FIPS 140-3
 NIST FIPS 140-3,NIST,published,published
 NIST FIPS 180,NIST,superseded,original 1993; current is FIPS 180-4
 NIST FIPS 180-4,NIST,exists,editions=
@@ -726,7 +726,7 @@ NIST FIPS 203,NIST,published,ML-KEM (Aug 2024)
 NIST FIPS 204,NIST,published,ML-DSA (Aug 2024)
 NIST FIPS 205,NIST,published,SLH-DSA (Aug 2024)
 NIST SP 500-292,NIST,exists,NIST Cloud Computing Reference Architecture (2011)
-NIST SP 800,NIST,verify,not in CSRC final index
+NIST SP 800,NIST,series_label,NIST SP 800 series label; no single document with this number
 NIST SP 800-100,NIST,exists,editions=
 NIST SP 800-100 Rev. 1,NIST,draft_not_published,Initial Public Draft only; final is SP 800-100 upd1
 NIST SP 800-107,NIST,exists,editions=r1
@@ -748,7 +748,7 @@ NIST SP 800-133 Rev. 2,NIST,published,editions=r2
 NIST SP 800-137,NIST,exists,editions=
 NIST SP 800-137A,NIST,exists,editions=
 NIST SP 800-140,NIST,exists,editions=
-NIST SP 800-140x,NIST,verify,shorthand for the SP 800-140 series (parts A-D)
+NIST SP 800-140x,NIST,series_label,shorthand for the SP 800-140 series (parts A-D)
 NIST SP 800-144,NIST,exists,editions=
 NIST SP 800-145,NIST,exists,editions=
 NIST SP 800-146,NIST,exists,editions=
@@ -756,7 +756,7 @@ NIST SP 800-147,NIST,exists,editions=
 NIST SP 800-147B,NIST,exists,editions=
 NIST SP 800-150,NIST,exists,editions=
 NIST SP 800-153,NIST,exists,editions=
-NIST SP 800-155,NIST,draft_not_published,initial public draft only; development ceased 2024-10-25
+NIST SP 800-155,NIST,draft_not_published,Initial Public Draft (December 2011); further development ceased 2024-10-25 and guidelines contributed to the TCG PC Client Firmware Integrity Measurement specification
 NIST SP 800-16 Rev. 1,NIST,draft_not_published,Initial Public Draft only; no final Rev. 1
 NIST SP 800-160,NIST,exists,"editions=r1,v1,v2"
 NIST SP 800-161,NIST,exists,editions=r1
@@ -799,11 +799,11 @@ NIST SP 800-204A,NIST,exists,editions=
 NIST SP 800-204B,NIST,exists,editions=
 NIST SP 800-204C,NIST,exists,editions=
 NIST SP 800-204D,NIST,exists,editions=
-NIST SP 800-204E,NIST,verify,in development; no publication located
+NIST SP 800-204E,NIST,verify,no CSRC publication or draft record as of 2026-12; speculative mention removed from the SP 800-204 card
 NIST SP 800-207,NIST,exists,editions=
-NIST SP 800-207 Rev. 2,NIST,verify,in development as of 2026-09; no public draft located
+NIST SP 800-207 Rev. 2,NIST,verify,no CSRC draft or final record as of 2026-12; current edition is SP 800-207 (11 August 2020); speculative mention removed
 NIST SP 800-207A,NIST,exists,editions=
-NIST SP 800-207B,NIST,verify,planned/likely 2026-2027; not published
+NIST SP 800-207B,NIST,verify,no CSRC publication or draft record as of 2026-12; speculative mention removed from the SP 800-207A card
 NIST SP 800-208,NIST,exists,editions=
 NIST SP 800-209,NIST,exists,editions=
 NIST SP 800-210,NIST,exists,editions=

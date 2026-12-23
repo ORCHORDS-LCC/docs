@@ -58,6 +58,17 @@ class GateTests(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertEqual(unknown, {})
 
+    def test_series_labels_are_accepted_without_warning(self):
+        errors, warnings, unknown = self._run("See the NIST SP 800 series and the ISO 14000 family.")
+        self.assertEqual(errors, [])
+        self.assertEqual(warnings, [])
+        self.assertEqual(unknown, {})
+
+    def test_draft_only_identifiers_warn(self):
+        errors, warnings, _ = self._run("NIST SP 800-155 is an Initial Public Draft.")
+        self.assertEqual(errors, [])
+        self.assertEqual([w[1] for w in warnings], ["NIST SP 800-155"])
+
     def test_exemptions_skip_known_corrective_mentions(self):
         with tempfile.TemporaryDirectory() as td:
             p = Path(td) / "card.md"
