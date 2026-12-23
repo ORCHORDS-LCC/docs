@@ -6,21 +6,21 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-155 (Draft 2018), NIST SP 800-193, TCG Reference; https://csrc.nist.gov/publications/detail/sp/800-193/final"
+source: "NIST SP 800-155 (Draft 2011; development ceased 2024), NIST SP 800-193, TCG Reference; https://csrc.nist.gov/publications/detail/sp/800-193/final"
 ---
 
 # Firmware Integrity Verification Best Practices
 
 ## Scope
 
-Reference card for firmware integrity verification, drawing on NIST SP 800-193 (Platform Resiliency), NIST SP 800-155 (BIOS Integrity Measurement, draft 2018), the TCG Reference (Trusted Platform Module and Roots of Trust), and the UEFI Specification 2.10. Profiles that govern firmware integrity should reference these documents by version and bind them to the secure-boot and measured-boot workflows.
+Reference card for firmware integrity verification, drawing on NIST SP 800-193 (Platform Resiliency), NIST SP 800-155 (BIOS Integrity Measurement, draft 2011; development ceased 2024), the TCG Reference (Trusted Platform Module and Roots of Trust), and the UEFI Specification 2.10. Profiles that govern firmware integrity should reference these documents by version and bind them to the secure-boot and measured-boot workflows.
 
 ## Identifier table
 
 | Field | Value |
 | --- | --- |
-| Primary documents | NIST SP 800-193 (final), NIST SP 800-155 (draft 2018), UEFI Specification 2.10, TCG Reference, TPM Library Specification 2.0 |
-| Status | SP 800-193 final (Dec 2018); SP 800-155 draft 2018; UEFI 2.10 current; TCG Reference and TPM Library Specification 2.0 current |
+| Primary documents | NIST SP 800-193 (final), NIST SP 800-155 (draft 2011), UEFI Specification 2.10, TCG Reference, TPM Library Specification 2.0 |
+| Status | SP 800-193 final (Dec 2018); SP 800-155 draft 2011 (development ceased 2024; guidelines contributed to TCG); UEFI 2.10 current; TCG Reference and TPM Library Specification 2.0 current |
 | Companion artifacts | Secure Boot, Measured Boot, TPM 2.0, Intel TXT, AMD SVM, ARM TrustZone |
 | Source URL | https://csrc.nist.gov/publications/detail/sp/800-193/final |
 
@@ -37,7 +37,7 @@ Reference card for firmware integrity verification, drawing on NIST SP 800-193 (
 ## Inputs
 
 - NIST SP 800-193 platform-resiliency controls (Protection, Detection, Recovery).
-- NIST SP 800-155 draft BIOS integrity measurement controls.
+- NIST SP 800-155 draft (2011) BIOS integrity measurement controls; further NIST development ceased in 2024 when the guidelines were contributed to the TCG.
 - UEFI Specification 2.10 Secure Boot and Measured Boot sections.
 - TPM Library Specification 2.0 — Platform Configuration Registers (PCR), attestation, and sealing.
 - Internal firmware inventory, signing-key inventory, and verification tooling.

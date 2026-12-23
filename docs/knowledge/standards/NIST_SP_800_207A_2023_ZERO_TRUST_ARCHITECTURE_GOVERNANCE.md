@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-207A (June 2023, A Zero Trust Architecture Model for Access Control in Cloud-Native Applications in Multi-Location Environments); https://csrc.nist.gov/pubs/sp/800/207/a/final"
+source: "NIST SP 800-207A (September 2023, A Zero Trust Architecture Model for Access Control in Cloud-Native Applications in Multi-Location Environments); https://csrc.nist.gov/pubs/sp/800/207/a/final"
 ---
 
 # NIST SP 800-207A Zero Trust Architecture — Version Transition Governance
@@ -17,7 +17,7 @@ This card governs how ORCHORDS references NIST SP 800-207A — the 2023 NIST Spe
 
 ## Canonical Reference
 
-- NIST SP 800-207A, *A Zero Trust Architecture Model for Access Control in Cloud-Native Applications in Multi-Location Environments*, June 2023.
+- NIST SP 800-207A, *A Zero Trust Architecture Model for Access Control in Cloud-Native Applications in Multi-Location Environments*, September 2023.
 - NIST SP 800-207, *Zero Trust Architecture*, August 2020.
 - NIST SP 800-204C, *Implementation of DevSecOps for a Microservices-based Application with Service Mesh*, March 2022.
 - Companion: NIST SP 800-204D (microservices), CISA Zero Trust Maturity Model v2.0 (April 2023).
@@ -65,6 +65,6 @@ This card governs how ORCHORDS references NIST SP 800-207A — the 2023 NIST Spe
 
 ## Open Items
 
-- Track NIST SP 800-207B (likely 2026–2027) for post-quantum ZT guidance.
+- Track the NIST SP 800-207 series for future revisions; no later revision or part had been published as of December 2026.
 - Re-evaluate ZT alignment against SP 800-207A and SP 800-207 on a 180-day cycle.
 - Monitor CISA ZTMM updates; v2.0 expanded the model from 5 pillars to cross-cutting capabilities including governance and visibility.

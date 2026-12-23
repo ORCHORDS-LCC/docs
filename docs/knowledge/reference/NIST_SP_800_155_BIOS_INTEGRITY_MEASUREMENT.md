@@ -6,23 +6,23 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-155 (December 2011, Draft); https://csrc.nist.gov/publications/detail/sp/800-155/draft"
+source: "NIST SP 800-155 (December 2011, Draft); https://csrc.nist.gov/pubs/sp/800/155/ipd"
 ---
 
 # NIST SP 800-155 BIOS Integrity Measurement
 
 ## Scope
 
-Reference card for NIST Special Publication 800-155 (Draft, December 2011), *BIOS Integrity Measurement Guidelines (Draft)*. The draft remains the primary NIST reference for BIOS / firmware integrity measurement even though it has not been finalized. Profiles that govern BIOS / firmware integrity should reference SP 800-155 (Draft) and bind it to NIST SP 800-193 (Platform Resiliency), the UEFI Specification 2.10, the TPM Library Specification 2.0, and the secure-boot and measured-boot workflows.
+Reference card for NIST Special Publication 800-155 (Draft, December 2011), *BIOS Integrity Measurement Guidelines (Draft)*. The December 2011 draft was NIST's BIOS / firmware integrity measurement guidance; NIST ceased further development on 25 October 2024 and contributed the technical guidelines to the Trusted Computing Group for its PC Client Firmware Integrity Measurement specification. Profiles that govern BIOS / firmware integrity should reference SP 800-155 (Draft) and bind it to NIST SP 800-193 (Platform Resiliency), the UEFI Specification 2.10, the TPM Library Specification 2.0, and the secure-boot and measured-boot workflows.
 
 ## Identifier table
 
 | Field | Value |
 | --- | --- |
 | Primary document | NIST SP 800-155 (Draft, December 2011) |
-| Status | Draft (no finalized revision as of September 2026) |
+| Status | Initial Public Draft (December 2011); further development ceased 2024-10-25; not finalized |
 | Companion artifacts | NIST SP 800-193 (Platform Resiliency), UEFI Specification 2.10, TPM Library Specification 2.0, TCG Reference |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-155/draft |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/155/ipd |
 
 ## Plan
 

@@ -2,13 +2,13 @@
 
 ## Status warning
 
-**ISO/DIS 44008 is under development and is not a published International Standard.** As of the current ISO catalogue entry, the Draft International Standard has completed its DIS ballot and is progressing through the standards-development process. Draft content can still change before publication.
+**ISO 44008 is not yet a published International Standard.** As of the December 2026 ISO catalogue entry, the draft is at stage 60.00 (International Standard under publication), with edition 1 expected in January 2027. The text has finished balloting but has not yet been issued.
 
 This article is therefore readiness guidance only. It must not be cited as a final requirement, certification basis, or evidence of conformity.
 
 ## Purpose
 
-ISO/DIS 44008 is being developed to provide guidance for governments, businesses, and other stakeholders that use collaborative-business-relationship principles to align joint aims and objectives with contributions to the United Nations Sustainable Development Goals.
+ISO 44008 provides guidance for governments, businesses, and other stakeholders that use collaborative-business-relationship principles to align joint aims and objectives with contributions to the United Nations Sustainable Development Goals.
 
 ## Readiness practices
 
@@ -24,17 +24,17 @@ Organizations that want to prepare for the emerging topic without prematurely ad
 
 ## Draft lifecycle control
 
-The ISO catalogue currently identifies ISO/DIS 44008 as under development. Documentation systems should therefore tag references to it as draft and track its publication status. When ISO publishes a final edition, compare the final text and catalogue status with any assumptions made during the draft period before updating controlled guidance.
+The ISO catalogue currently identifies ISO 44008 at stage 60.00 (International Standard under publication), with edition 1 expected in January 2027. Documentation systems should therefore tag references to it as not yet published and track its publication status. When ISO publishes a final edition, compare the final text and catalogue status with any assumptions made during the draft period before updating controlled guidance.
 
 ## Related published principles
 
-ISO's draft describes use of the twelve collaborative relationship management principles from ISO/TR 44000. ISO/TR 44000:2019 is a published Technical Report and can be referenced separately from the developing ISO 44008 document.
+The ISO 44008 draft draws on the twelve collaborative relationship management principles from ISO/TR 44000. ISO/TR 44000:2019 is a published Technical Report and can be referenced separately from the developing ISO 44008 document.
 
 ## Sources
 
-- ISO — ISO/DIS 44008, Collaborative business relationship management — Guidelines for collaboration in achieving the UN Sustainable Development Goals: https://www.iso.org/standard/90412.html
+- ISO — ISO 44008, Collaborative business relationship management — Guidance for collaboration in achieving the United Nations Sustainable Development Goals: https://www.iso.org/standard/90412.html
 - ISO — ISO/TR 44000:2019, Principles for successful collaborative business relationship management: https://www.iso.org/standard/72800.html
 
 ## Scope note
 
-This article is deliberately non-normative readiness guidance for a draft standard. It does not assert that ISO 44008 has been published or that any organization conforms to it, and it does not validate sustainability or SDG impact claims.
+This article is deliberately non-normative readiness guidance for a standard under publication. It does not assert that ISO 44008 has been published or that any organization conforms to it, and it does not validate sustainability or SDG impact claims.

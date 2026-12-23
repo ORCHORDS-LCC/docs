@@ -133,8 +133,9 @@ This family contains shared glossaries, checklists, command references, configur
 
 ## 2026-09-05 AI governance and risk reference cards (Batch 60)
 
+> Correction (2026-12-23): the card formerly in this batch claiming ISO/IEC 42007 is an "AI controls framework" was withdrawn. ISO/IEC DIS 42007 is *Information technology — Artificial intelligence — High-level framework and guidance for the development of conformity assessment schemes for AI systems* (stage 40.60); the controls-framework description did not match the actual draft.
+
 - [ISO/IEC 42006:2023 Auditor Competence Version Guide](ISO_IEC_42006_2023_AUDITOR_COMPETENCE_VERSION_GUIDE.md)
-- [ISO/IEC 42007 AI Controls Framework Version Guide](ISO_IEC_42007_AI_CONTROLS_FRAMEWORK_VERSION_GUIDE.md)
 - [EU AI Act 2024/1689 High-Risk Annex III Version Guide](EU_AI_ACT_2024_1689_HIGHRISK_ANNEX_III_VERSION_GUIDE.md)
 - [EU AI Act 2024/1689 Article 5 Prohibited Version Guide](EU_AI_ACT_2024_1689_ARTICLE_5_PROHIBITED_VERSION_GUIDE.md)
 - [EU AI Act 2024/1689 GPAI Obligations Version Guide](EU_AI_ACT_2024_1689_GPAI_OBLIGATIONS_VERSION_GUIDE.md)
@@ -10885,7 +10886,6 @@ Canonical reference and adoption guidance for published standards and specificat
 - [ISO IEC 42001 2023 AIMS VERSION GUIDE](ISO_IEC_42001_2023_AIMS_VERSION_GUIDE.md)
 - [ISO IEC 42005 AI IMPACT ASSESSMENT VERSION GUIDE](ISO_IEC_42005_AI_IMPACT_ASSESSMENT_VERSION_GUIDE.md)
 - [ISO IEC 42006 2023 AUDITOR COMPETENCE VERSION GUIDE](ISO_IEC_42006_2023_AUDITOR_COMPETENCE_VERSION_GUIDE.md)
-- [ISO IEC 42007 AI CONTROLS FRAMEWORK VERSION GUIDE](ISO_IEC_42007_AI_CONTROLS_FRAMEWORK_VERSION_GUIDE.md)
 - [ISO IEC 9796 2 DIGITAL SIGNATURES VERSION GOVERNANCE](ISO_IEC_9796_2_DIGITAL_SIGNATURES_VERSION_GOVERNANCE.md)
 - [ISTIO VERSION GOVERNANCE](ISTIO_VERSION_GOVERNANCE.md)
 - [ISTIO WASM VERSION GOVERNANCE](ISTIO_WASM_VERSION_GOVERNANCE.md)
