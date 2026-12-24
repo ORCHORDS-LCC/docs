@@ -1,16 +1,20 @@
 # IEC 62443-2-1 Version Transition Governance
 
+## Status correction
+
+Revised 2026-12-24: earlier revisions described IEC 62443-2-1:2010 as the current edition and linked the 2010 entry to `https://webstore.iec.ch/publication/7039`, which resolves to IEC 62448:2013. The IEC webstore records IEC 62443-2-1:2024 (edition 2.0) as published on 2024-08-07 and IEC 62443-2-1:2010 (edition 1.0) as withdrawn on the same date. The edition statements and links were corrected.
+
 ## Purpose
 
-This article describes how an organisation records, governs, and transitions between editions of **IEC 62443-2-1**, *Industrial communication networks — Network and system security — Part 2-1: Establishing an industrial automation and control system security program*. The current stable edition at the time of writing is IEC 62443-2-1:2010, the first edition, published under the joint IEC/TC 65 and ISA 99 programme that defines the international 62443 series for Industrial Automation and Control Systems (IACS) security.
+This article describes how an organisation records, governs, and transitions between editions of **IEC 62443-2-1**, *Security for industrial automation and control systems — Part 2-1: Security program requirements for IACS asset owners* (IEC 62443-2-1:2024, second edition). The first edition, IEC 62443-2-1:2010 (*Industrial communication networks — Network and system security — Part 2-1: Establishing an industrial automation and control system security program*), was withdrawn on 2024-08-07 and replaced by the 2024 edition, published on 2024-08-07 under the joint IEC/TC 65 and ISA 99 programme that defines the international 62443 series for Industrial Automation and Control Systems (IACS) security.
 
 The article is governance guidance. It is not a substitute for the operative edition, an accredited certification body, or the organisation's industrial-cybersecurity programme documentation.
 
 ## Scope
 
-IEC 62443-2-1 specifies the elements necessary to establish an industrial automation and control system (IACS) security programme and the requirements for the associated security-management system. The standard was jointly developed by IEC TC 65 (Industrial-process measurement, control and automation) Working Group 10 and the ISA 99 committee. In North America, the standard is also adopted as ANSI/ISA-62443-2-1.
+IEC 62443-2-1 specifies the requirements for establishing and maintaining an industrial automation and control system (IACS) security programme and for the associated security-management system. The standard was jointly developed by IEC TC 65 (Industrial-process measurement, control and automation) Working Group 10 and the ISA 99 committee. In North America, the standard is also adopted as ANSI/ISA-62443-2-1.
 
-The 2010 first edition has remained the operative edition at the time of writing, although amendments, corrigenda, and interpretations may be published between editions, and a second edition may be in development under IEC TC 65/WG 10. Governance should record the operative edition reference, monitor the IEC catalogue for changes, and plan for transition windows when a new edition is published.
+The IEC webstore records the 2010 first edition as withdrawn on 2024-08-07, the same date edition 2.0 (IEC 62443-2-1:2024) was published, so the 2010 edition is the historical edition for legacy artefacts. Governance should record the operative edition reference, monitor the IEC catalogue for amendments, corrigenda, and interpretations, and plan for transition windows when a new edition is published.
 
 The standard is one of the 62443 series, which covers general concepts (IEC 62443-1-1), policies and procedures (IEC 62443-2-1, IEC 62443-2-4), system security requirements and levels (IEC 62443-3-1, IEC 62443-3-2, IEC 62443-3-3), and component requirements (IEC 62443-4-1, IEC 62443-4-2). Each part has its own edition cycle and should be tracked independently.
 
@@ -18,7 +22,7 @@ The standard is one of the 62443 series, which covers general concepts (IEC 6244
 
 ### 1. Pin the operative edition and the date consulted
 
-Every reference to IEC 62443-2-1 in policy, programme documentation, audit reports, certification claims, or customer-facing material should record the exact edition (for example, IEC 62443-2-1:2010) and the publication date consulted. An unversioned reference loses meaning across any future re-edition because the security-programme requirements, security-level definitions, and the lifecycle model may change.
+Every reference to IEC 62443-2-1 in policy, programme documentation, audit reports, certification claims, or customer-facing material should record the exact edition (for example, IEC 62443-2-1:2024) and the publication date consulted. An unversioned reference loses meaning across any future re-edition because the security-programme requirements, security-level definitions, and the lifecycle model may change.
 
 ### 2. Track the 62443 series as a family
 
@@ -78,7 +82,7 @@ Version-transition evidence typically includes:
 
 ## Validation
 
-Validation that the IACS security programme continues to meet IEC 62443-2-1:2010 requirements typically draws on:
+Validation that the IACS security programme continues to meet IEC 62443-2-1 requirements (edition 2.0 for current programmes; the 2010 edition for legacy artefacts) typically draws on:
 
 - internal audits against the operative edition by auditors trained on IACS security;
 - external certification audits by an accredited certification body, where the organisation elects to pursue certification;
@@ -106,13 +110,14 @@ A corrective action should document the edition under which the failure occurred
 
 ## Limitations
 
-IEC 62443-2-1:2010 is a programme-establishment standard. Conformance with IEC 62443-2-1 does not equate to compliance with sectoral IACS regulation, with NERC CIP, with NIS2, or with other sectoral requirements. The standard does not prescribe specific technical security controls or product-selection criteria.
+IEC 62443-2-1 is a programme-establishment standard. Conformance with IEC 62443-2-1 does not equate to compliance with sectoral IACS regulation, with NERC CIP, with NIS2, or with other sectoral requirements. The standard does not prescribe specific technical security controls or product-selection criteria.
 
 The 62443 series is large and multi-part. Each part has its own edition cycle, and transitions in one part do not automatically trigger transitions in another. Governance must track the series as a family rather than treat IEC 62443-2-1 in isolation.
 
 ## Canonical sources
 
-- IEC — IEC 62443-2-1:2010, *Industrial communication networks — Network and system security — Part 2-1: Establishing an industrial automation and control system security program*: https://webstore.iec.ch/publication/7039
+- IEC — IEC 62443-2-1:2010 (edition 1.0, published 2010-11-10, withdrawn 2024-08-07), *Industrial communication networks — Network and system security — Part 2-1: Establishing an industrial automation and control system security program*: https://webstore.iec.ch/en/publication/7030
+- IEC — IEC 62443-2-1:2024 (edition 2.0, published 2024-08-07), *Security for industrial automation and control systems — Part 2-1: Security program requirements for IACS asset owners*: https://webstore.iec.ch/en/publication/62883
 - IEC TC 65/WG 10 — Industrial-process measurement, control and automation / Security for industrial process measurement and control — Networks and systems: https://www.iec.ch/dyn/www/f?p=103:7:0::::FSP_ORG_ID:1276
 
 ## Scope note

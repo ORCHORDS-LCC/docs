@@ -54,4 +54,4 @@ This article is part of the standards leaf. Cross-reference: `ISO_42001_2023_AIM
 - IEEE 7000 series — Ethically aligned design standards: https://standards.ieee.org/industry-connections/ec/ead-v2/
 - ISO/IEC 23894:2023 — Information technology — Artificial intelligence — Guidance on risk management: https://www.iso.org/standard/77304.html
 - IEEE 2089-2021 — Standard for Age Appropriate Digital Services Framework: https://standards.ieee.org/ieee/2089/6585/
-- ISO/IEC TR 24368:2022 — Ethical and societal concerns in artificial intelligence: https://www.iso.org/standard/79020.html
+- ISO/IEC TR 24368:2022 — Ethical and societal concerns in artificial intelligence: https://www.iso.org/standard/78507.html

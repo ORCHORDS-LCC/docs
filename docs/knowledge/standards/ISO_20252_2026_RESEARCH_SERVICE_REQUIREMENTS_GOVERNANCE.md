@@ -51,5 +51,5 @@ ISO 20252 sets service requirements for research providers. It does not determin
 ## 8. Canonical sources
 
 - ISO — ISO 20252:2026, *Market, opinion and social research, including insights and data analytics — Vocabulary and service requirements*: https://www.iso.org/standard/88881.html
-- ISO/TC 225 — Market, opinion and social research: https://www.iso.org/committee/53215.html
+- ISO/TC 225 — Market, opinion and social research: https://www.iso.org/committee/324087.html
 - ISO — ISO 20252:2019 (withdrawn): https://www.iso.org/standard/73671.html

@@ -25,7 +25,7 @@ Kubernetes security is a moving target: API deprecation, container-runtime chang
 - **CIS Kubernetes Benchmark v1.10** (March 2024) — prescriptive hardening.
 - **NSA / CISA Kubernetes Hardening Guide v1.2** (August 2022) — federal hardening guidance.
 
-References: `https://www.cncf.io/certification/cks/`, `https://www.cisecurity.org/benchmark/kubernetes`, `https://media.defense.gov/2022/Aug/29/2003096659/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF`.
+References: `https://www.cncf.io/certification/cks/`, `https://www.cisecurity.org/benchmark/kubernetes`, `https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/KUBERNETES_HARDENING_GUIDANCE-1.PDF`.
 
 ## CIS Kubernetes Benchmark v1.10 — high-impact controls
 
@@ -62,7 +62,7 @@ The NSA/CISA guide recommends:
 | Insider threat | audit logging, admission control |
 | Misconfiguration | CIS Benchmark conformance, automated scanning |
 
-References: `https://media.defense.gov/2022/Aug/29/2003096659/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF`.
+References: `https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/KUBERNETES_HARDENING_GUIDANCE-1.PDF`.
 
 ## CKS body of knowledge
 
@@ -112,5 +112,5 @@ Every 180 days:
 
 - CNCF CKS: `https://www.cncf.io/certification/cks/`
 - CIS Kubernetes Benchmark: `https://www.cisecurity.org/benchmark/kubernetes`
-- NSA / CISA Kubernetes Hardening Guide: `https://media.defense.gov/2022/Aug/29/2003096659/-1/-1/0/CTR_KUBERNETES_HARDENING_GUIDANCE_1.2_20220829.PDF`
+- NSA / CISA Kubernetes Hardening Guide: `https://media.defense.gov/2022/Aug/29/2003066362/-1/-1/0/KUBERNETES_HARDENING_GUIDANCE-1.PDF`
 - Kubernetes SIG Security: `https://github.com/kubernetes/community/tree/master/sig-security`
