@@ -2,11 +2,21 @@
 
 Date: 2026-08-23 / Author: example.com / Status: production
 
+## Status correction
+
+Earlier revisions of this card attributed the 15-day response period to "ANPD Resolution CD/ANPD
+nº 4/2023". Resolution CD/ANPD nº 4/2023 concerns the dosimetry of administrative sanctions, not
+data subject request timelines; the 15-day period for confirmation and access is in LGPD Art.
+19(II) itself. The citation and the enforcement wording were corrected on 2026-12-24.
+
 ---
 
 ## Symptom / Use-case
 
-example project processes personal data of Brazilian users. Under the Lei Geral de Proteção de Dados Pessoais (LGPD, Law 13.709/2018), data subjects hold nine distinct rights enumerated in Art. 18 plus the right to review automated decisions under Art. 20. The ANPD (Autoridade Nacional de Proteção de Dados) requires controllers to respond to access requests within **15 days** (confirmed by ANPD Resolution CD/ANPD nº 4/2023). A general LGPD overview is in `lgpd-brazil-compliance.md`; this article focuses exclusively on the engineering implementation of all nine rights in Cloudflare Workers backed by D1.
+example project processes personal data of Brazilian users. Under the Lei Geral de Proteção de Dados Pessoais (LGPD, Law 13.709/2018), data subjects hold nine distinct rights enumerated in Art. 18 plus the right to review automated decisions under Art. 20. The ANPD (Autoridade Nacional de Proteção de Dados) is the supervisory authority. Under LGPD Art.
+19(II) controllers must provide confirmation of processing or access within **15 days** of the
+request (immediately, in simplified form, under Art. 19(I)); the other Art. 18 rights are free of
+charge and follow the deadlines set by regulation (Art. 18 §5). A general LGPD overview is in `lgpd-brazil-compliance.md`; this article focuses exclusively on the engineering implementation of all nine rights in Cloudflare Workers backed by D1.
 
 ---
 
@@ -17,7 +27,7 @@ example project processes personal data of Brazilian users. Under the Lei Geral 
 | # | Right | Key obligation |
 |---|-------|----------------|
 | I | Confirmation of processing | Immediate or within 15 days |
-| II | Access | Within 15 days; machine-readable format required |
+| II | Access | Within 15 days; electronic copy usable in other processing for consent/contract data (Art. 19 §3) |
 | III | Correction | Of incomplete, inaccurate or outdated data |
 | IV | Anonymisation, blocking, or deletion of excessive/unnecessary data | |
 | V | Portability | To another service provider on request |
@@ -28,7 +38,10 @@ example project processes personal data of Brazilian users. Under the Lei Geral 
 
 **Art. 20**: Right to review any decision made solely by automated processing (profiling), including a right to a human review.
 
-**Enforcement**: ANPD can impose fines up to 2% of Brazilian revenue, capped at BRL 50 M per infraction. Administrative sanctions started July 2023.
+**Enforcement**: LGPD Art. 52 sanctions include a warning, a fine of up to 2% of the revenue in
+Brazil in the previous fiscal year (capped at BRL 50 M per infraction), publicising the infraction,
+blocking or deletion of data, and suspension or prohibition of processing. ANPD applied its first
+sanction in mid-2023.
 
 ---
 
@@ -46,7 +59,7 @@ CREATE TABLE IF NOT EXISTS lgpd_dsr_requests (
     'art18viii_refusal_info','art18ix_revoke_consent','art20_automated_review'
   )),
   requested_at  INTEGER NOT NULL DEFAULT (unixepoch()),
-  deadline_at   INTEGER NOT NULL,   -- requested_at + 15 days (in seconds)
+  deadline_at   INTEGER NOT NULL,   -- internal SLA: requested_at + 15 days (Art. 19(II) for confirmation/access)
   status        TEXT NOT NULL DEFAULT 'pending'
                   CHECK (status IN ('pending','in_progress','completed','refused')),
   completed_at  INTEGER,
@@ -346,7 +359,11 @@ export async function checkDeadlines(db: D1Database): Promise<void> {
 
 ## Gotchas
 
-- **15-day deadline is calendar days**, not business days. Set the `deadline_at` column accordingly.
+- **The 15-day deadline in Art. 19 is calendar days**, not business days, unless ANPD sets a
+  different period for a specific sector (Art. 19 §4). The same internal `deadline_at` column is
+  used here as an SLA for the other Art. 18 rights, whose deadlines are set by regulation.
+- **Breach notification is separate**: incidents that may cause relevant risk or damage must be
+  notified to ANPD and the data subject within three business days (Res. CD/ANPD nº 15/2024).
 - **Art. 18-IX (consent revocation) must be as easy as giving consent** — if consent was one click, revocation must also be one click.
 - **Anonymous data is out of scope**, but example project pseudonyms linked to email hashes are not anonymous under LGPD if re-identification is possible.
 - **ANPD's 2% cap is on Brazilian revenue**, not global — but the cap is BRL 50 M per infraction regardless of revenue.
@@ -383,6 +400,6 @@ wrangler d1 execute example project_DB \
 ## Sources
 
 - LGPD (Law 13.709/2018): <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>
-- ANPD Resolution CD/ANPD nº 4/2023 — DSR response timelines
-- ANPD — Orientações sobre direitos dos titulares: <https://www.gov.br/anpd/>
+- ANPD — titular de dados (rights and how to request them): <https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados>
+- ANPD — Regulamentações: <https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd>
 - IAPP — LGPD Practical Guide (2024)
