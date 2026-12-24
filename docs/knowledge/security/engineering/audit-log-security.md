@@ -16,7 +16,7 @@ compromised.
 have security requirements.
 
 **Source:** NIST — Audit Logs:
-https://csrc.nist.gov/publications/detail/sp/800-92/final
+https://csrc.nist.gov/pubs/sp/800/92/final
 
 > "Audit logs are critical for the security of an
 > organization. They provide a record of activities that
@@ -285,5 +285,5 @@ The report is the compliance evidence.
 - `gdpr-article-17-erasure.md`
 - `compliance/audit-log-mandatory.md`
 - `encryption-at-rest-detail.md`
-- NIST: https://csrc.nist.gov/publications/detail/sp/800-92/final
+- NIST: https://csrc.nist.gov/pubs/sp/800/92/final
 - AWS: https://docs.aws.amazon.com/prescriptive-guidance/latest/aws-security-incident-response-guide/auditing.html

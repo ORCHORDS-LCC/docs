@@ -8,7 +8,7 @@ Profiles that claim FIPS-approved random number generation should cite SP 800-90
 
 ## Current context and source status
 
-SP 800-90A Rev. 1 was published in June 2015 and supersedes the original SP 800-90A (January 2012). It removed the Dual_EC_DRBG and corrected the entropy-input and nonce-length rules. A second revision is in draft, but Rev. 1 remains the published version. SP 800-90B (entropy source models) and SP 800-90C (DRBG constructions using approved cryptographic primitives, including post-quantum primitives) are companion documents.
+SP 800-90A Rev. 1 was published in June 2015 and supersedes the original SP 800-90A (January 2012). It removed the Dual_EC_DRBG and corrected the entropy-input and nonce-length rules. A second revision is in draft, but Rev. 1 remains the published version. SP 800-90B (entropy source models) and SP 800-90C (RBG constructions built from SP 800-90A DRBGs and SP 800-90B entropy sources) are companion documents.
 
 ## Governance pattern
 
@@ -48,7 +48,7 @@ Corrective actions include binding the policy to a single DRBG, ensuring entropy
 SP 800-90A Rev. 1 does not define:
 
 - the entropy source (governed by SP 800-90B);
-- post-quantum DRBGs (governed by SP 800-90C draft);
+- post-quantum DRBGs (not specified by the SP 800-90 series);
 - non-deterministic random number generators.
 
 The publication is not itself a FIPS 140 validation; it is the algorithm standard used as input to module validation.
@@ -63,12 +63,12 @@ Each DRBG variant supports a reseed interval. Implementations must enforce that 
 
 ## Post-quantum context
 
-SP 800-90A Rev. 1 does not include DRBG constructions based on SHA-3 or on lattice primitives; SP 800-90C (draft) is expected to add post-quantum DRBG constructions when finalized. Until SP 800-90C is published, the existing CTR_DRBG and Hash_DRBG remain acceptable, and the underlying primitives (AES-256, SHA-256/384/512) remain FIPS-approved. Quantum risk for DRBGs is dominated by the entropy-source analysis, not by the DRBG construction itself.
+SP 800-90A Rev. 1 does not include DRBG constructions based on SHA-3 or on lattice primitives. SP 800-90C (final, September 2025) specifies RBG constructions (RBG1, RBG2, RBG3, RBGC) built from SP 800-90A DRBGs and SP 800-90B entropy sources; the final edition does not specify post-quantum DRBG constructions. The existing CTR_DRBG and Hash_DRBG remain acceptable, and the underlying primitives (AES-256, SHA-256/384/512) remain FIPS-approved. Quantum risk for DRBGs is dominated by the entropy-source analysis, not by the DRBG construction itself.
 
 ## Canonical sources
 
 - NIST SP 800-90A Rev. 1, *Recommendation for Random Number Generation Using Deterministic Random Bit Generators* (NIST CSRC publication page): https://csrc.nist.gov/pubs/sp/800/90/a/r1/final
 - NIST SP 800-90B, *Recommendation for the Entropy Sources Used for Random Bit Generation* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/90/b/final
-- NIST SP 800-90C (draft), *Recommendation for Random Bit Generator (RBG) Constructions* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/90/c/draft
+- NIST SP 800-90C (final, September 2025), *Recommendation for Random Bit Generator (RBG) Constructions* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/90/c/final
 
 Sources were verified on September 1, 2026.

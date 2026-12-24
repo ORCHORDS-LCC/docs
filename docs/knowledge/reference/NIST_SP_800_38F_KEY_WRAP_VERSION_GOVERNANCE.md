@@ -48,10 +48,10 @@ Key wrap operates within a hierarchy: root KEKs wrap KEKs, KEKs wrap operational
 
 ## Canonical sources
 
-- NIST SP 800-38F, *Recommendation for Block Cipher Modes of Operation: Methods for Key Wrapping* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/38f/final
+- NIST SP 800-38F, *Recommendation for Block Cipher Modes of Operation: Methods for Key Wrapping* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/38/f/final
 - RFC 3394, *Advanced Encryption Standard (AES) Key Wrap Algorithm* (RFC Editor, KW counterpart): https://www.rfc-editor.org/rfc/rfc3394
 - RFC 5649, *AES Key Wrap with Padding Algorithm* (RFC Editor, KWP counterpart): https://www.rfc-editor.org/rfc/rfc5649
-- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final
+- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - NIST — ACVP key wrap validation: https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program
 
 Sources were verified on September 2, 2026.

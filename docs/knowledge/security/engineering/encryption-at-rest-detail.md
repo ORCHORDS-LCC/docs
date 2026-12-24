@@ -14,7 +14,7 @@ attacker harvests them. GDPR fines. The users sue.
 everything.
 
 **Source:** NIST — Encryption at Rest:
-https://csrc.nist.gov/publications/detail/sp/800-175b/final
+https://csrc.nist.gov/pubs/sp/800/175/b/final
 
 > "Encryption at rest is the cryptographic transformation
 > of data when it is stored."
@@ -278,4 +278,4 @@ recommended.
 - `gdpr-article-17-erasure.md` (encrypted data can be hard
   to erase)
 - Web Crypto: https://developer.mozilla.org/en-US/docs/Web/API/Web_Crypto_API
-- NIST: https://csrc.nist.gov/publications/detail/sp/800-175b/final
+- NIST: https://csrc.nist.gov/pubs/sp/800/175/b/final

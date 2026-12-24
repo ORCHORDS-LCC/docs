@@ -68,7 +68,7 @@ Where the publication is used in conjunction with PKCS #1 v2.x (RFC 8017), the E
 ## Canonical sources
 
 - ISO/IEC 9796-2:2010, *Information technology — Security techniques — Digital signature schemes giving message recovery — Part 2: Integer factorization based mechanisms* (ISO catalogue): https://www.iso.org/standard/56596.html
-- NIST FIPS 186-5, *Digital Signature Standard (DSS)* (NIST CSRC): https://csrc.nist.gov/pubs/fips/186/5/final
+- NIST FIPS 186-5, *Digital Signature Standard (DSS)* (NIST CSRC): https://csrc.nist.gov/pubs/fips/186-5/final
 - NIST SP 800-56B Rev. 2, *Recommendation for Pair-Wise Key-Establishment Schemes Using Integer Factorization Cryptography* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/56/b/r2/final
 
 Sources were verified on September 1, 2026.

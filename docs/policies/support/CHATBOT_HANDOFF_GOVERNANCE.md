@@ -71,4 +71,4 @@ The customer MUST be told, in plain language and at the moment of transfer, that
 - ISO 9241-210:2019, Ergonomics of human-system interaction — Human-centred design, https://www.iso.org/standard/77520.html
 - Web Content Accessibility Guidelines (WCAG) 2.2, https://www.w3.org/TR/WCAG22/
 - European Accessibility Act (Directive (EU) 2019/882), https://eur-lex.europa.eu/eli/dir/2019/882/oj
-- NIST SP 800-53 Rev. 5, *SI-4 System Monitoring* and *SC-18 Mobile Code*, https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+- NIST SP 800-53 Rev. 5, *SI-4 System Monitoring* and *SC-18 Mobile Code*, https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final

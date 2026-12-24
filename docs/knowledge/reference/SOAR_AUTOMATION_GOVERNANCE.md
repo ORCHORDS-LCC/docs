@@ -148,7 +148,7 @@ SOAR actions are gated by:
 
 ## Sources
 
-- NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final`
+- NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/pubs/sp/800/61/r2/final`
 - MITRE ATT&CK: `https://attack.mitre.org/`
 - SigmaHQ: `https://github.com/SigmaHQ/sigma`
 - OCSF: `https://schema.ocsf.io/`

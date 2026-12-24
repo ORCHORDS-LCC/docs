@@ -158,4 +158,4 @@ of engagement, and reporting requirements.
 - OWASP WSTG — https://owasp.org/www-project-web-security-testing-guide/
 - OWASP penetration testing methodologies — https://owasp.org/www-project-web-security-testing-guide/stable/3-The_OWASP_Testing_Framework/1-Penetration_Testing_Methodologies
 - HackerDNA 2026 methodology — https://hackerdna.com/blog/web-application-penetration-testing
-- NIST SP 800-115 — https://csrc.nist.gov/publications/detail/sp/800-115/final
+- NIST SP 800-115 — https://csrc.nist.gov/pubs/sp/800/115/final

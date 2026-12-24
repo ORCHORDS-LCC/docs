@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-155 (Draft 2011; development ceased 2024), NIST SP 800-193, TCG Reference; https://csrc.nist.gov/publications/detail/sp/800-193/final"
+source: "NIST SP 800-155 (Draft 2011; development ceased 2024), NIST SP 800-193, TCG Reference; https://csrc.nist.gov/pubs/sp/800/193/final"
 ---
 
 # Firmware Integrity Verification Best Practices
@@ -22,7 +22,7 @@ Reference card for firmware integrity verification, drawing on NIST SP 800-193 (
 | Primary documents | NIST SP 800-193 (final), NIST SP 800-155 (draft 2011), UEFI Specification 2.10, TCG Reference, TPM Library Specification 2.0 |
 | Status | SP 800-193 final (Dec 2018); SP 800-155 draft 2011 (development ceased 2024; guidelines contributed to TCG); UEFI 2.10 current; TCG Reference and TPM Library Specification 2.0 current |
 | Companion artifacts | Secure Boot, Measured Boot, TPM 2.0, Intel TXT, AMD SVM, ARM TrustZone |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-193/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/193/final |
 
 ## Plan
 

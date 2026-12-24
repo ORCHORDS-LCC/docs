@@ -138,7 +138,7 @@ Integration patterns:
 
 ## Sources
 
-- NIST SP 800-92 (Log Management): `https://csrc.nist.gov/publications/detail/sp/800-92/final`
+- NIST SP 800-92 (Log Management): `https://csrc.nist.gov/pubs/sp/800/92/final`
 - MITRE ATT&CK: `https://attack.mitre.org/`
 - Sigma rules: `https://github.com/SigmaHQ/sigma`
 - OCSF: `https://schema.ocsf.io/`

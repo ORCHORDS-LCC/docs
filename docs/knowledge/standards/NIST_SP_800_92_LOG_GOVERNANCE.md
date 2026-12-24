@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-92 (September 2006) — Guide to Computer Security Log Management; https://csrc.nist.gov/publications/detail/sp/800-92/final
+source: NIST SP 800-92 (September 2006) — Guide to Computer Security Log Management; https://csrc.nist.gov/pubs/sp/800/92/final
 ---
 
 # NIST SP 800-92 Guide to Computer Security Log Management Governance
@@ -23,7 +23,7 @@ NIST SP 800-92 is the de-facto log management guide. It organizes log management
 
 - **NIST SP 800-92** (September 2006) — Guide to Computer Security Log Management.
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-92/final`.
+References: `https://csrc.nist.gov/pubs/sp/800/92/final`.
 
 ## Four-part log management framework
 
@@ -127,7 +127,7 @@ Every 180 days:
 
 ## Sources
 
-- NIST SP 800-92: `https://csrc.nist.gov/publications/detail/sp/800-92/final`
+- NIST SP 800-92: `https://csrc.nist.gov/pubs/sp/800/92/final`
 - RFC 5424 (syslog): `https://www.rfc-editor.org/rfc/rfc5424`
 - RFC 5905 (NTP): `https://www.rfc-editor.org/rfc/rfc5905`
 - RFC 8915 (NTS): `https://www.rfc-editor.org/rfc/rfc8915`

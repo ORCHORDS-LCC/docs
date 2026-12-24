@@ -356,4 +356,4 @@ wrangler d1 execute my-db --command \
 - CoNLL-2003 NER benchmark: https://paperswithcode.com/dataset/conll-2003
 - GLiNER universal NER paper: https://arxiv.org/abs/2311.08526
 - GDPR Article 4 — definition of personal data: https://gdpr-info.eu/art-4-gdpr/
-- NIST SP 800-122 — Guide to Protecting PII: https://csrc.nist.gov/publications/detail/sp/800-122/final
+- NIST SP 800-122 — Guide to Protecting PII: https://csrc.nist.gov/pubs/sp/800/122/final

@@ -40,4 +40,4 @@ This article summarizes project-neutral operations use of NIST SP 800-40 r4. It 
 
 ## Canonical sources
 
-- NIST SP 800-40 r4 — Guide to Enterprise Patch Management: https://csrc.nist.gov/publications/detail/sp/800-40/rev-4/final
+- NIST SP 800-40 r4 — Guide to Enterprise Patch Management: https://csrc.nist.gov/pubs/sp/800/40/r4/final

@@ -53,5 +53,5 @@ This article is part of the security leaf. Cross-reference: `ENISA_THERMAL_AND_R
 - ENISA — Threat Landscape (latest edition): https://www.enisa.europa.eu/topics/cyber-threats/threat-landscape
 - ENISA — Threat Landscape publications archive: https://www.enisa.europa.eu/publications
 - MITRE ATT&CK — Adversarial Tactics, Techniques, and Common Knowledge: https://attack.mitre.org/
-- NIST SP 800-150 — Guide to Cyber Threat Information Sharing: https://csrc.nist.gov/publications/detail/sp/800-150/final
+- NIST SP 800-150 — Guide to Cyber Threat Information Sharing: https://csrc.nist.gov/pubs/sp/800/150/final
 - FIRST — Threat intelligence sharing standards: https://www.first.org/

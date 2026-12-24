@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-57 Part 1 Rev. 5 (May 2020); https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final"
+source: "NIST SP 800-57 Part 1 Rev. 5 (May 2020); https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final"
 ---
 
 # NIST SP 800-57 Key Management Reference
@@ -23,7 +23,7 @@ Reference card for NIST Special Publication 800-57 *Recommendation for Key Manag
 | Status | Final (Part 1 Rev. 5: May 2020; Part 2 Rev. 1: June 2019; Part 3 Rev. 1: January 2015) |
 | Supersedes | Part 1 Rev. 4 (January 2016), Part 2 (June 2005), Part 3 (December 2009) |
 | Companion artifacts | SP 800-131A (algorithm assurance), SP 800-56A/B/C (key establishment), FIPS 140-3 (module validation), FIPS 186-5 (signatures), FIPS 203/204/205 (post-quantum) |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final |
 
 ## Plan
 

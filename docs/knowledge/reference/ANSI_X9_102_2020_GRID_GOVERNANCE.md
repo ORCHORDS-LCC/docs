@@ -40,4 +40,4 @@ This article summarizes project-neutral reference use of ANSI X9.102:2020. It do
 ## Canonical sources
 
 - ANSI X9.102:2020 — Financial Services — Symmetric Key Cryptography Using the GRID: https://webstore.ansi.org/standards/ascx9/ansix91022020
-- NIST FIPS 197 — Advanced Encryption Standard (AES): https://csrc.nist.gov/publications/detail/fips/197/final
+- NIST FIPS 197 — Advanced Encryption Standard (AES): https://csrc.nist.gov/pubs/fips/197/final

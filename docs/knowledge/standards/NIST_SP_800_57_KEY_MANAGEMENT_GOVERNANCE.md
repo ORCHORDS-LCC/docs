@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: "NIST SP 800-57 Pt. 1 Rev. 5 (May 2020) - Recommendation for Key Management: General; Pt. 2 (2019) - Best Practices; Pt. 3 Rev. 1 (2015) - Application-Specific Key Management; https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final"
+source: "NIST SP 800-57 Pt. 1 Rev. 5 (May 2020) - Recommendation for Key Management: General; Pt. 2 (2019) - Best Practices; Pt. 3 Rev. 1 (2015) - Application-Specific Key Management; https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final"
 ---
 
 # NIST SP 800-57 Key Management Governance
@@ -25,7 +25,7 @@ NIST SP 800-57 Pt. 1 Rev. 5 (May 2020) is the canonical US federal key-managemen
 - **NIST SP 800-57 Pt. 2** (2019) — Best Practices.
 - **NIST SP 800-57 Pt. 3 Rev. 1** (2015) — Application-Specific.
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final`.
+References: `https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final`.
 
 ## Cryptographic strength
 
@@ -89,6 +89,6 @@ Every 180 days:
 
 ## Sources
 
-- NIST SP 800-57 Pt. 1 Rev. 5: `https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final`
-- NIST SP 800-57 Pt. 2: `https://csrc.nist.gov/publications/detail/sp/800-57-part-2/final`
-- NIST SP 800-57 Pt. 3 Rev. 1: `https://csrc.nist.gov/publications/detail/sp/800-57-part-3/rev-1/final`
+- NIST SP 800-57 Pt. 1 Rev. 5: `https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final`
+- NIST SP 800-57 Pt. 2: `https://csrc.nist.gov/pubs/sp/800/57/pt2/r1/final`
+- NIST SP 800-57 Pt. 3 Rev. 1: `https://csrc.nist.gov/pubs/sp/800/57/pt3/r1/final`

@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-61 Rev. 2 (April 2018); https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final"
+source: "NIST SP 800-61 Rev. 2 (April 2018); https://csrc.nist.gov/pubs/sp/800/61/r2/final"
 ---
 
 # NIST SP 800-61 Incident Handling Governance

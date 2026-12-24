@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-34 Rev. 1 (May 2010, includes updates); https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final"
+source: "NIST SP 800-34 Rev. 1 (May 2010, includes updates); https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final"
 ---
 
 # NIST SP 800-34 Contingency Planning
@@ -22,7 +22,7 @@ Reference card for NIST Special Publication 800-34 Revision 1, *Guide for Conduc
 | Primary document | NIST SP 800-34 Rev. 1 (May 2010, with updates) |
 | Status | Final; current edition (Rev. 2 in draft as of September 2026) |
 | Companion artifacts | NIST SP 800-84 (TT&E), NIST SP 800-37 RMF, NIST SP 800-61 incident handling, ISO 22301, ISO/IEC 27031 |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final |
 
 ## Plan
 

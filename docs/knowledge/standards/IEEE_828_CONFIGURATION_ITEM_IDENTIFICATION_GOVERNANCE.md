@@ -54,4 +54,4 @@ This article is part of the standards leaf. Cross-reference: `ITIL_4_SERVICE_CON
 - ISO 10007:2017 — Quality management — Guidelines for configuration management: https://www.iso.org/standard/70400.html
 - MIL-HDBK-61A — Configuration Management Guidance: https://www.dsp.dla.mil/
 - ISO/IEC/IEEE 12207:2017 — Systems and software engineering — Software life cycle processes: https://www.iso.org/standard/63712.html
-- NIST SP 800-128 — Guide for Security-Focused Configuration Management of Information Systems: https://csrc.nist.gov/publications/detail/sp/800-128/final
+- NIST SP 800-128 — Guide for Security-Focused Configuration Management of Information Systems: https://csrc.nist.gov/pubs/sp/800/128/upd1/final

@@ -41,4 +41,4 @@ This article summarizes project-neutral use of NIST SP 800-88 r2 as a template. 
 
 ## Canonical sources
 
-- NIST SP 800-88 r2 — Guidelines for Media Sanitization: https://csrc.nist.gov/publications/detail/sp/800-88/rev-2/final
+- NIST SP 800-88 r2 — Guidelines for Media Sanitization: https://csrc.nist.gov/pubs/sp/800/88/r2/final

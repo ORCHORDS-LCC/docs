@@ -50,8 +50,8 @@ This article is part of the security leaf. Cross-reference: `NIST_SP_800_171_R3_
 
 ## Canonical sources
 
-- NIST SP 800-53B — Control Baselines for Information Systems and Organizations (September 2020): https://csrc.nist.gov/publications/detail/sp/800-53b/final
-- FIPS 199 — Standards for Security Categorization of Federal Information and Information Systems: https://csrc.nist.gov/publications/detail/fips/199/final
-- NIST SP 800-53 Rev 5 — Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/rev-5/final
-- NIST SP 800-60 — Guide for Mapping Types of Information and Information Systems to Security Categories: https://csrc.nist.gov/publications/detail/sp/800-60/rev-1/final
-- NIST SP 800-37 Rev 2 — Risk Management Framework: https://csrc.nist.gov/pubs/sp/800-37/rev-2/final
+- NIST SP 800-53B — Control Baselines for Information Systems and Organizations (September 2020): https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final
+- FIPS 199 — Standards for Security Categorization of Federal Information and Information Systems: https://csrc.nist.gov/pubs/fips/199/final
+- NIST SP 800-53 Rev 5 — Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+- NIST SP 800-60 — Guide for Mapping Types of Information and Information Systems to Security Categories: https://csrc.nist.gov/pubs/sp/800/60/v1/final
+- NIST SP 800-37 Rev 2 — Risk Management Framework: https://csrc.nist.gov/pubs/sp/800/37/r2/final

@@ -17,7 +17,7 @@ Establish governance on the design and operation of Zero Trust Architecture (ZTA
 ## Sources
 
 - Primary: NIST Special Publication 800-207A, https://doi.org/10.6028/NIST.SP.800-207A (publication landing page); canonical PDF hosted on csrc.nist.gov.
-- Companion referenced: NIST SP 800-207 (Zero Trust Architecture), Black, P., et al., 2020-08, https://csrc.nist.gov/publications/detail/sp/800-207/final
+- Companion referenced: NIST SP 800-207 (Zero Trust Architecture), Black, P., et al., 2020-08, https://csrc.nist.gov/pubs/sp/800/207/final
 - Authoritative context: NIST SP 800-204 (Security Strategies for Microservices-based Application Systems) and SP 800-210 (General Access Control Guidance for Cloud Systems), both cited within 207A.
 
 ## Scope note

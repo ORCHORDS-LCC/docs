@@ -54,5 +54,5 @@ This article is part of the business leaf. Cross-reference: `BUSINESS_CONTINUITY
 - ISO/TS 22317:2021 — Security and resilience — Business continuity management systems — Guidelines for business impact analysis: https://www.iso.org/standard/79000.html
 - ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements: https://www.iso.org/obp/ui/#iso:std:iso:22301:ed-2
 - ISO 22398:2013 — Guidelines for conducting exercises: https://www.iso.org/standard/50294.html
-- NIST SP 800-34 Rev 1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final
+- NIST SP 800-34 Rev 1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
 - DRI International — Professional Practices for Business Continuity Management: https://drii.org/

@@ -46,4 +46,4 @@ This article summarizes project-neutral reference use of ANSI X9.42:2021. It doe
 ## Canonical sources
 
 - ANSI X9.42:2021 — Public Key Cryptography for the Financial Services Industry — Agreement of Symmetric Keys Using Discrete Logarithm Cryptography: https://webstore.ansi.org/standards/ascx9/ansix9422021
-- NIST SP 800-56A — Recommendation for Pair-Wise Key-Establishment Using Integer Factorization Cryptography: https://csrc.nist.gov/publications/detail/sp/800-56a/rev-3/final
+- NIST SP 800-56A — Recommendation for Pair-Wise Key-Establishment Using Integer Factorization Cryptography: https://csrc.nist.gov/pubs/sp/800/56/a/r3/final

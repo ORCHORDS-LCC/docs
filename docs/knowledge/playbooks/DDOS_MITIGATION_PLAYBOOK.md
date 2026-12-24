@@ -109,5 +109,5 @@ Rollback of a DDoS mitigation is the relaxation of the scrubbing / RTBH / FlowSp
 - Cloudflare DDoS report: `https://radar.cloudflare.com/`
 - AWS Shield Advanced: `https://aws.amazon.com/shield/`
 - Akamai Prolexic: `https://www.akamai.com/our-thinking/ddos`
-- NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final`
+- NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/pubs/sp/800/61/r2/final`
 - RFC 8704 (BCP 84 update): `https://www.rfc-editor.org/rfc/rfc8704`

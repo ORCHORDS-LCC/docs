@@ -53,4 +53,4 @@ This article is part of the operations leaf and pairs with change enablement and
 - ITIL 4 Practices — Service Configuration Management: https://www.axelos.com/certifications/itil-service-management/itil-4-practices
 - IEEE Std 828-2012 — Configuration Management in Systems and Software Engineering: https://standards.ieee.org/ieee/828/4329/
 - ISO/IEC 19770-1:2017 — IT asset management — Requirements: https://www.iso.org/standard/69022.html
-- NIST SP 800-128 — Guide for Security-Focused Configuration Management of Information Systems: https://csrc.nist.gov/publications/detail/sp/800-128/final
+- NIST SP 800-128 — Guide for Security-Focused Configuration Management of Information Systems: https://csrc.nist.gov/pubs/sp/800/128/upd1/final

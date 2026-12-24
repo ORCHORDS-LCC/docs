@@ -54,6 +54,6 @@ ECDSA's per-signature nonce is the single most fragile element in deployed crypt
 - NIST SP 800-208, *Recommendation for Deterministic ECDSA and EdDSA* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/208/final
 - FIPS 186-5, *Digital Signature Standard* (NIST CSRC): https://csrc.nist.gov/pubs/fips/186-5/final
 - RFC 8032, *Edwards-Curve Digital Signature Algorithms (EdDSA)* (RFC Editor): https://www.rfc-editor.org/rfc/rfc8032
-- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final
+- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 
 Sources were verified on September 2, 2026.

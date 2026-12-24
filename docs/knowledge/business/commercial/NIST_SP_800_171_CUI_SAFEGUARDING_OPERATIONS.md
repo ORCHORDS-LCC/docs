@@ -35,5 +35,5 @@ Implementing a control set is not itself certification, authorization, or proof 
 
 ## Canonical sources
 
-- **Primary authority 1:** National Institute of Standards and Technology, *NIST SP 800-171 Rev. 2 — Protecting CUI in Nonfederal Systems and Organizations* — https://csrc.nist.gov/publications/detail/sp/800-171/rev-2/final
+- **Primary authority 1:** National Institute of Standards and Technology, *NIST SP 800-171 Rev. 2 — Protecting CUI in Nonfederal Systems and Organizations* — https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final
 - **Primary authority 2:** National Archives and Records Administration, *Controlled Unclassified Information (CUI) Program* — https://www.archives.gov/cui

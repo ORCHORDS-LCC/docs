@@ -43,6 +43,6 @@ Pseudonymization reduces but does not eliminate identifiability — verbatims ar
 ## Canonical sources
 
 - [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — privacy risk management, data minimization, and purpose-limitation controls.
-- [NIST SP 800-88 Rev. 1, Guidelines on Media Sanitization](https://csrc.nist.gov/publications/detail/sp/800-88/rev-1/final) — disposition and sanitization discipline for purged archive content and index entries.
+- [NIST SP 800-88 Rev. 1, Guidelines on Media Sanitization](https://csrc.nist.gov/pubs/sp/800/88/r1/final) — disposition and sanitization discipline for purged archive content and index entries.
 
 Local procedures should track the edition in force and be reviewed when the authority replaces it.

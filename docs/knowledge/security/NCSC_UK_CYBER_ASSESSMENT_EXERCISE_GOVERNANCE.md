@@ -54,5 +54,5 @@ This article is part of the security leaf. Cross-reference: `ISO_22398_2013_EXER
 - NCSC-UK — Exercise in a Box: https://www.ncsc.gov.uk/collection/exercise-in-a-box
 - NCSC-UK — Guidance on cyber exercises: https://www.ncsc.gov.uk/section/advice-guidance/all-topics
 - CISA — Tabletop Exercise Packages: https://www.cisa.gov/topics/cyber-threats-and-advisories/exercises
-- NIST SP 800-84 — Guide to Test, Training, and Exercise Programs: https://csrc.nist.gov/publications/detail/sp/800-84/final
+- NIST SP 800-84 — Guide to Test, Training, and Exercise Programs: https://csrc.nist.gov/pubs/sp/800/84/final
 - ISO 22398:2013 — Guidelines for conducting exercises: https://www.iso.org/standard/50294.html

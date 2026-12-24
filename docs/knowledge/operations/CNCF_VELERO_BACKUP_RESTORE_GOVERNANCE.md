@@ -51,6 +51,6 @@ This article is part of the operations leaf and pairs with disaster recovery and
 
 - Velero Documentation — Backup and restore: https://velero.io/docs/main/
 - Velero Documentation — How Velero works: https://velero.io/docs/v1.14/how-velero-works/
-- NIST SP 800-34 Rev 1 — Contingency Planning Guide: https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final
-- NIST SP 800-209 — Security Guidelines for Storage Infrastructure: https://csrc.nist.gov/publications/detail/sp/800-209/final
+- NIST SP 800-34 Rev 1 — Contingency Planning Guide: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+- NIST SP 800-209 — Security Guidelines for Storage Infrastructure: https://csrc.nist.gov/pubs/sp/800/209/final
 - Kubernetes Documentation — Volume snapshots: https://kubernetes.io/docs/concepts/storage/volume-snapshots-kubernetes/

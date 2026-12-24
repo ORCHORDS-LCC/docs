@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-81-2 (September 2013, includes updates); https://csrc.nist.gov/publications/detail/sp/800-81/2/final"
+source: "NIST SP 800-81-2 (September 2013, includes updates); https://csrc.nist.gov/pubs/sp/800/81/2/final"
 ---
 
 # NIST SP 800-81 Secure DNS Deployment Guide
@@ -22,7 +22,7 @@ Reference card for NIST Special Publication 800-81-2, *Secure Domain Name System
 | Primary document | NIST SP 800-81-2 (September 2013, with updates) |
 | Status | Final; current edition |
 | Companion artifacts | RFC 4033/4034/4035 (DNSSEC), RFC 6781 (DNSSEC operational practices), RFC 7583 (DS digest algorithms), RFC 8460/8461 (MTA-STS/TLSRPT) |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-81/2/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/81/2/final |
 
 ## Plan
 

@@ -40,5 +40,5 @@ This article summarizes project-neutral engineering use of NIST SP 800-161 r1. I
 
 ## Canonical sources
 
-- NIST SP 800-161 r1 — Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/final
-- NIST SP 800-53 r5 — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+- NIST SP 800-161 r1 — Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/161/r1/final
+- NIST SP 800-53 r5 — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final

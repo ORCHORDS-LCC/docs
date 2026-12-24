@@ -98,7 +98,7 @@ The publication also describes an *expected* control set, not a normative mandat
 
 - NIST SP 800-190 — *Application Container Security Guide*, final, September 2017: https://csrc.nist.gov/pubs/sp/800/190/final
 - NIST DOI mirror for SP 800-190: https://doi.org/10.6028/NIST.SP.800-190
-- NIST Computer Security Resource Center — Application Container Security landing page: https://csrc.nist.gov/publications/detail/sp/800-190/final
+- NIST Computer Security Resource Center — Application Container Security landing page: https://csrc.nist.gov/pubs/sp/800/190/final
 
 ## Scope note
 

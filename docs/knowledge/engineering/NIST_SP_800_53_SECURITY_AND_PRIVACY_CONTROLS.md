@@ -84,4 +84,4 @@ This article summarizes project-neutral engineering use of the NIST SP 800-53 co
 ## Canonical sources
 
 - NIST SP 800-53 Rev. 5.1.1 — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- NIST SP 800-53B — Control Baselines for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53b/r4/final
+- NIST SP 800-53B — Control Baselines for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final

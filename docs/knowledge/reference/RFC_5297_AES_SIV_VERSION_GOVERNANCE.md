@@ -54,8 +54,8 @@ GCM's catastrophic failure mode (nonce reuse → authentication key recovery) is
 
 - RFC 5297, *Synthetic Initialization Vector (SIV) Authenticated Encryption Using the Advanced Encryption Standard (AES)* (RFC Editor): https://www.rfc-editor.org/rfc/rfc5297
 - RFC 5116, *An Interface and Algorithms for Authenticated Encryption* (RFC Editor): https://www.rfc-editor.org/rfc/rfc5116
-- NIST SP 800-38D, *GCM and GMAC* (NIST CSRC, misuse-sensitive comparison): https://csrc.nist.gov/pubs/sp/800/38d/final
-- NIST SP 800-38F, *Methods for Key Wrapping* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/38f/final
+- NIST SP 800-38D, *GCM and GMAC* (NIST CSRC, misuse-sensitive comparison): https://csrc.nist.gov/pubs/sp/800/38/d/final
+- NIST SP 800-38F, *Methods for Key Wrapping* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/38/f/final
 - RFC 8446, *TLS 1.3* (RFC Editor, context on AEAD usage): https://www.rfc-editor.org/rfc/rfc8446
 
 Sources were verified on September 2, 2026.

@@ -32,5 +32,5 @@ This profile is derived from the published function. It does not assert that any
 ## Source
 
 - NIST AI RMF 1.0 OSCAL catalog: https://github.com/usnistgov/oscal-content/blob/main/nist.gov/AI100-1/ver1/json/NIST_AI-RMF_v1_catalog.json
-- Catalog: https://csrc.nist.gov/pubs/ai/100/1/final
+- Publication: https://doi.org/10.6028/NIST.AI.100-1
 - Reviewed: 2026-10-27

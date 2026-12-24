@@ -42,5 +42,5 @@ This article summarizes project-neutral engineering use of NIST SP 800-218A. It 
 
 ## Canonical sources
 
-- NIST SP 800-218A — Secure Software Development Framework (SSDF) Profile for Generative AI and Dual-Use Foundation Models: https://csrc.nist.gov/publications/detail/sp/800-218a/final
-- NIST SP 800-218 — Secure Software Development Framework (SSDF) v1.1: https://csrc.nist.gov/publications/detail/sp/800-218/final
+- NIST SP 800-218A — Secure Software Development Framework (SSDF) Profile for Generative AI and Dual-Use Foundation Models: https://csrc.nist.gov/pubs/sp/800/218/a/final
+- NIST SP 800-218 — Secure Software Development Framework (SSDF) v1.1: https://csrc.nist.gov/pubs/sp/800/218/final

@@ -60,5 +60,5 @@ Subcontractor changes — including new engagement, replacement, scope expansion
 
 - ISO/IEC 27001:2022, "Information security management systems — Requirements," Annex A.5.19 on information security in supplier relationships: https://www.iso.org/standard/27001
 - ISO/IEC 27036-2:2022, "Cybersecurity — Supplier relationships — Requirements," for ICT supply chain: https://www.iso.org/standard/82421.html
-- NIST SP 800-161 Rev. 1, "Cybersecurity Supply Chain Risk Management Practices," for federal systems: https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/final
+- NIST SP 800-161 Rev. 1, "Cybersecurity Supply Chain Risk Management Practices," for federal systems: https://csrc.nist.gov/pubs/sp/800/161/r1/final
 - European Data Protection Board, "Guidelines 07/2020 on the concepts of controller and processor in the GDPR," on processor obligations and subprocessors: https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-072020-concepts-controller-and-processor-gdpr_en

@@ -42,7 +42,7 @@ Sponsor engagement cannot substitute for a failing product or an unfit service m
 
 ## Canonical sources
 
-- [NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — escalation tiers, role clarity, and communication discipline during high-severity customer situations.
+- [NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r2/final) — escalation tiers, role clarity, and communication discipline during high-severity customer situations.
 - [FTC Business Guidance](https://www.ftc.gov/business-guidance) — truthful customer-facing commitments and claim discipline in recovery communications.
 
 Local procedures should track the edition in force and be reviewed when the authority replaces it.

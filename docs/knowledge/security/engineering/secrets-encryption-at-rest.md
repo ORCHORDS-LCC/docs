@@ -153,4 +153,4 @@ does.
 - `gdpr-article-17-erasure.md` (encryption + erasure interaction)
 - `pbkdf2-max-100k-iterations.md` (for password hashing, not
   for PII encryption — use a different KDF)
-- NIST: https://csrc.nist.gov/publications/detail/sp/800-38d/final (AES-GCM)
+- NIST: https://csrc.nist.gov/pubs/sp/800/38/d/final (AES-GCM)

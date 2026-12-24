@@ -53,4 +53,4 @@ This article is part of the platforms leaf. Cross-reference: `ISO_IEC_22123_1_20
 - ISO/IEC 22123-1:2023 — Cloud computing — Part 1: Concepts and vocabulary: https://www.iso.org/standard/85747.html
 - ISO/IEC 22123-2:2023 — Cloud computing — Part 2: Reference architecture: https://www.iso.org/standard/85748.html
 - ITU-T Y.3501 (06/16) — Cloud computing - Framework and high-level requirements: https://www.itu.int/rec/T-REC-Y.3501
-- NIST SP 800-145 — The NIST Definition of Cloud Computing: https://csrc.nist.gov/publications/detail/sp/800-145/final
+- NIST SP 800-145 — The NIST Definition of Cloud Computing: https://csrc.nist.gov/pubs/sp/800/145/final

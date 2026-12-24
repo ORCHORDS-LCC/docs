@@ -53,5 +53,5 @@ This article is part of the business leaf. Cross-reference: `BUSINESS_CONTINUITY
 - ISO 22398:2013 — Security and resilience — Community resilience — Guidelines for conducting exercises: https://www.iso.org/standard/50294.html
 - ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements: https://www.iso.org/obp/ui/#iso:std:iso:22301:ed-2
 - Homeland Security Exercise and Evaluation Program (HSEEP): https://www.fema.gov/emergency-managers/national-preparedness/exercises
-- NIST SP 800-84 — Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities: https://csrc.nist.gov/publications/detail/sp/800-84/final
+- NIST SP 800-84 — Guide to Test, Training, and Exercise Programs for IT Plans and Capabilities: https://csrc.nist.gov/pubs/sp/800/84/final
 - ISO 19011:2018 — Guidelines for auditing management systems: https://www.iso.org/obp/ui/#iso:std:iso:19011:ed-3

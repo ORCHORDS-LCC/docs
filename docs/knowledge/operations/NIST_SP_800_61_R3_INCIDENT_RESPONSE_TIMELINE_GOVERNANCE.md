@@ -40,5 +40,5 @@ This article summarizes project-neutral operations use of NIST SP 800-61 r3. It 
 
 ## Canonical sources
 
-- NIST SP 800-61 r3 — Incident Response Recommendations and Considerations for Cybersecurity Risk Management: https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/final
-- NIST CSF 2.0 — Cybersecurity Framework: https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/final (r3 was published alongside CSF 2.0)
+- NIST SP 800-61 r3 — Incident Response Recommendations and Considerations for Cybersecurity Risk Management: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- NIST CSF 2.0 — Cybersecurity Framework: https://csrc.nist.gov/pubs/sp/800/61/r3/final (r3 was published alongside CSF 2.0)

@@ -62,6 +62,6 @@ The Export interface derives additional secrets bound to the HPKE context. Each 
 - RFC 9459, *CBOR Object Signing and Encryption (COSE): AES-CTR and AES-CBC* (RFC Editor, related COSE profiles): https://www.rfc-editor.org/rfc/rfc9459
 - RFC 9420, *The Messaging Layer Security (MLS) Protocol* (RFC Editor, HPKE usage): https://www.rfc-editor.org/rfc/rfc9420
 - IANA — HPKE registries: https://www.iana.org/assignments/hpke/
-- NIST SP 800-56A Rev 2, *Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography*: https://csrc.nist.gov/pubs/sp/800/56a/r2/final
+- NIST SP 800-56A Rev 2, *Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography*: https://csrc.nist.gov/pubs/sp/800/56/a/r2/final
 
 Sources were verified on September 2, 2026.

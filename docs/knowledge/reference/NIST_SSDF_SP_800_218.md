@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-218 v1.1 (February 2022); https://csrc.nist.gov/publications/detail/sp/800-218/final"
+source: "NIST SP 800-218 v1.1 (February 2022); https://csrc.nist.gov/pubs/sp/800/218/final"
 ---
 
 # NIST SSDF SP 800-218 Secure Software Development Framework
@@ -24,7 +24,7 @@ Reference card for NIST Special Publication 800-218 Version 1.1, *Secure Softwar
 | Supersedes | SP 800-218 v1.0 (September 2020) |
 | Companion artifacts | SP 800-218A (GenAI profile), SSDF community profiles, OWASP SAMM, BSIMM |
 | Practice families | PO (Prepare the Organization), PS (Protect the Software), PW (Produce Well-Secured Software), RV (Respond to Vulnerabilities) |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-218/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/218/final |
 
 ## Plan
 

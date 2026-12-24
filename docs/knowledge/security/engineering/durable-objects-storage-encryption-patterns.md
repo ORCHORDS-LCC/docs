@@ -324,6 +324,6 @@ curl https://your-worker.example.com/store?key=ssn
 
 - Web Crypto API (AES-GCM): https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/encrypt
 - Cloudflare Durable Objects storage API: https://developers.cloudflare.com/durable-objects/api/storage-api/
-- NIST SP 800-57 Key Management Guidelines: https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final
+- NIST SP 800-57 Key Management Guidelines: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - Workers Secrets: https://developers.cloudflare.com/workers/configuration/secrets/
 - AES-GCM envelope encryption pattern: https://developers.google.com/tink/tinkling-with-tink

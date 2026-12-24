@@ -128,6 +128,6 @@ Every 180 days:
 - ISO/IEC 27005:2022: `https://www.iso.org/standard/80585.html`
 - ISO/IEC 27001:2022: `https://www.iso.org/standard/27001`
 - ISO/IEC 27002:2022: `https://www.iso.org/standard/75652.html`
-- NIST SP 800-30 Rev. 1: `https://csrc.nist.gov/publications/detail/sp/800-30/rev-1/final`
+- NIST SP 800-30 Rev. 1: `https://csrc.nist.gov/pubs/sp/800/30/r1/final`
 - ENISA Threat Landscape: `https://www.enisa.europa.eu/topics/cyber-threats/threats-and-trends`
 - MITRE ATT&CK: `https://attack.mitre.org/`

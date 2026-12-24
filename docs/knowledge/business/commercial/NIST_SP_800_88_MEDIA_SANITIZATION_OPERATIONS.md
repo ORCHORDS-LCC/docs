@@ -2,7 +2,7 @@
 
 ## Media and confidentiality boundary
 
-NIST Special Publication 800-88 Rev. 1, "Guidelines for Media Sanitization," defines the sanitization methods that an organization should apply to digital media containing sensitive information at end of life. The publication is the U.S. National Institute of Standards and Technology's authoritative guidance and is referenced in federal acquisition regulations (e.g., FAR clause 52.204-23) and in NIST SP 800-171. This article covers the operational workflow that an organization follows when retiring, repurposing, or otherwise disposing of digital media. It does not cover physical destruction of non-digital records (paper, microfilm), which is governed by separate federal and state retention schedules.
+NIST Special Publication 800-88, "Guidelines for Media Sanitization," defines the sanitization methods that an organization should apply to digital media containing sensitive information at end of life. Rev. 2 (September 2025) is the current edition and supersedes Rev. 1 (December 2014); check the current edition for updates to the method categories and verification guidance described here. The publication is the U.S. National Institute of Standards and Technology's authoritative guidance and is referenced in federal acquisition regulations (e.g., FAR clause 52.204-23) and in NIST SP 800-171. This article covers the operational workflow that an organization follows when retiring, repurposing, or otherwise disposing of digital media. It does not cover physical destruction of non-digital records (paper, microfilm), which is governed by separate federal and state retention schedules.
 
 ## Clear, purge, or destroy decision sequence
 
@@ -35,5 +35,4 @@ The publication supplies risk-based guidance rather than a universal destruction
 
 ## Canonical sources
 
-- **Primary authority 1:** National Institute of Standards and Technology, *NIST SP 800-88 Rev. 1 — Guidelines for Media Sanitization* — https://csrc.nist.gov/publications/detail/sp/800-88/rev-1/final
-- **Primary authority 2:** National Institute of Standards and Technology, *NIST Media Sanitization Self-Reference Guide* — https://csrc.nist.gov/projects/media-sanitization-reference-guide
+- **Primary authority:** National Institute of Standards and Technology, *NIST SP 800-88 Rev. 2 — Guidelines for Media Sanitization* (September 2025; supersedes Rev. 1, December 2014) — https://csrc.nist.gov/pubs/sp/800/88/r2/final

@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-53 Rev. 5 (September 2020, includes Rev. 5.1.1); https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final"
+source: "NIST SP 800-53 Rev. 5 (September 2020, includes Rev. 5.1.1); https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
 ---
 
 # NIST SP 800-53 Rev. 5 Access Control Family
@@ -23,7 +23,7 @@ Reference card for the Access Control Family (AC) of NIST Special Publication 80
 | Family | AC — Access Control |
 | Selected controls | AC-1 (policy and procedures), AC-2 (account management), AC-3 (access enforcement), AC-5 (separation of duties), AC-6 (least privilege), AC-17 (remote access), AC-20 (use of external systems) |
 | Companion artifacts | SP 800-53A (assessment procedures), SP 800-53B (control baselines), NIST CSF, ISO/IEC 27001:2022 Annex A |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final |
 
 ## Plan
 

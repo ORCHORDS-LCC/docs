@@ -53,5 +53,5 @@ This article is part of the security leaf. Cross-reference: `FIPS_140_3_CRYPTOGR
 - ISO/IEC 19790:2025 — Security techniques — Security requirements for cryptographic modules: https://www.iso.org/obp/ui/#iso:std:iso-iec:19790:ed-3
 - FIPS 140-3 — Security Requirements for Cryptographic Modules: https://csrc.nist.gov/pubs/fips/140-3/final
 - NIST SP 800-140 — CMVPApproved security methods list series: https://csrc.nist.gov/pubs/sp/800/140/final
-- NIST SP 800-57 Part 1 Rev 5 — Key Management Guidance: https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final
+- NIST SP 800-57 Part 1 Rev 5 — Key Management Guidance: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - NIST CMVP — Cryptographic Module Validation Program: https://csrc.nist.gov/projects/cryptographic-module-validation-program

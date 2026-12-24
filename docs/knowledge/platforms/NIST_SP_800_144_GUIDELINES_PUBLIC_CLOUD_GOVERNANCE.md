@@ -47,6 +47,6 @@ This article summarizes project-neutral platform use of NIST SP 800-144. It does
 
 ## Canonical sources
 
-- NIST SP 800-144 — Guidelines on Security and Privacy in Public Cloud Computing: https://csrc.nist.gov/publications/detail/sp/800-144/final
-- NIST SP 800-145 — The NIST Definition of Cloud Computing: https://csrc.nist.gov/publications/detail/sp/800-145/final
-- NIST SP 800-146 — Cloud Computing Synopsis and Recommendations: https://csrc.nist.gov/publications/detail/sp/800-146/final
+- NIST SP 800-144 — Guidelines on Security and Privacy in Public Cloud Computing: https://csrc.nist.gov/pubs/sp/800/144/final
+- NIST SP 800-145 — The NIST Definition of Cloud Computing: https://csrc.nist.gov/pubs/sp/800/145/final
+- NIST SP 800-146 — Cloud Computing Synopsis and Recommendations: https://csrc.nist.gov/pubs/sp/800/146/final

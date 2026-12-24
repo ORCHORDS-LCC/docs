@@ -52,5 +52,5 @@ This article is part of the operations leaf and pairs with monitoring and SLO pr
 - AXELOS, *ITIL Foundation, ITIL 4 edition* (2019), capacity and performance management practice: https://www.axelos.com/certifications/itil-service-management
 - ITIL 4 Practices — Capacity and Performance Management: https://www.axelos.com/certifications/itil-service-management/itil-4-practices
 - Google SRE Book, Chapter 5 — Utilization and Saturation: https://sre.google/sre-book/monitoring-distributed-systems/
-- NIST SP 800-34 Rev 1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final
+- NIST SP 800-34 Rev 1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
 - ISO/IEC 20000-1:2018 — Service management — Requirements: https://www.iso.org/standard/73686.html

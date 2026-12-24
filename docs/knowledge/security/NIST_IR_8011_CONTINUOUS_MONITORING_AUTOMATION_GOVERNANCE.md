@@ -55,6 +55,6 @@ This article is part of the security leaf. Cross-reference: `MITRE_ATTACK_ENTERP
 - NIST IR 8011 Vol. 2 — Automation Support for Security Control Assessments: Hardware Asset Management: https://csrc.nist.gov/pubs/ir/8011/v2/final
 - NIST IR 8011 Vol. 3 — Automation Support for Security Control Assessments: Software Asset Management: https://csrc.nist.gov/pubs/ir/8011/v3/final
 - NIST IR 8011 Vol. 4 — Automation Support for Security Control Assessments: Software Vulnerability Management: https://csrc.nist.gov/pubs/ir/8011/v4/final
-- NIST SP 800-137 — Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-137/final
-- NIST SP 800-137A — Managing ISCM Programs (draft line): https://csrc.nist.gov/pubs/sp/800/137a/ipd
-- NIST SP 800-37 Rev 2 — Risk Management Framework: https://csrc.nist.gov/pubs/sp/800-37/rev-2/final
+- NIST SP 800-137 — Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/137/final
+- NIST SP 800-137A — Assessing Information Security Continuous Monitoring (ISCM) Programs: Developing an ISCM Program Assessment (final, May 2020): https://csrc.nist.gov/pubs/sp/800/137/a/final
+- NIST SP 800-37 Rev 2 — Risk Management Framework: https://csrc.nist.gov/pubs/sp/800/37/r2/final

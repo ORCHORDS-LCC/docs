@@ -41,5 +41,5 @@ This article is part of the templates leaf. Cross-reference: NIST_SP_800_88_R2_M
 - ISO/IEC 30134-4:2017 — Information technology — Data centres — Key performance indicators — Part 4: IT Equipment Energy Efficiency for Servers: https://www.iso.org/obp/ui/#iso:std:iso-iec:30134:-4
 - ISO/IEC 30134-2:2016 — Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE): https://www.iso.org/standard/63561.html
 - ISO/IEC 30134-3:2016 — Information technology — Data centres — Key performance indicators — Part 3: Renewable energy factor (REF): https://www.iso.org/obp/ui/#iso:std:iso-iec:30134:-3
-- NIST SP 800-88 Rev 2 — Guidelines for Media Sanitization: https://csrc.nist.gov/publications/detail/sp/800-88/rev-2/final
+- NIST SP 800-88 Rev 2 — Guidelines for Media Sanitization: https://csrc.nist.gov/pubs/sp/800/88/r2/final
 - ANSI/TIA-942 — Telecommunications Infrastructure Standard for Data Centers: https://www.tiaonline.org/standards/

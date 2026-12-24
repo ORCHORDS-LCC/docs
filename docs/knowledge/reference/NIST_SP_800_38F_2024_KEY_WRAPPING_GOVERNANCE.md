@@ -44,4 +44,4 @@ This article summarizes project-neutral reference use of NIST SP 800-38F. It doe
 
 ## Canonical sources
 
-- NIST SP 800-38F — Recommendation for Block Cipher Modes of Operation: Methods for Key Wrapping: https://csrc.nist.gov/publications/detail/sp/800-38f/final
+- NIST SP 800-38F — Recommendation for Block Cipher Modes of Operation: Methods for Key Wrapping: https://csrc.nist.gov/pubs/sp/800/38/f/final
