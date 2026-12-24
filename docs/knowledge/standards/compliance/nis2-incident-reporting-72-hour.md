@@ -305,10 +305,10 @@ financially-relevant incident.
 - `/compliance/security-incident-response-plan.md`
 - `/compliance/audit-log-mandatory.md`
 
-## Source URLs (verified 2026-08-17)
+## Source URLs (verified 2026-12-24)
 
 - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555
-- https://www.enisa.europa.eu/topics/incident-response/reporting
+- https://www.enisa.europa.eu/topics/state-of-cybersecurity-in-the-eu/cybersecurity-policies/nis-directive-2
 - https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554
-- https://www.enisa.europa.eu/publications/enisa-nis-investments-report
+- https://www.enisa.europa.eu/publications/nis-investments-2025
 - https://digital-strategy.ec.europa.eu/en/policies/nis2-directive

@@ -29,4 +29,4 @@ Verify the current implementing process and selection documents. This article is
 ## Official sources
 
 - [EUR-Lex: Regulation (EU) 2025/38](https://eur-lex.europa.eu/eli/reg/2025/38/oj/eng)
-- [ENISA: EU Cybersecurity Reserve](https://www.enisa.europa.eu/topics/cyber-crisis-management/eu-cybersecurity-reserve)
+- [ENISA: EU Cybersecurity Reserve](https://www.enisa.europa.eu/topics/eu-incident-response-and-cyber-crisis-management/eu-cybersecurity-reserve)

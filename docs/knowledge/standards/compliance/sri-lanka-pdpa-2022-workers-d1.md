@@ -380,7 +380,7 @@ WHERE status = 'PENDING'
 
 ## Sources
 
-- Personal Data Protection Act No. 9 of 2022 (Sri Lanka) — https://www.parliament.lk/uploads/documents/paperspresented/personal-data-protection-bill-e.pdf
-- Data Protection Authority of Sri Lanka (DPASL) — https://www.pdpa.gov.lk/
-- IAPP Sri Lanka country profile — https://iapp.org/resources/article/sri-lanka/
+- Personal Data Protection Act No. 9 of 2022 (Sri Lanka) — https://documents.gov.lk/api/content-file-proxy?file=/act-content/09-2022_E_1784552872.pdf
+- Data Protection Authority of Sri Lanka (DPASL) — https://www.dpa.gov.lk/
+- Data Protection Authority of Sri Lanka — Guidelines — https://www.dpa.gov.lk/guidelines
 - Ministry of Technology, Sri Lanka — commencement gazettes 2023–2024

@@ -367,4 +367,4 @@ wrangler d1 execute DB --command \
 
 - Colorado Privacy Act (Colo. Rev. Stat. §§ 6-1-1301 et seq.): https://leg.colorado.gov/sites/default/files/2021a_190_signed.pdf
 - Colorado AG Privacy Rules and UOM List: https://coag.gov/resources/data-privacy/
-- IAPP Colorado Privacy Act Overview: https://iapp.org/resources/article/colorado-privacy-act/
+- Colorado AG — Colorado Privacy Act: https://coag.gov/resources/colorado-privacy-act/

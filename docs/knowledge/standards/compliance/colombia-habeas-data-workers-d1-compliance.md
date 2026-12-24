@@ -276,8 +276,8 @@ export async function notifySIC(
 ## Sources
 
 - Ley Estatutaria 1581 de 2012: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981
-- Decreto 1377 de 2013: https://www.sic.gov.co/recursos_user/documentos/normatividad/Decretos/2013/Decreto_1377_2013.pdf
-- SIC Circular 002 de 2015 (breach notification): https://www.sic.gov.co/circular-002-2015
+- Decreto 1377 de 2013: https://sedeelectronica.sic.gov.co/transparencia/normativa/decreto-1377
+- SIC Circular 002 de 2015 (breach notification): https://sedeelectronica.sic.gov.co/transparencia/normativa/circular-02-11
 - SIC Registro Nacional de Bases de Datos: https://rnbd.sic.gov.co/
 - Cloudflare D1 documentation: https://developers.cloudflare.com/d1/
 - Cloudflare Queues documentation: https://developers.cloudflare.com/queues/

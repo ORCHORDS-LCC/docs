@@ -333,8 +333,8 @@ wrangler d1 execute DB --command \
 
 ## Sources
 
-- Montana Consumer Data Privacy Act (SB 384, Mont. Code Ann. §§ 30-14-3401 – 30-14-3412): https://leg.mt.gov/bills/2023/billpdf/SB0384.pdf
-- Montana AG Privacy Resources: https://dojmt.gov/consumer/
-- IAPP MCDPA Overview: https://iapp.org/resources/article/montana-consumer-data-privacy-act/
+- Montana Consumer Data Privacy Act (SB 384, Mont. Code Ann. §§ 30-14-2801 – 30-14-2820): https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html
+- Montana AG Consumer Data Privacy: https://dojmt.gov/office-of-consumer-protection/montana-consumer-data-privacy/
+- IAPP — Montana, Tennessee comprehensive privacy bills clear legislatures: https://iapp.org/news/a/two-for-one-special-montana-tennessee-comprehensive-privacy-bills-clear-legislatures
 - W3C Global Privacy Control spec: https://www.w3.org/TR/gpc/
 - Cloudflare Workers D1 docs: https://developers.cloudflare.com/d1/

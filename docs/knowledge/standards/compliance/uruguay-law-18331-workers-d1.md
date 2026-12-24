@@ -369,7 +369,6 @@ WHERE status = 'PENDING' AND notify_by < datetime('now');
 ## Sources
 
 - Ley N° 18.331 de Protección de Datos Personales y Acción de Habeas Data (2008) — https://www.impo.com.uy/bases/leyes/18331-2008
-- Decreto Reglamentario 414/009 — https://www.urcdp.gub.uy
+- Decreto Reglamentario 414/009 — https://www.impo.com.uy/bases/decretos/414-2009
 - URCDP (Unidad Reguladora y de Control de Datos Personales) — https://www.gub.uy/unidad-reguladora-control-datos-personales/
 - European Commission Uruguay adequacy decision (2012) — https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en
-- IAPP Uruguay country profile — https://iapp.org/resources/article/uruguay/

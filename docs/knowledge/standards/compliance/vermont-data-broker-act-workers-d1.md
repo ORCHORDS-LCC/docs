@@ -301,5 +301,5 @@ wrangler d1 execute DB --command \
 
 - Vermont Act 171 (2018): https://legislature.vermont.gov/Documents/2018/Docs/ACTS/ACT171/ACT171%20As%20Enacted.pdf
 - 9 V.S.A. § 2430: https://legislature.vermont.gov/statutes/section/09/062/02430
-- Vermont AG Data Broker Registry: https://ago.vermont.gov/data-brokers
-- Vermont AG enforcement actions: https://ago.vermont.gov/press-releases
+- Vermont AG Data Broker Registry: https://ago.vermont.gov/privacy-data-security/data-brokers
+- Vermont AG press releases: https://ago.vermont.gov/blog/category/press-releases

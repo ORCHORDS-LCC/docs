@@ -393,8 +393,7 @@ WHERE u.country = 'UG' AND c.user_id IS NULL;
 
 ## Sources
 
-- Data Protection and Privacy Act 2019 (Uganda) — Act No. 9 of 2019 — https://www.ulii.org/ug/legislation/act/2019/9/
+- Data Protection and Privacy Act 2019 (Uganda) — Act No. 9 of 2019 — https://pdpo.go.ug/knowledge-center/data-protection-and-privacy-act-no-9-of-2019-db58738c-7e69-4e16-88d1-a7e6d6f1f5ff
 - Data Protection and Privacy Regulations 2021 — Statutory Instrument No. 2 of 2021
 - NITA-Uganda / Personal Data Protection Office — https://www.nita.go.ug/
-- IAPP Uganda country profile — https://iapp.org/resources/article/uganda/
 - African Union Convention on Cyber Security and Personal Data Protection (Malabo Convention) context

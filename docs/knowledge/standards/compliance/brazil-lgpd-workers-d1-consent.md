@@ -308,5 +308,5 @@ wrangler d1 execute lgpd-db \
 ## Sources
 
 - Lei Geral de Proteção de Dados (Law 13.709/2018) — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
-- ANPD Resolution CD/ANPD/No. 2/2022 (breach notification) — https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/resolucao-cd-anpd-no-2-2022.pdf
+- ANPD Resolution CD/ANPD/No. 2/2022 (breach notification) — https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022
 - Cloudflare D1 documentation — https://developers.cloudflare.com/d1/

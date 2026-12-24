@@ -395,4 +395,4 @@ curl -X POST https://vendor-risk.example.workers.dev/vendors/vendor_stripe/healt
 - https://developers.cloudflare.com/d1/
 - https://developers.cloudflare.com/workers/configuration/cron-triggers/
 - https://csf.tools/reference/nist-cybersecurity-framework/id-sc/ (NIST CSF Supply Chain)
-- https://www.aicpa.org/resources/article/soc-2-report (SOC 2 guidance)
+- https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2 (SOC 2 guidance)

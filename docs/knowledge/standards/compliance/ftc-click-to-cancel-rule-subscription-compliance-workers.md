@@ -241,6 +241,6 @@ test('cancel completes in single POST', async () => {
 ## Sources
 
 - 16 CFR Part 425 — FTC Negative Option Rule (Final Rule 2024): https://www.ecfr.gov/current/title-16/part-425
-- FTC "Click to Cancel" Press Release (October 2024): https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-announces-final-click-to-cancel-rule
+- FTC "Click to Cancel" Press Release (October 2024): https://www.ftc.gov/news-events/news/press-releases/2024/10/federal-trade-commission-announces-final-click-cancel-rule-making-it-easier-consumers-end-recurring
 - Cloudflare D1 Documentation: https://developers.cloudflare.com/d1/
 - Cloudflare Queues Documentation: https://developers.cloudflare.com/queues/

@@ -190,7 +190,7 @@ curl -H 'X-Simulated-CF-Country: CN' https://your-worker.workers.dev/api/test
 
 ## Sources
 
-- PIPL Full Text (English) — https://www.cac.gov.cn/2021-08/20/c_1631049984640464.htm
-- CAC Cross-Border Transfer Regulations 2023 — https://www.cac.gov.cn/2023-02/24/c_1679601798021831.htm
-- CAC Standard Contract Template — https://www.cac.gov.cn/2023-02/24/c_1679601798021831.htm
+- PIPL Full Text (Chinese) — https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm
+- CAC Cross-Border Data Transfer Security Assessment Measures (2022) — https://www.cac.gov.cn/2022-07/07/c_1658811536396503.htm
+- CAC Standard Contract Measures for Cross-Border Data Transfer (2023) — https://www.cac.gov.cn/2023-02/24/c_1678884830036813.htm
 - Cloudflare Workers cf.country docs — https://developers.cloudflare.com/workers/runtime-apis/request/#incomingrequestcfproperties

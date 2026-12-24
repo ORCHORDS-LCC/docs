@@ -236,9 +236,9 @@ automatically.
 - `/compliance/soc2-type1-vs-type2-certification-path.md`
 - `/compliance/iso-27001-isms-scope-definition.md`
 
-## Source URLs (verified 2026-08-17)
+## Source URLs (verified 2026-12-24)
 
-- https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria
+- https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022
 - https://us.aicpa.org/content/dam/aicpa/interestareas/frc/assuranceadvisoryservices/downloadabledocuments/trust-services-criteria.pdf
 - https://vanta.com/products/soc-2
 - https://drata.com/compliance/soc-2

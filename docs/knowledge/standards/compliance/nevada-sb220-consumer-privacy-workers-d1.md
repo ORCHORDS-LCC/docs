@@ -260,4 +260,4 @@ wrangler d1 execute DB --command \
 - Nevada SB 220 (2019): https://www.leg.state.nv.us/Session/80th2019/Bills/SB/SB220_EN.pdf
 - Nevada SB 260 (2021): https://www.leg.state.nv.us/Session/81st2021/Bills/SB/SB260_EN.pdf
 - NRS Chapter 603A: https://www.leg.state.nv.us/NRS/NRS-603A.html
-- Nevada AG guidance: https://ag.nv.gov/Privacy/Privacy_Home/
+- Nevada AG — Senate Bill 220: https://www.ag.nv.gov/ag-topics/senate-bill-220/

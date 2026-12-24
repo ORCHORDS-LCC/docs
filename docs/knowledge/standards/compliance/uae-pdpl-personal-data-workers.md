@@ -459,7 +459,6 @@ wrangler d1 execute DB --command \
 ## Sources
 
 - UAE Federal Decree-Law No. 45 of 2021 on Personal Data Protection: https://uaecabinet.ae/en/details/news/uae-cabinet-approves-federal-decree-law-on-personal-data-protection
-- Cabinet Decision No. 33 of 2024 (Implementing Regulations): https://www.uaedataoffice.ae/en/legislation
-- UAE Data Office (UAEDO) official site: https://www.uaedataoffice.ae/
-- IAPP UAE PDPL Overview: https://iapp.org/resources/article/uae-pdpl/
+- Federal Decree-Law No. 45 of 2021 (official legislation portal): https://uaelegislation.gov.ae/en/legislations/1972
+- UAE Government — Data protection laws: https://u.ae/about-the-uae/digital-uae/data/data-protection-laws
 - Cloudflare Workers D1 docs: https://developers.cloudflare.com/d1/

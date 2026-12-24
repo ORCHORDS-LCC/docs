@@ -134,6 +134,5 @@ Every 180 days, the project must:
 ## Sources
 
 - COBIT 2019 Framework (Governance and Management Objectives): `https://www.isaca.org/resources/cobit`
-- COBIT 2019 Design Guide: `https://www.isaca.org/bookstore/cobit-2019-design-guide/wdbp4dg1`
-- COBIT 2019 Implementation Guide: `https://www.isaca.org/bookstore/cobit-2019-implementation-guide/wdbp4ig1`
+- COBIT 2019 Design Guide: `https://www.isaca.org/store2/product/CB19DGDP-C`
 - COBIT 2019 Risk Governance Framework (supplement): `https://www.isaca.org/`

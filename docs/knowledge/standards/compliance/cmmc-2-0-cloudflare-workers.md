@@ -285,7 +285,7 @@ export default {
 - `/documentation/docs/policies/compliance/security-incident-response-plan.md`
 
 ## Sources
-- 32 CFR Part 170 — CMMC 2.0 Final Rule: https://www.federalregister.gov/documents/2024/10/15/2024-23960
+- 32 CFR Part 170 — CMMC 2.0 Final Rule: https://www.federalregister.gov/documents/2024/10/15/2024-22905/cybersecurity-maturity-model-certification-cmmc-program
 - NIST SP 800-171 Rev 2: https://csrc.nist.gov/pubs/sp/800/171/r2/upd1/final
 - DoD CUI Registry: https://www.archives.gov/cui
 - DC3 Cyber Crime Center DIBNet Portal: https://dibnet.dod.mil/

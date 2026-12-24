@@ -288,8 +288,8 @@ WHERE tl.completed_at IS NULL
 
 ## Sources
 - https://legislation.nysenate.gov/pdf/bills/2019/S5575B (SHIELD Act text)
-- https://ag.ny.gov/data-security (NY AG Data Security)
-- https://ag.ny.gov/sites/default/files/shield_act_guidance.pdf
-- https://iapp.org/news/a/new-york-shield-act-what-you-need-to-know/
+- https://ag.ny.gov/resources/organizations/data-breach-reporting/shield-act (NY AG SHIELD Act)
+- https://ag.ny.gov/shield-law-guidance
+- https://iapp.org/news/a/the-evolution-of-reasonable-security-derived-from-ftc-orders-and-state-legal-developments
 - https://developers.cloudflare.com/d1/
 - https://developers.cloudflare.com/workers/

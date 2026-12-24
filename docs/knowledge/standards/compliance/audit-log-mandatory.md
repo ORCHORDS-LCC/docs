@@ -116,4 +116,4 @@ Mandatory audit log events for a consumer platform:
 - `soft-delete-pattern.md` (the `user.erased` event source)
 - `patterns/per-tenant-durable-object.md` (the writer)
 - GDPR Article 30: https://gdpr-info.eu/art-30-gdpr/
-- SOC 2 CC7.2: https://www.aicpa.org/soc2
+- AICPA Trust Services Criteria (CC7.2): https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022
