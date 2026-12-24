@@ -132,7 +132,7 @@ A CSF Profile is the alignment of Categories and Subcategories with the organiza
 | Network | `ISO_IEC_27033_2022_NETWORK_GOVERNANCE.md` |
 | Incident | `ISO_IEC_27035_2016_INCIDENT_GOVERNANCE.md` |
 | Identity | `NIST_SP_800_63_3_DIGITAL_IDENTITY_GOVERNANCE.md` |
-| Supply chain | `NIST_CSWP_23_2024_SSB_GOVERNANCE.md` |
+| Supply chain | `NIST_SP_800_218_SSDF_GOVERNANCE.md` |
 
 ## Self-attestation cycle
 

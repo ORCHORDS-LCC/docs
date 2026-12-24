@@ -6,7 +6,7 @@ Connect the **AJAX Security** security topic to accountable business risk decisi
 
 ## Source
 
-- Official OWASP guidance: https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/AJAX_Security_Cheat_Sheet.md
+- Official OWASP guidance: https://cheatsheetseries.owasp.org/cheatsheets/AJAX_Security_Cheat_Sheet.html
 - Source location reviewed: 2026-09-23
 
 ## Decision questions

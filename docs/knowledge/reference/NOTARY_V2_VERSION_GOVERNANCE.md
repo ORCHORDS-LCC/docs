@@ -54,4 +54,4 @@ Policy:
 - Mixing Notary v2 with cosign is supported; the verification policy SHOULD declare which artifacts require which signer (image signatures by cosign, SBOMs and provenance by Notary v2).
 - Avoid the original Docker Content Trust (DCT) tooling path; it shares no trust store, key material, or policy format with Notary v2.
 
-References: `https://github.com/notaryproject/notaryproject`, `https://github.com/notaryproject/specification`, `https://github.com/notaryproject/notation`, `https://github.com/notaryproject/notation-action`, `https://github.com/deislabs/ratify`, `https://slsa.dev/`.
+References: `https://github.com/notaryproject/notaryproject`, `https://github.com/notaryproject/specifications`, `https://github.com/notaryproject/notation`, `https://github.com/notaryproject/notation-action`, `https://github.com/deislabs/ratify`, `https://slsa.dev/`.

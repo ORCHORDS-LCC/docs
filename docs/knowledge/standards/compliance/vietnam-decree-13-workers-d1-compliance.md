@@ -302,5 +302,5 @@ export async function notifyA05(
 - Decree 13/2023/ND-CP (Vietnamese): https://vanban.chinhphu.vn/?pageid=27160&docid=205919
 - English translation overview (DFDL): https://www.dfdl.com/resources/legal-and-tax-updates/vietnam-personal-data-protection-decree-13
 - MPS Department A05: https://www.mps.gov.vn/
-- Cloudflare D1 Jurisdictions: https://developers.cloudflare.com/d1/reference/data-location/
+- Cloudflare D1 Jurisdictions: https://developers.cloudflare.com/d1/configuration/data-location/
 - Cloudflare Queues: https://developers.cloudflare.com/queues/

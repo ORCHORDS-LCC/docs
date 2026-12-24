@@ -2,7 +2,7 @@
 
 ## Source
 
-Official upstream guidance: https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
+Official upstream guidance: https://github.com/OWASP/CheatSheetSeries/blob/bdc4e60c21db/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
 
 ## Review metadata
 

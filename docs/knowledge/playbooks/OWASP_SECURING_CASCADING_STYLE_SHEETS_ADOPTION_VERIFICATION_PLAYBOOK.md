@@ -6,7 +6,7 @@ Use the current OWASP **Securing Cascading Style Sheets** guidance to perform a 
 
 ## Authoritative source
 
-- https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
+- https://github.com/OWASP/CheatSheetSeries/blob/bdc4e60c21db/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
 - Source location reviewed: 2026-09-23
 
 ## Preconditions

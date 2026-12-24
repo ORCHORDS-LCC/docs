@@ -18,7 +18,7 @@ A named security topic can be missed when teams assume a framework, platform, li
 
 ## Source
 
-Official OWASP Cheat Sheet Series guidance: https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/AJAX_Security_Cheat_Sheet.md
+Official OWASP Cheat Sheet Series guidance: https://cheatsheetseries.owasp.org/cheatsheets/AJAX_Security_Cheat_Sheet.html
 
 ## Boundary
 

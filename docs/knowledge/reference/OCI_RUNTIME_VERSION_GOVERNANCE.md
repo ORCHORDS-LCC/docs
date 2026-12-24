@@ -103,7 +103,7 @@ Policy:
 
 ## SBOM
 
-Per `NIST_CSWP_23_2024_SSB_GOVERNANCE.md`:
+SBOM baseline (aligned with NIST SP 800-218 / SSDF):
 
 - SPDX or CycloneDX format.
 - Generated at build time.

@@ -354,4 +354,4 @@ SELECT outcome, COUNT(*) FROM sync_results GROUP BY outcome;
 - Hybrid Logical Clocks paper: Kulkarni et al., 2014 https://cse.buffalo.edu/tech-reports/2014-04.pdf
 - Electric SQL CRDT implementation: https://electric-sql.com/docs/api/clients/typescript
 - SQLite CRDT patterns: https://vlcn.io/docs/cr-sqlite/
-- Cloudflare D1 Durable Object consistency: https://developers.cloudflare.com/d1/reference/data-location/
+- Cloudflare D1 Durable Object consistency: https://developers.cloudflare.com/d1/configuration/data-location/

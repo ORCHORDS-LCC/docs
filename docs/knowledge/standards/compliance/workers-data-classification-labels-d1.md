@@ -379,5 +379,5 @@ curl -X POST https://classify.example.workers.dev/access-check \
 ## Sources
 
 - https://developers.cloudflare.com/d1/
-- https://csrc.nist.gov/publications/detail/sp/800-60/vol-1/final
+- https://csrc.nist.gov/pubs/sp/800/60/v1/final
 - https://www.iso.org/standard/54534.html (ISO 27001 Annex A.8.2)

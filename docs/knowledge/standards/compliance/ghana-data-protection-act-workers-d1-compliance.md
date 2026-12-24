@@ -490,4 +490,4 @@ wrangler d1 execute YOUR_DB --command \
 - Data Protection Commission Ghana: [dpc.gov.gh](https://www.dpc.gov.gh)
 - DPC Data Controller Registration Guidelines (2020)
 - Ghana DPC Guidance on Cross-Border Data Transfers
-- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/reference/data-location/)
+- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/configuration/data-location/)

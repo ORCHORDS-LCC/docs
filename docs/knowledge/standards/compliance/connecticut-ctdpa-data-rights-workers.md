@@ -303,5 +303,5 @@ wrangler d1 execute DB --command \
 - Connecticut Data Privacy Act (Conn. Gen. Stat. §§ 42-515 – 42-525): https://www.cga.ct.gov/2022/ACT/PA/PDF/2022PA-00015-R00SB-00006-PA.PDF
 - Connecticut AG Privacy Guidance: https://portal.ct.gov/AG/Sections/Privacy/The-Privacy-Act
 - IAPP CTDPA Overview: https://iapp.org/resources/article/connecticut-data-privacy-act/
-- W3C Global Privacy Control spec: https://globalprivacycontrol.github.io/gpc-spec/
+- W3C Global Privacy Control spec: https://www.w3.org/TR/gpc/
 - Cloudflare Workers D1 docs: https://developers.cloudflare.com/d1/

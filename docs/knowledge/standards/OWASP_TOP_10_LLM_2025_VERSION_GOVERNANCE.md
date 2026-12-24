@@ -48,4 +48,4 @@ This article summarizes project-neutral standards use of the OWASP Top 10 for LL
 ## Canonical sources
 
 - OWASP Top 10 for LLM Applications (2025): https://owasp.org/www-project-top-10-for-large-language-model-applications/
-- OWASP LLM AI Security & Governance Checklist: https://owasp.org/llm-security-governance-checklist/
+- OWASP LLM AI Security & Governance Checklist: https://genai.owasp.org/resource/llm-applications-cybersecurity-and-governance-checklist-english/

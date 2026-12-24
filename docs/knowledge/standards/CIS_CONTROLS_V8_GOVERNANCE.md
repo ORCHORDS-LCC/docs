@@ -101,7 +101,7 @@ The project tracks the following high-impact Safeguards (per CIS CSC v8):
 | PCI-DSS | per PCI-DSS mapping |
 | HIPAA | per HIPAA mapping |
 
-References: `https://www.cisecurity.org/controls/v8/mappings`.
+References: `https://www.cisecurity.org/controls/cis-controls-navigator/v8`.
 
 ## Mandatory pre-flight (before adopting a new defensive control)
 
@@ -131,5 +131,5 @@ Every 180 days:
 
 - CIS Critical Security Controls v8: `https://www.cisecurity.org/controls/v8`
 - CIS Benchmarks: `https://www.cisecurity.org/cis-benchmarks`
-- CIS Community Defense Model: `https://www.cisecurity.org/insights/blog/cdm`
-- CIS Implementation Groups: `https://www.cisecurity.org/controls/v8/implementation-groups`
+- CIS Community Defense Model: `https://www.cisecurity.org/insights/white-papers/cis-community-defense-model-3-0`
+- CIS Implementation Groups: `https://www.cisecurity.org/controls/implementation-groups`

@@ -51,7 +51,7 @@ async function handleRequest(request: Request, env: Env): Promise<Response> {
 ```
 
 **Source:** Global Privacy Control spec:
-https://globalprivacycontrol.github.io/gpc-spec/
+https://www.w3.org/TR/gpc/
 
 ### 2. "Do Not Sell or Share" link in footer
 
@@ -127,4 +127,4 @@ approaching.
 - `gdpr-article-17-erasure.md` (companion for EU users)
 - `compliance/region-matrix.md` (where CCPA applies)
 - CCPA: https://oag.ca.gov/privacy/ccpa
-- GPC spec: https://globalprivacycontrol.github.io/gpc-spec/
+- GPC spec: https://www.w3.org/TR/gpc/

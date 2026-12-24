@@ -110,7 +110,7 @@ SLSA-verification tools: `slsa-verifier`, `cosign verify-attestation`, `gitsign`
 | Domain | Card |
 |---|---|
 | SSDF | `NIST_SP_800_218_SSDF_GOVERNANCE.md` |
-| SBOM | `NIST_CSWP_23_2024_SSB_GOVERNANCE.md` |
+| SBOM | `NIST_SP_800_218_SSDF_GOVERNANCE.md` |
 | Container image | `OCI_RUNTIME_VERSION_GOVERNANCE.md` |
 | Vulnerability disclosure | `ISO_IEC_30111_2019_VDP_GOVERNANCE.md` |
 

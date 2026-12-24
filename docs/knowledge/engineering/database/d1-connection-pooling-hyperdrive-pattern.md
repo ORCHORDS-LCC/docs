@@ -336,5 +336,5 @@ npx autocannon -c 50 -d 5 https://api.example project.internal/articles
 
 - https://developers.cloudflare.com/hyperdrive/
 - https://developers.cloudflare.com/hyperdrive/configuration/pool-size/
-- https://developers.cloudflare.com/d1/reference/data-location/
+- https://developers.cloudflare.com/d1/configuration/data-location/
 - https://github.com/porsager/postgres

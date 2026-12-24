@@ -256,7 +256,7 @@ curl "http://localhost:8787/__scheduled?cron=0+0+*+*+*"
 
 ## Sources
 
-- https://developers.cloudflare.com/r2/buckets/object-lock/
+- https://developers.cloudflare.com/r2/buckets/bucket-locks/
 - https://developers.cloudflare.com/r2/api/workers/workers-api-reference/
 - https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
 - https://www.nist.gov/publications/guide-computer-security-log-management

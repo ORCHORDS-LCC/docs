@@ -220,5 +220,5 @@ echo -n "$TOKEN" | base64 --decode | wc -c
 ## Sources
 
 - https://owasp.org/www-project-application-security-verification-standard/
-- https://github.com/OWASP/ASVS/releases/tag/v4.0.3
+- https://github.com/OWASP/ASVS/releases/tag/v4.0.3_release
 - https://developers.cloudflare.com/workers/runtime-apis/web-crypto/

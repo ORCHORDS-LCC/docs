@@ -82,7 +82,7 @@ Per SP 800-204A:
 - CI pipeline with security gates.
 - CD pipeline with progressive delivery.
 - Continuous monitoring.
-- SBOM per `NIST_CSWP_23_2024_SSB_GOVERNANCE.md`.
+- SBOM per `NIST_SP_800_218_SSDF_GOVERNANCE.md`.
 
 ## Mandatory pre-flight (before adopting a new microservices-based reference architecture)
 
@@ -102,7 +102,7 @@ Per SP 800-204A:
 | Service mesh | `SERVICE_MESH_MTLS_ROLLOUT_PLAYBOOK.md` |
 | AI security | `ISO_IEC_27402_2024_AI_SECURITY_GOVERNANCE.md` |
 | Zero Trust | `NIST_SP_800_207_ZERO_TRUST_GOVERNANCE.md` |
-| Supply chain | `NIST_CSWP_23_2024_SSB_GOVERNANCE.md` |
+| Supply chain | `NIST_SP_800_218_SSDF_GOVERNANCE.md` |
 
 ## Self-attestation cycle
 
@@ -118,5 +118,5 @@ Every 180 days:
 - NIST SP 800-204A: `https://csrc.nist.gov/publications/detail/sp/800-204a/final`
 - NIST SP 800-204B: `https://csrc.nist.gov/publications/detail/sp/800-204b/final`
 - NIST SP 800-204C: `https://csrc.nist.gov/publications/detail/sp/800-204c/final`
-- NIST SP 800-204D: `https://csrc.nist.gov/publications/detail/sp/800-204d/final`
+- NIST SP 800-204D: `https://csrc.nist.gov/pubs/sp/800/204/d/final`
 - NIST SP 800-204 (parent landing page): `https://csrc.nist.gov/publications/sp800`
