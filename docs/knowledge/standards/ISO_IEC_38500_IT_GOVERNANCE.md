@@ -75,4 +75,4 @@ Every 180 days:
 ## Sources
 
 - ISO/IEC 38500:2015: `https://www.iso.org/standard/62816.html`
-- ISO/IEC TR 38502:2017: `https://www.iso.org/standard/69033.html`
+- ISO/IEC TR 38502:2017: `https://www.iso.org/standard/74358.html`

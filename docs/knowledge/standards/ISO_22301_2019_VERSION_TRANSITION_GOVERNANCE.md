@@ -120,7 +120,7 @@ ISO 22301:2019 does not by itself guarantee business continuity. The BCMS depend
 ## Canonical sources
 
 - ISO — ISO 22301:2019, *Security and resilience — Business continuity management systems — Requirements*: https://www.iso.org/standard/75106.html
-- ISO/TC 292 — Security and resilience: https://www.iso.org/committee/545961.html
+- ISO/TC 292 — Security and resilience: https://www.iso.org/committee/5259148.html
 
 ## Scope note
 

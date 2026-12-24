@@ -104,7 +104,7 @@ ISO 14001:2015 does not prescribe specific environmental performance metrics or 
 ## Canonical sources
 
 - ISO — ISO 14001:2015, *Environmental management systems — Requirements with guidance for use*: https://www.iso.org/standard/60857.html
-- ISO/TC 207/SC 1 — Environmental management systems: https://www.iso.org/committee/54854.html
+- ISO/TC 207/SC 1 — Environmental management systems: https://www.iso.org/committee/54818.html
 
 ## Scope note
 

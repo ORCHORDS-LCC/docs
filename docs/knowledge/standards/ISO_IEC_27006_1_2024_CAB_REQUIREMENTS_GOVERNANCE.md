@@ -53,6 +53,6 @@ This article summarizes project-neutral standards use of ISO/IEC 27006-1:2024. I
 
 ## Canonical sources
 
-- ISO/IEC 27006-1:2024 — Requirements for bodies providing audit and certification of information security management systems — Part 1: General: https://www.iso.org/standard/290195.html
+- ISO/IEC 27006-1:2024 — Requirements for bodies providing audit and certification of information security management systems — Part 1: General: https://www.iso.org/standard/82908.html
 - ISO/IEC 27001:2022 — Information security, cybersecurity and privacy protection — Information security management systems — Requirements: https://www.iso.org/standard/27001
 - ISO/IEC 17065 — Conformity assessment — Requirements for bodies certifying products, processes and services: https://www.iso.org/standard/46568.html

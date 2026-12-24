@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: ISO/IEC 29147:2018 (vulnerability disclosure), ISO/IEC 30111:2019 (vulnerability handling), ISO/IEC 29147:2018/AMD 1:2024; https://www.iso.org/standard/72311.html, https://www.iso.org/standard/69725.html
+source: ISO/IEC 29147:2018 (vulnerability disclosure), ISO/IEC 30111:2019 (vulnerability handling); https://www.iso.org/standard/72311.html, https://www.iso.org/standard/69725.html
 ---
 
 # ISO/IEC 29147:2018 / ISO/IEC 30111:2019 Vulnerability Disclosure and Handling Governance
@@ -113,7 +113,6 @@ Every 180 days:
 
 - ISO/IEC 29147:2018: `https://www.iso.org/standard/72311.html`
 - ISO/IEC 30111:2019: `https://www.iso.org/standard/69725.html`
-- ISO/IEC 29147:2018/AMD 1:2024 — vulnerability disclosure for ICT products: `https://www.iso.org/standard/87285.html`
 - CVSS 4.0 specification: `https://www.first.org/cvss/v4.0/specification-document`
 - GHSA workflow documentation: `https://docs.github.com/en/code-security/security-advisories`
 - disclose.io Core Terms: `https://disclose.io/`

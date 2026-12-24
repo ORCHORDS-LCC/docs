@@ -92,4 +92,4 @@ Every 180 days:
 - NIST SP 800-61 Rev. 3 (final): `https://csrc.nist.gov/pubs/sp/800/61/r3/final`
 - NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/pubs/sp/800/61/r2/final`
 - NIST CSF 2.0: `https://www.nist.gov/cyberframework`
-- CISA IR: `https://www.cisa.gov/news-events/directives/incident-response`
+- CISA IR: `https://www.cisa.gov/topics/cyber-threats-and-response/incident-response`
