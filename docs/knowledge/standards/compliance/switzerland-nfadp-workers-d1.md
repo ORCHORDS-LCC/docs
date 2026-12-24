@@ -287,6 +287,6 @@ wrangler d1 execute <DB_NAME> \
 
 ## Sources
 - nFADP (SR 235.1): https://www.fedlex.admin.ch/eli/cc/2022/491/en
-- FDPIC guidance: https://www.edoeb.admin.ch/edoeb/en/path/to/project
-- Swiss Federal Council adequacy list: https://www.edoeb.admin.ch/edoeb/en/path/to/project
+- FDPIC guidance: https://www.edoeb.admin.ch/en/data-protection
+- Swiss adequacy: https://www.edoeb.admin.ch/en/adequacy
 - Cloudflare D1 docs: https://developers.cloudflare.com/d1/
