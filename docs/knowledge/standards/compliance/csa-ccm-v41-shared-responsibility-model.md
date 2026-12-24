@@ -41,7 +41,7 @@ The CSA CCM page at https://cloudsecurityalliance.org/research/cloud-controls-ma
 ## Gotchas
 - The CCM v4.1 combines the CCM and CAIQ in one download — this is a significant change from v3.x.
 - A CCM license is required for commercial use, customization, or consulting projects. Internal use does not require a license.
-- The CCM artifact page (https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix) returned 404 — the controls are available through the main CCM page and CSA membership.
+- The CCM artifact page (https://cloudsecurityalliance.org/research/cloud-controls-matrix) returned 404 — the controls are available through the main CCM page and CSA membership.
 
 ## Related
 - `compliance/csa-ccm-v41-overview.md`

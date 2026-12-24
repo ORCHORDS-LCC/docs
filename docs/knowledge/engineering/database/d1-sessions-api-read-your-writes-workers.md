@@ -318,5 +318,5 @@ async function testReadYourWrites(env: Env): Promise<void> {
 ## Sources
 
 - Cloudflare D1 Sessions API documentation: https://developers.cloudflare.com/d1/worker-api/d1-database/#withsession
-- Cloudflare D1 consistency model: https://developers.cloudflare.com/d1/reference/data-location/
+- Cloudflare D1 consistency model: https://developers.cloudflare.com/d1/configuration/data-location/
 - SQLite WAL and replication semantics: https://sqlite.org/wal.html

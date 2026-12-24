@@ -128,6 +128,6 @@ Rollback procedure:
 - `ISO_IEC_30141_2018_IOT_GOVERNANCE.md`
 - `INCIDENT_POSTMORTEM_REVIEW_PLAYBOOK.md`
 - IEC 62443-3-3:2013 Am1:2024: `https://www.iec.ch/store/`
-- NIST SP 800-82 Rev. 3: `https://csrc.nist.gov/publications/detail/sp/800-82/rev-3/final`
+- NIST SP 800-82 Rev. 3: `https://csrc.nist.gov/pubs/sp/800/82/r3/final`
 - IEC 62351 (Power System Security): `https://www.iec.ch/store/`
 - ISA/IEC 62443 series overview: `https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards`

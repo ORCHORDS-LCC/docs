@@ -1,33 +1,33 @@
 ---
-title: NIST SP 800-61 Rev. 3 (Draft) Incident Response Recommendations Governance
+title: NIST SP 800-61 Rev. 3 Incident Response Recommendations Governance
 owner: Knowledge Engineering
 status: approved
 classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-61 Rev. 3 (Draft, April 2025) — Incident Response Recommendations and Considerations for Cybersecurity Risk Management; https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/draft
+source: NIST SP 800-61 Rev. 3 (Final, April 2025) — Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile; https://csrc.nist.gov/pubs/sp/800/61/r3/final
 ---
 
-# NIST SP 800-61 Rev. 3 (Draft) Incident Response Recommendations Governance
+# NIST SP 800-61 Rev. 3 Incident Response Recommendations Governance
 
 ## Scope
 
-This card governs how `orchords-docs` evaluates incident response (IR) against NIST SP 800-61 Rev. 3 (Draft). It is the reference input for any KB card that touches incident handling, IR plan structure, or incident coordination.
+This card governs how `orchords-docs` evaluates incident response (IR) against NIST SP 800-61 Rev. 3. It is the reference input for any KB card that touches incident handling, IR plan structure, or incident coordination.
 
 ## Why this card exists
 
-NIST SP 800-61 Rev. 3 (Draft, April 2025) supersedes Rev. 2 (2012) with a reframe toward CSF 2.0 alignment, governance, and continuous improvement. Without an explicit card, the KB cites the legacy Rev. 2 lifecycle (Preparation → Detection → Containment → Eradication → Recovery → Lessons Learned) that no longer matches the draft.
+NIST SP 800-61 Rev. 3 (final, April 2025) supersedes Rev. 2 (2012) with a reframe toward CSF 2.0 alignment, governance, and continuous improvement. Without an explicit card, the KB cites the legacy Rev. 2 lifecycle (Preparation → Detection → Containment → Eradication → Recovery → Lessons Learned) that no longer matches the current publication.
 
 ## Document set
 
-- **NIST SP 800-61 Rev. 3 (Draft)** (April 2025) — current draft.
+- **NIST SP 800-61 Rev. 3** (final, April 2025) — current edition.
 - **NIST SP 800-61 Rev. 2** (August 2012) — legacy cycle.
 - **NIST CSF 2.0** — RESPONSE function.
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/draft`.
+References: `https://csrc.nist.gov/pubs/sp/800/61/r3/final`.
 
-## Process (Rev. 3 draft)
+## Process (Rev. 3)
 
 Rev. 3 reframes IR around CSF 2.0:
 
@@ -89,7 +89,7 @@ Every 180 days:
 
 ## Sources
 
-- NIST SP 800-61 Rev. 3 Draft: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-3/draft`
+- NIST SP 800-61 Rev. 3 (final): `https://csrc.nist.gov/pubs/sp/800/61/r3/final`
 - NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final`
 - NIST CSF 2.0: `https://www.nist.gov/cyberframework`
 - CISA IR: `https://www.cisa.gov/news-events/directives/incident-response`

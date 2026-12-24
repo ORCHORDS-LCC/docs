@@ -728,7 +728,7 @@ NIST FIPS 205,NIST,published,SLH-DSA (Aug 2024)
 NIST SP 500-292,NIST,exists,NIST Cloud Computing Reference Architecture (2011)
 NIST SP 800,NIST,series_label,NIST SP 800 series label; no single document with this number
 NIST SP 800-100,NIST,exists,editions=
-NIST SP 800-100 Rev. 1,NIST,draft_not_published,Initial Public Draft only; final is SP 800-100 upd1
+NIST SP 800-100 Rev. 1,NIST,draft_not_published,"Initial Public Draft (21 October 2026), Information Security Handbook: A Guide for Executive Leadership; comments closed 2026-12-04; not final"
 NIST SP 800-107,NIST,exists,editions=r1
 NIST SP 800-107 Rev. 1,NIST,published,editions=r1
 NIST SP 800-108,NIST,exists,editions=r1

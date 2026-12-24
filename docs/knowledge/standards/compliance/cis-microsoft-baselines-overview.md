@@ -19,7 +19,7 @@ configuration guidelines for Microsoft products and services. The baselines are 
 to and referenced by multiple legal, regulatory, and policy frameworks.
 
 **Source:** CIS Security:
-`https://www.cisecurity.org/controls/ms`
+`https://www.cisecurity.org/benchmark/microsoft_windows_desktop`
 
 ## The "Microsoft baselines" concept
 CIS Microsoft baselines provide security configuration guidelines:
@@ -47,7 +47,7 @@ configuration settings for each product, organized by security domain.
 
 ## Verification
 - Source: CIS Security (fetched)
-- Microsoft baselines URL: `https://www.cisecurity.org/controls/ms`
+- Microsoft baselines URL: `https://www.cisecurity.org/benchmark/microsoft_windows_desktop`
 - The baselines are part of the CIS Controls ecosystem (VERIFIED)
 
 The full baselines text is available from CIS Security. This document is grounded in

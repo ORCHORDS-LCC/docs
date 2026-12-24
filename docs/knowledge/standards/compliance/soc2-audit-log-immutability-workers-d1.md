@@ -313,5 +313,5 @@ wrangler r2 object list AUDIT_BUCKET --prefix audit-logs/
 
 - AICPA Trust Services Criteria 2022: https://www.aicpa.org/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022
 - CC7.2 Monitoring of System Operations: AICPA TSC §CC7.2
-- R2 Object Lock (WORM): https://developers.cloudflare.com/r2/buckets/object-lock/
+- R2 Object Lock (WORM): https://developers.cloudflare.com/r2/buckets/bucket-locks/
 - Cloudflare D1 SQL support: https://developers.cloudflare.com/d1/sql-api/

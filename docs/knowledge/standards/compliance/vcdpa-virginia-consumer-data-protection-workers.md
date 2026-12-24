@@ -465,5 +465,5 @@ wrangler d1 execute DB --command \
 - Virginia Consumer Data Protection Act (Va. Code §§ 59.1-571 through 59.1-581): https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/
 - Virginia AG VCDPA FAQ: https://www.oag.state.va.us/consumer-protection/index.php/privacy
 - IAPP VCDPA Overview: https://iapp.org/resources/article/virginia-consumer-data-protection-act/
-- W3C Global Privacy Control specification: https://globalprivacycontrol.github.io/gpc-spec/
+- W3C Global Privacy Control specification: https://www.w3.org/TR/gpc/
 - Cloudflare Workers Documentation: https://developers.cloudflare.com/workers/

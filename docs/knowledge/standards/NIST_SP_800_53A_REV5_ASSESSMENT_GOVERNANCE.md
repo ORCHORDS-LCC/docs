@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: "NIST Special Publication 800-53A Rev. 5 (January 2025); https://csrc.nist.gov/pubs/sp/800/53/a/5/final"
+source: "NIST Special Publication 800-53A Rev. 5 (January 2025); https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
 ---
 
 # NIST SP 800-53A Rev. 5 Assessment Procedure Governance

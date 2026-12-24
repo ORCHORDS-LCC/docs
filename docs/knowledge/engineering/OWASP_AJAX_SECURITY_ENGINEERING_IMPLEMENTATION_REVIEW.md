@@ -6,7 +6,7 @@ Translate the current upstream **AJAX Security** guidance into a concrete engine
 
 ## Source
 
-- Official OWASP Cheat Sheet Series file: https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/AJAX_Security_Cheat_Sheet.md
+- Official OWASP Cheat Sheet Series file: https://cheatsheetseries.owasp.org/cheatsheets/AJAX_Security_Cheat_Sheet.html
 - Source location reviewed: 2026-09-23
 
 ## Engineering workflow

@@ -349,5 +349,5 @@ wrangler d1 execute DB --command \
 - Oregon Consumer Privacy Act (HB 2051, ORS §§ 646A.570 – 646A.590): https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2051/Enrolled
 - Oregon AG Privacy Resources: https://www.doj.state.or.us/consumer-protection/privacy/
 - IAPP Oregon OPA Overview: https://iapp.org/resources/article/oregon-consumer-privacy-act/
-- W3C Global Privacy Control spec: https://globalprivacycontrol.github.io/gpc-spec/
+- W3C Global Privacy Control spec: https://www.w3.org/TR/gpc/
 - Cloudflare Workers D1 docs: https://developers.cloudflare.com/d1/

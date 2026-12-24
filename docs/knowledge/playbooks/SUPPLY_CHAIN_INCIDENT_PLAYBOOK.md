@@ -10,7 +10,7 @@ Security incident commander, SRE on-call, security engineer, application owners,
 
 ## Pre-conditions
 
-1. The reference cards are current: `SLSA_VERSION_GOVERNANCE.md`, `NIST_SP_800_218_SSDF_GOVERNANCE.md`, `NIST_CSWP_23_2024_SSB_GOVERNANCE.md`.
+1. The reference cards are current: `SLSA_VERSION_GOVERNANCE.md` and `NIST_SP_800_218_SSDF_GOVERNANCE.md`.
 2. The project publishes SBOM (SPDX or CycloneDX).
 3. The project signs build provenance.
 4. The project maintains a vendor inventory.
@@ -116,7 +116,6 @@ Rollback decisions:
 
 - `SLSA_VERSION_GOVERNANCE.md`
 - `NIST_SP_800_218_SSDF_GOVERNANCE.md`
-- `NIST_CSWP_23_2024_SSB_GOVERNANCE.md`
 - `PRIVACY_INCIDENT_RESPONSE_PLAYBOOK.md`
 - `INCIDENT_POSTMORTEM_REVIEW_PLAYBOOK.md`
 - CISA Software Supply Chain: `https://www.cisa.gov/supply-chain`

@@ -20,7 +20,7 @@ catalogue, updating controls to address modern threats and evolving technology
 environments.
 
 **Source:** NIST news release:
-`https://www.nist.gov/news-events/news/2020/09/nist-releases-revision-5-sp-800-53-controls-security-and-privacy-information-systems`
+`https://www.nist.gov/news-events/news/2020/09/security-and-privacy-controls-information-systems-and-organizations-nist`
 
 ## The "revision significance" concept
 NIST SP 800-53 Rev. 5 represents a significant update to the security and privacy

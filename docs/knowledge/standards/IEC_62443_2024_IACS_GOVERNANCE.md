@@ -164,5 +164,5 @@ Every 180 days:
 
 - IEC 62443 series: `https://www.iec.ch/cybersecurity/`
 - IEC 62443-3-3:2013 Am1:2024: `https://www.iec.ch/store/`
-- NIST SP 800-82 (Industrial Control System Security): `https://csrc.nist.gov/publications/detail/sp/800-82/rev-3/final`
+- NIST SP 800-82 (Industrial Control System Security): `https://csrc.nist.gov/pubs/sp/800/82/r3/final`
 - NIS2 (EU Directive 2022/2555): `https://eur-lex.europa.eu/eli/dir/2022/2555/oj`

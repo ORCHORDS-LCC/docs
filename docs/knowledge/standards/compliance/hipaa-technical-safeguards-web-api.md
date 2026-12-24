@@ -238,6 +238,6 @@ Checklist:
 
 - https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C
 - https://www.hhs.gov/hipaa/for-professionals/security/guidance/technical-safeguards/index.html
-- https://developers.cloudflare.com/logpush/
+- https://developers.cloudflare.com/logs/logpush/
 - https://developers.cloudflare.com/cloudflare-one/applications/configure-apps/
 - https://www.cloudflare.com/cloudflare-customer-dpa/

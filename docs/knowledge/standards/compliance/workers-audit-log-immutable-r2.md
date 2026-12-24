@@ -316,7 +316,7 @@ wrangler r2 object delete compliance-audit-logs <key>
 
 ## Sources
 
-- Cloudflare R2 Object Lock: https://developers.cloudflare.com/r2/buckets/object-lock/
+- Cloudflare R2 Object Lock: https://developers.cloudflare.com/r2/buckets/bucket-locks/
 - Cloudflare Queues overview: https://developers.cloudflare.com/queues/
 - D1 — database: https://developers.cloudflare.com/d1/
 - Web Crypto API — SubtleCrypto.digest(): https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/digest

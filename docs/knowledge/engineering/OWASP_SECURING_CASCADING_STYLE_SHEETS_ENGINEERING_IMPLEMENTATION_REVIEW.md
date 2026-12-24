@@ -6,7 +6,7 @@ Translate the current upstream **Securing Cascading Style Sheets** guidance into
 
 ## Source
 
-- Official OWASP Cheat Sheet Series file: https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
+- Official OWASP Cheat Sheet Series file: https://github.com/OWASP/CheatSheetSeries/blob/bdc4e60c21db/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
 - Source location reviewed: 2026-09-23
 
 ## Engineering workflow

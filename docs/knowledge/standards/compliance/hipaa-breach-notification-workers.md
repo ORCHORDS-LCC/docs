@@ -285,5 +285,5 @@ wrangler queues consumer list NOTIFY_QUEUE
 
 - HIPAA Breach Notification Rule — 45 C.F.R. §§ 164.400–164.414 — https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html
 - HHS Breach Reporting Tool — https://ocrportal.hhs.gov/ocr/breach/wizard_reporting.jsf
-- Cloudflare BAA — https://developers.cloudflare.com/workers/platform/privacy/
+- Cloudflare BAA — https://www.cloudflare.com/trust-hub/compliance-resources/hipaa/
 - Cloudflare Queues — https://developers.cloudflare.com/queues/

@@ -6,7 +6,7 @@ Define how teams should govern use of the current OWASP **AJAX Security** guidan
 
 ## Authoritative source
 
-- https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/AJAX_Security_Cheat_Sheet.md
+- https://cheatsheetseries.owasp.org/cheatsheets/AJAX_Security_Cheat_Sheet.html
 - Source location reviewed: 2026-09-23
 
 ## Governance requirements

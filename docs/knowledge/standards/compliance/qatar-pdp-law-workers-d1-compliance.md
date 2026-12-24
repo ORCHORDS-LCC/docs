@@ -471,4 +471,4 @@ wrangler d1 execute YOUR_DB --command \
 - QFC Data Protection Regulations 2021: [qfcra.com](https://www.qfcra.com)
 - Qatar NCSA Cybersecurity Framework: [ncsa.gov.qa](https://www.ncsa.gov.qa)
 - Al Tamimi & Company Qatar PDPPL Analysis (2022)
-- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/reference/data-location/)
+- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/configuration/data-location/)

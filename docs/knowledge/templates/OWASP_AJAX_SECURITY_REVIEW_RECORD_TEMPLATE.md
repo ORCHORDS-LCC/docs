@@ -2,7 +2,7 @@
 
 ## Source
 
-Official upstream guidance: https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/AJAX_Security_Cheat_Sheet.md
+Official upstream guidance: https://cheatsheetseries.owasp.org/cheatsheets/AJAX_Security_Cheat_Sheet.html
 
 ## Review metadata
 

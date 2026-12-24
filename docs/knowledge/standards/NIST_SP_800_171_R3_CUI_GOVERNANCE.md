@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-171 Rev. 3 (May 2024); https://csrc.nist.gov/publications/detail/sp/800-171/rev-3/final"
+source: "NIST SP 800-171 Rev. 3 (May 2024); https://csrc.nist.gov/pubs/sp/800/171/r3/final"
 ---
 
 # NIST SP 800-171 Rev 3 CUI Governance

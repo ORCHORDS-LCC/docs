@@ -494,4 +494,4 @@ wrangler d1 execute YOUR_DB --command \
 - NBC Prakas on Technology Risk Management for Banking and Financial Institutions
 - ASEAN Data Management Framework and Model Contractual Clauses
 - Cambodia Digital Economy and Digital Society Policy Framework 2021-2035
-- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/reference/data-location/)
+- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/configuration/data-location/)

@@ -473,4 +473,4 @@ wrangler d1 execute YOUR_DB --command \
 - Personal Data Protection Authority (PDPA) Bahrain: [pdpa.gov.bh](https://www.pdpa.gov.bh)
 - PDPL Executive Regulations (2019)
 - Bahrain Data Protection — Al Tamimi & Company analysis (2019)
-- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/reference/data-location/)
+- Cloudflare D1 data location: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/configuration/data-location/)

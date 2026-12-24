@@ -392,4 +392,4 @@ wrangler d1 execute YOUR_DB --command \
 - Roskomnadzor operator notification guidance: [pd.rkn.gov.ru](https://pd.rkn.gov.ru)
 - RKN Cross-Border Transfer Guidance (2022 Order No. 179)
 - Russia Data Localisation — Article 18(5) 152-FZ
-- Cloudflare D1 available locations: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/reference/data-location/)
+- Cloudflare D1 available locations: [developers.cloudflare.com/d1](https://developers.cloudflare.com/d1/configuration/data-location/)

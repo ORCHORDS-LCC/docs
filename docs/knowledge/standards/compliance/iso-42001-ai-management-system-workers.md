@@ -277,4 +277,4 @@ export default {
 ## Sources
 - ISO/IEC 42001:2023 AI Management Systems: https://www.iso.org/standard/81230.html
 - ISO 42001 Annex SL integration guide: https://www.iso.org/
-- NIST AI Risk Management Framework (AI RMF 1.0): https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf
+- NIST AI Risk Management Framework (AI RMF 1.0): https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf

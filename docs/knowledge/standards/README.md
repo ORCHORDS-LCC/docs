@@ -91,10 +91,11 @@ This family contains internal documentation conventions and guidance mapped to e
 
 ## 2026-09-02 cross-family standards and governance guidance (Batch 11)
 
+> Correction (2026-12-24): the card formerly in this batch titled "ETSI TS 119 431 2024 TSP Service Governance" was withdrawn because it misdescribed the ETSI deliverable. ETSI TS 119 431 is a multi-part specification: Part 1 (V1.3.1, December 2024) covers TSP services operating a remote QSCD/SCDev and Part 2 (V1.1.1, December 2018) covers TSP service components supporting AdES digital signature creation; there is no single "TS 119 431:2024" trust-service-components specification.
+
 - [ETSI EN 319 401 2024 TSP POLICY GOVERNANCE](ETSI_EN_319_401_2024_TSP_POLICY_GOVERNANCE.md)
 - [ETSI EN 319 411 1 2024 EIDAS NATURAL PERSON GOVERNANCE](ETSI_EN_319_411_1_2024_EIDAS_NATURAL_PERSON_GOVERNANCE.md)
 - [ETSI EN 319 412 5 2024 QC STATEMENTS GOVERNANCE](ETSI_EN_319_412_5_2024_QC_STATEMENTS_GOVERNANCE.md)
-- [ETSI TS 119 431 2024 TSP SERVICE GOVERNANCE](ETSI_TS_119_431_2024_TSP_SERVICE_GOVERNANCE.md)
 - [IETF RFC 7994 2016 RFC 3 DIFF GOVERNANCE](IETF_RFC_7994_2016_RFC_3_DIFF_GOVERNANCE.md)
 - [IETF RFC 9419 2023 IETF BRIEFS GOVERNANCE](IETF_RFC_9419_2023_IETF_BRIEFS_GOVERNANCE.md)
 - [ISO IEC 17000 2020 CONFORMITY ASSESSMENT VOCAB GOVERNANCE](ISO_IEC_17000_2020_CONFORMITY_ASSESSMENT_VOCAB_GOVERNANCE.md)
@@ -174,8 +175,9 @@ This family contains internal documentation conventions and guidance mapped to e
 
 ## 2026-09-05 NIST assessment, supply chain, and IoT standards governance cards (Batch 79)
 
+> Correction (2026-12-24): the card formerly in this batch titled "NIST CSWP 23 (2024) — SBOM and Software Supply Chain Governance" was withdrawn. NIST CSWP 23 is *Recommended Criteria for Cybersecurity Labeling of Consumer Software* (4 February 2022), not a 2024 SBOM or software supply chain reference architecture.
+
 - [NIST SP 800-53A Rev. 5 Assessment Procedure Governance](NIST_SP_800_53A_REV5_ASSESSMENT_GOVERNANCE.md)
-- [NIST CSWP 23 (2024) — SBOM and Software Supply Chain Governance](NIST_CSWP_23_2024_SSB_GOVERNANCE.md)
 
 ## 2026-09-05 NIST 800-53 Rev. 5, 800-161 Rev. 2, and ISO/IEC 25010 standards governance cards (Batch 88)
 
@@ -823,6 +825,8 @@ Governance profiles for current SP 800-53 controls and enhancements, selected ac
 - [NIST SP 800-53 SC-3.4 Module Coupling and Cohesiveness Control Governance Profile](NIST_SP_800_53_SC_3_4_CONTROL_GOVERNANCE_PROFILE.md)
 
 ## 2026-10-27 standards-conformance and catalog governance guidance
+
+> Correction (2026-12-24): the appendix entries for the withdrawn ETSI TS 119 431 card and NIST CSWP 23 card were removed; see the batch notes above.
 
 Standards-conformance and governance guidance for published frameworks and catalogs.
 
@@ -1959,7 +1963,6 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ETSI EN 319 401 2024 TSP POLICY GOVERNANCE](ETSI_EN_319_401_2024_TSP_POLICY_GOVERNANCE.md)
 - [ETSI EN 319 411 1 2024 EIDAS NATURAL PERSON GOVERNANCE](ETSI_EN_319_411_1_2024_EIDAS_NATURAL_PERSON_GOVERNANCE.md)
 - [ETSI EN 319 412 5 2024 QC STATEMENTS GOVERNANCE](ETSI_EN_319_412_5_2024_QC_STATEMENTS_GOVERNANCE.md)
-- [ETSI TS 119 431 2024 TSP SERVICE GOVERNANCE](ETSI_TS_119_431_2024_TSP_SERVICE_GOVERNANCE.md)
 - [EU CYBER RESILIENCE ACT 2024 GOVERNANCE](EU_CYBER_RESILIENCE_ACT_2024_GOVERNANCE.md)
 - [EU NIS2 DIRECTIVE GOVERNANCE](EU_NIS2_DIRECTIVE_GOVERNANCE.md)
 - [EVENT SCHEMA GOVERNANCE](EVENT_SCHEMA_GOVERNANCE.md)
@@ -2074,7 +2077,6 @@ Standards-conformance and governance guidance for published frameworks and catal
 - [ITIL 4 FOUNDATION 2019 GOVERNANCE](ITIL_4_FOUNDATION_2019_GOVERNANCE.md)
 - [GOVERNANCE](NIST_CSF_2_0_GOVERNANCE.md)
 - [NIST CSF 2 2024 GOVERNANCE](NIST_CSF_2_2024_GOVERNANCE.md)
-- [NIST CSWP 23 2024 SSB GOVERNANCE](NIST_CSWP_23_2024_SSB_GOVERNANCE.md)
 - [NIST FIPS 202 SHA3 PERMUTATION GOVERNANCE](NIST_FIPS_202_SHA3_PERMUTATION_GOVERNANCE.md)
 - [NIST FIPS 203 ML KEM VERSION TRANSITION GOVERNANCE](NIST_FIPS_203_ML_KEM_VERSION_TRANSITION_GOVERNANCE.md)
 - [NIST FIPS 204 ML DSA VERSION TRANSITION GOVERNANCE](NIST_FIPS_204_ML_DSA_VERSION_TRANSITION_GOVERNANCE.md)

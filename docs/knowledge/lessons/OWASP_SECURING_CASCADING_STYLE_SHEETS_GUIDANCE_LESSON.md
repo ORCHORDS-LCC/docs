@@ -18,7 +18,7 @@ A named security topic can be missed when teams assume a framework, platform, li
 
 ## Source
 
-Official OWASP Cheat Sheet Series guidance: https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
+Official OWASP Cheat Sheet Series guidance: https://github.com/OWASP/CheatSheetSeries/blob/bdc4e60c21db/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md
 
 ## Boundary
 
