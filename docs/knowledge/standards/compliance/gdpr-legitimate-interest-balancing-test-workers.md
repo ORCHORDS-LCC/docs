@@ -232,6 +232,6 @@ wrangler d1 execute example project-prod \
 
 ## Sources
 
-- https://edpb.europa.eu/our-work-tools/documents/public-consultations/2024/guidelines-12024-legitimate-interest_en
+- https://www.edpb.europa.eu/system/files/2026-11/edpb_guidelines_202401_legitimateinterest_v2_en.pdf
 - https://gdpr-info.eu/art-6-gdpr/
 - https://gdpr-info.eu/art-21-gdpr/

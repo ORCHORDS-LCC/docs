@@ -68,7 +68,7 @@ const TIER1_FEEDS = [
   { name: 'EUR-Lex New Acts', url: 'https://eur-lex.europa.eu/tools/rss.do?lang=en&type=act' },
   { name: 'Federal Register', url: 'https://www.federalregister.gov/articles/search.rss?publication_type[]=RULE' },
   { name: 'ICO News',         url: 'https://ico.org.uk/about-the-ico/news-and-events/rss.xml' },
-  { name: 'EDPB Press',       url: 'https://www.edpb.europa.eu/edpb/rss-rss_en.xml' },
+  { name: 'EDPB Press',       url: 'https://www.edpb.europa.eu/rss.xml_en' },
 ];
 
 export default {

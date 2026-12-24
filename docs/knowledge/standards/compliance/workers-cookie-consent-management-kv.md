@@ -531,4 +531,4 @@ curl -H 'X-User-Id: user_abc123' \
 - https://developers.cloudflare.com/workers/runtime-apis/request/#incomingrequestcfproperties
 - https://gdpr.eu/article-7-how-to-get-consent/
 - https://oag.ca.gov/privacy/ccpa
-- https://edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_05_2020_consent_en.pdf
+- https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_202005_consent_en.pdf

@@ -265,4 +265,4 @@ Journal for any implementing act extensions.
 - https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
 - https://www.europarl.europa.eu/doceo/document/TA-9-2024-0138_EN.pdf
 - https://c2pa.org/specifications/specifications/1.3/specs/C2PA_Specification.html
-- https://www.enisa.europa.eu/publications/enisa-ai-cybersecurity-challenges
+- https://www.enisa.europa.eu/publications/artificial-intelligence-cybersecurity-challenges

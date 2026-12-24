@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "16 CFR Part 314 (Standards for Safeguarding Customer Information); https://www.ftc.gov/business-guidance/resources/financial-institutions-or-affiliates-ftc-standards-safeguarding-customer-information"
+source: "16 CFR Part 314 (Standards for Safeguarding Customer Information); https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314"
 ---
 
 # GLBA Safeguards Rule Governance

@@ -235,7 +235,7 @@ async function notifyIndividuals(env: Env, breachId: number): Promise<void> {
 
 - Quebec's Law 25 (Bill 64) imposes a **72-hour mandatory notification** to the Commission d'accès à l'information (CAI) — stricter than PIPEDA's "as soon as feasible". If serving Quebec residents, comply with Law 25 timelines.
 - PIPEDA applies to **employee personal information** in the federally regulated private sector; provincially regulated employers in ON/QC/BC/AB may be exempt.
-- The OPC breach report form is available at: https://www.priv.gc.ca/en/report-a-concern/report-a-privacy-breach-at-your-business/
+- The OPC breach report form is available at: https://www.priv.gc.ca/en/report-a-concern/report-a-privacy-breach-at-your-organization/report-a-privacy-breach-at-your-business/
 - Failure to notify is a violation; penalties under PIPEDA can include public naming in OPC reports and court orders.
 
 ## Verification
@@ -267,6 +267,6 @@ wrangler d1 execute example project-db --command \
 
 - PIPEDA: https://laws-lois.justice.gc.ca/eng/acts/P-8.6/
 - Breach of Security Safeguards Regulations (SOR/2018-64): https://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-64/
-- OPC Breach Report Guide: https://www.priv.gc.ca/en/report-a-concern/report-a-privacy-breach-at-your-business/
-- Quebec Law 25: https://www.cai.gouv.qc.ca/en/law-25/
+- OPC Breach Report Guide: https://www.priv.gc.ca/en/report-a-concern/report-a-privacy-breach-at-your-organization/report-a-privacy-breach-at-your-business/
+- Quebec Law 25: https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25
 - Cloudflare D1: https://developers.cloudflare.com/d1/

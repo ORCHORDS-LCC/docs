@@ -444,6 +444,6 @@ WHERE NOT EXISTS (
 
 - Pakistan Personal Data Protection Bill 2023 (National Assembly of Pakistan): <https://na.gov.pk/>
 - Pakistan Ministry of IT and Telecom — Digital Policy: <https://moitt.gov.pk/>
-- IAPP Global Privacy Law Tracker: <https://iapp.org/resources/article/global-privacy-law-tracker/>
+- IAPP Global Privacy Law and DPA Directory: <https://iapp.org/resources/global-privacy-directory>
 - Future of Privacy Forum — Asia-Pacific Privacy Overview: <https://fpf.org/>
 - Cloudflare Network Map (data centre locations): <https://www.cloudflare.com/network/>

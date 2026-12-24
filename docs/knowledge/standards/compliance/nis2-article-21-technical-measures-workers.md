@@ -383,8 +383,8 @@ wrangler kv:key get "hmac:current" \
 ## Sources
 
 - Directive (EU) 2022/2555 (NIS2), Articles 21 and 23 — https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555
-- ENISA NIS2 Implementation Guidance (2024) — https://www.enisa.europa.eu/topics/cybersecurity-policy/nis-directive-new
-- ENISA Guidelines on Security Measures under NIS2 Article 21 — https://www.enisa.europa.eu/publications/guidelines-on-measures-article-21
+- ENISA — NIS Directive 2 — https://www.enisa.europa.eu/topics/state-of-cybersecurity-in-the-eu/cybersecurity-policies/nis-directive-2
+- ENISA NIS2 Technical Implementation Guidance — https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance
 - Cloudflare Workers Security Model — https://developers.cloudflare.com/workers/reference/security-model/
 - Cloudflare Access — https://developers.cloudflare.com/cloudflare-one/policies/access/
 - BSI TR-03116 (German NIS2 technical requirements) — https://www.bsi.bund.de/EN/Topics/CloudComputing/Anforderungskatalog/anforderungskatalog_node.html

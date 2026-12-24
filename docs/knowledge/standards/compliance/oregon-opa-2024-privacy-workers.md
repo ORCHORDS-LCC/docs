@@ -346,8 +346,8 @@ wrangler d1 execute DB --command \
 
 ## Sources
 
-- Oregon Consumer Privacy Act (HB 2051, ORS §§ 646A.570 – 646A.590): https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2051/Enrolled
-- Oregon AG Privacy Resources: https://www.doj.state.or.us/consumer-protection/privacy/
-- IAPP Oregon OPA Overview: https://iapp.org/resources/article/oregon-consumer-privacy-act/
+- Oregon Consumer Privacy Act (SB 619, ORS §§ 646A.570 – 646A.589): https://olis.oregonlegislature.gov/liz/2023r1/Downloads/MeasureDocument/SB619/Enrolled
+- Oregon DOJ — Consumer Privacy: https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/privacy/
+- Oregon DOJ — Privacy Law FAQs for Businesses: https://www.doj.state.or.us/consumer-protection/for-businesses/privacy-law-faqs-for-businesses/
 - W3C Global Privacy Control spec: https://www.w3.org/TR/gpc/
 - Cloudflare Workers D1 docs: https://developers.cloudflare.com/d1/

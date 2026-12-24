@@ -341,6 +341,5 @@ wrangler d1 execute DB --command \
 
 - Utah Consumer Privacy Act (Utah Code §§ 13-61-101 – 13-61-404): https://le.utah.gov/xcode/Title13/Chapter61/13-61.html
 - Utah AG Privacy Page: https://attorneygeneral.utah.gov/privacy/
-- IAPP UCPA Overview: https://iapp.org/resources/article/utah-consumer-privacy-act/
+- Utah Consumer Privacy Act (SB 227, 2022): https://le.utah.gov/~2022/bills/static/SB0227.html
 - Cloudflare Workers D1 docs: https://developers.cloudflare.com/d1/
-- OneTrust UCPA Analysis: https://www.onetrust.com/blog/utah-consumer-privacy-act/

@@ -280,7 +280,7 @@ test('breach with sensitive health data triggers reportable status', async () =>
 ## Sources
 
 - Privacy Act 2020 (NZ): https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23223.html
-- NZ Privacy Commissioner — Notifiable Privacy Breaches Guide: https://www.privacy.org.nz/privacy-act-2020/privacy-breaches/notifiable-privacy-breaches/
+- NZ Privacy Commissioner — Sorting out privacy breaches: https://www.privacy.org.nz/responsibilities/privacy-breaches/
 - Information Privacy Principles (Schedule 1): https://www.legislation.govt.nz/act/public/2020/0031/latest/LMS23342.html
 - Cloudflare D1 Documentation: https://developers.cloudflare.com/d1/
 - Cloudflare Queues Documentation: https://developers.cloudflare.com/queues/

@@ -29,7 +29,7 @@
 2. **XML schema filing.** Reports are filed as XML under the standardised Commission schema (derived from the OECD model rules for reporting by platform operators), submitted to the tax authority of the member state of establishment via its portal or CCN channel — build with schema validation (XSD) in CI so an invalid file is a test failure, not a January surprise.
 3. **Member-state portals differ.** Each tax administration exposes its own submission channel, credentials, and acknowledgement flow; abstract the transport layer and pre-register credentials for every state you file in.
 4. **Seller report generation.** The same aggregation job renders per-seller PDF/CSV statements with the correction-request channel attached, timestamped and archived for evidence of the 31 January delivery.
-5. **Audit trail and penalty exposure.** Keep the full evidence chain (verification documents, exclusion decisions, XML submissions, acknowledgements) for the statutory retention period; penalties are member-state set and typically accrue per unreported or mis-reported seller ([Bird & Bird practical tips](https://www.twobirds.com/en/insights/2024/uk/5-practical-tips-for-online-platforms-to-navigate-and-comply-with-dac7-in-eu-and-drr-in-the-uk)).
+5. **Audit trail and penalty exposure.** Keep the full evidence chain (verification documents, exclusion decisions, XML submissions, acknowledgements) for the statutory retention period; penalties are member-state set and typically accrue per unreported or mis-reported seller ([Council Directive (EU) 2021/514 (DAC7)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021L0514)).
 
 ## Gotchas
 

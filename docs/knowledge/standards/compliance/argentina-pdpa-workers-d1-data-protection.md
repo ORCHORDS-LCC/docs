@@ -244,7 +244,7 @@ grep -E 'http[^s]' wrangler.toml || echo 'No plain HTTP routes found — OK'
 ## Sources
 
 - Law 25,326 Full Text — https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm
-- AAIP Database Registration — https://www.argentina.gob.ar/aaip/datospersonales/registrodebasesdedatos
+- AAIP Database Registration (RNBD procedures) — https://www.argentina.gob.ar/aaip/datospersonales/tramites
 - AAIP Official Site — https://www.argentina.gob.ar/aaip
 - EU Adequacy Decision for Argentina — https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003D0490
-- AAIP Habeas Data Guide — https://www.argentina.gob.ar/aaip/datospersonales/ejercerderechos
+- AAIP Data Subject Rights — https://www.argentina.gob.ar/aaip/datospersonales/derechos

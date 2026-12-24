@@ -226,9 +226,9 @@ Example:
 - `documentation/docs/policies/compliance/dora-digital-operational-resilience.md`
 - `documentation/docs/policies/database/zero-downtime-schema-migrations.md`
 
-## Source URLs (verified 2026-08-16)
+## Source URLs (verified 2026-12-24)
 
-- Data Retention Best Practices for GDPR Compliance 2026 — https://www.privasee.io/post/data-retention-best-practices
-- Data Retention Policy Implementation Guide — https://www.enzuzo.com/blog/data-retention-policy
-- Engineering Data Retention at Scale — https://engineeringblog.yelp.com/2022/04/data-retention-at-scale.html
-- Data Retention Requirements by Regulation — https://www.varonis.com/blog/data-retention
+- GDPR Article 5(1)(e) — Storage limitation: https://gdpr-info.eu/art-5-gdpr/
+- GDPR Article 17 — Right to erasure: https://gdpr-info.eu/art-17-gdpr/
+- NIST SP 800-88 Rev. 2 — Guidelines for Media Sanitization: https://csrc.nist.gov/pubs/sp/800/88/r2/final
+- California Consumer Privacy Act (CCPA) — https://oag.ca.gov/privacy/ccpa

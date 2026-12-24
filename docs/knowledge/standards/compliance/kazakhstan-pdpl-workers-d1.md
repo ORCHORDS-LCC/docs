@@ -311,4 +311,4 @@ WHERE status = 'PENDING' AND notify_by < datetime('now');
 - Law of the Republic of Kazakhstan No. 94-V "On Personal Data and Its Protection" (21 May 2013, amended 2021) — adilet.zan.kz
 - MDDIA Committee on Information Security guidance — https://www.gov.kz/memleket/entities/mdai
 - Cloudflare network map (no KZ PoP as data store) — https://www.cloudflare.com/network/
-- IAPP Kazakhstan country profile — https://iapp.org/resources/article/kazakhstan/
+- Law of the Republic of Kazakhstan No. 94-V — On Personal Data and Its Protection (Adilet): https://adilet.zan.kz/eng/docs/Z1300000094

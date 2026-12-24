@@ -306,5 +306,5 @@ wrangler d1 execute DB --command \
 - GDPR Art. 4(5) definition of pseudonymization: https://gdpr-info.eu/art-4-gdpr/
 - GDPR Recital 26 (anonymization): https://gdpr-info.eu/recitals/no-26/
 - WP29 Opinion 05/2014 on Anonymisation Techniques: https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf
-- EDPB Guidelines 04/2022 on data subject rights: https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-042022_en
+- EDPB Guidelines 01/2022 on data subject rights — Right of access: https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-012022-data-subject-rights-right-access_en
 - Cloudflare Workers Web Crypto API: https://developers.cloudflare.com/workers/runtime-apis/web-crypto/

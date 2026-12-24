@@ -246,7 +246,7 @@ LIMIT 50;
 ## Sources
 - https://oag.ca.gov/privacy/ccpa (CPRA sensitive personal information)
 - https://gdpr-info.eu/recitals/no-51/ (GDPR Recital 51 — location as special category)
-- https://www.ftc.gov/business-guidance/blog/2022/08/location-location-location-ftc-warns-about-privacy-risks-location-data (FTC warning)
-- https://www.ftc.gov/news-events/news/press-releases/2023/01/ftc-bans-kochava-selling-sensitive-location-data
+- https://consumer.ftc.gov/consumer-alerts/2022/08/ftc-sues-company-sells-consumers-sensitive-location-information (FTC consumer alert)
+- https://www.ftc.gov/news-events/news/press-releases/2026/05/ftc-ban-kochava-subsidiary-selling-sensitive-location-data-settle-charges-they-sold-location-data
 - https://app.leg.wa.gov/RCW/default.aspx?cite=70.372 (WMHMDA)
 - https://developers.cloudflare.com/workers/runtime-apis/request/#incomingrequestcfproperties

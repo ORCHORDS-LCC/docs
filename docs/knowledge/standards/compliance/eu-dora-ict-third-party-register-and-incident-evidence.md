@@ -9,7 +9,7 @@
 
 DORA compliance is not a generic security checklist. In-scope financial entities need operational evidence linking ICT services, providers, criticality, contracts, ownership, incident handling, testing, and change management. A vendor list without service-level dependency and evidence records cannot support oversight or reporting.
 
-**Source:** [Regulation (EU) 2022/2554](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) and [EBA DORA resources](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/digital-operational-resilience-act-dora).
+**Source:** [Regulation (EU) 2022/2554](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) and [EBA Single Rulebook — DORA](https://eba.europa.eu/regulation-and-policy/single-rulebook/interactive-single-rulebook/17716).
 
 ## Fix
 

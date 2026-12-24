@@ -255,7 +255,7 @@ ORDER BY deadline ASC;
 
 ## Sources
 - https://app.leg.wa.gov/RCW/default.aspx?cite=70.372
-- https://lawfilesext.leg.wa.gov/biennium/2023-24/Pdf/Bills/Session%20Laws/Senate/1155-S.SL.pdf
-- https://oag.wa.gov/consumer-protection/privacy/my-health-my-data
+- https://lawfilesext.leg.wa.gov/biennium/2023-24/Pdf/Bills/House%20Passed%20Legislature/1155-S.PL.pdf
+- https://www.atg.wa.gov/protecting-washingtonians-personal-health-data-and-privacy
 - https://developers.cloudflare.com/d1/
 - https://developers.cloudflare.com/workers/
