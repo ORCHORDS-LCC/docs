@@ -1,8 +1,12 @@
 # ISO/IEC 27017:2015 Version Transition Governance
 
+## Status correction
+
+Earlier revisions of this card described ISO/IEC 27017:2015 as the current stable edition. The current edition is ISO/IEC 27017:2026 (second edition, published 2026-07-27); the IEC webstore records ISO/IEC 27017:2015 (edition 1.0, published 2015-11-30) as withdrawn on 2026-07-27. The edition statements and the canonical sources were corrected on 2026-12-24.
+
 ## Purpose
 
-This article describes how an organisation records, governs, and transitions between editions of **ISO/IEC 27017**, *Information technology — Security techniques — Code of practice for information security controls based on ISO/IEC 27002 for cloud services*. The current stable edition at the time of writing is ISO/IEC 27017:2015, the first edition of the standard. ISO/IEC 27017 provides implementation guidance for cloud-service customers and cloud-service providers on the application of the controls enumerated in ISO/IEC 27002 and introduces additional cloud-relevant controls and implementation guidance.
+This article describes how an organisation records, governs, and transitions between editions of **ISO/IEC 27017**, *Information technology — Security techniques — Code of practice for information security controls based on ISO/IEC 27002 for cloud services*. The current edition is ISO/IEC 27017:2026, the second edition, published on 2026-07-27, which replaces ISO/IEC 27017:2015 (first edition, published 2015-11-30 and withdrawn on 2026-07-27). ISO/IEC 27017 provides implementation guidance for cloud-service customers and cloud-service providers on the application of the controls enumerated in ISO/IEC 27002 and introduces additional cloud-relevant controls and implementation guidance.
 
 The article is governance guidance. It is not a substitute for the operative edition, an accredited certification body, or the organisation's cloud-security documentation.
 
@@ -10,7 +14,7 @@ The article is governance guidance. It is not a substitute for the operative edi
 
 ISO/IEC 27017 is a code-of-practice standard. It does not contain normative requirements but provides implementation guidance for the controls in ISO/IEC 27002 (now ISO/IEC 27002:2022) and additional cloud-specific controls. ISO/IEC 27017 is intended to be used alongside ISO/IEC 27002 and an ISMS implemented under ISO/IEC 27001.
 
-ISO/IEC 27017 was published in 2015. The publication date of the operative edition should be recorded alongside the edition reference in every artefact that cites the standard. The standard should be tracked independently of ISO/IEC 27001 and ISO/IEC 27002 because each has its own edition cycle.
+ISO/IEC 27017:2015 was published on 2015-11-30 and withdrawn on 2026-07-27, when the second edition (ISO/IEC 27017:2026) was published. The publication date of the operative edition should be recorded alongside the edition reference in every artefact that cites the standard. The standard should be tracked independently of ISO/IEC 27001 and ISO/IEC 27002 because each has its own edition cycle.
 
 Cloud-service providers and cloud-service customers typically operate under contractual clauses (such as the ISO/IEC 27017 controls and ISO/IEC 27018 PII-in-public-clouds code of practice) that are added on top of a base ISMS. A claim that "the cloud service is ISO/IEC 27017 certified" is typically a cloud-service-customer statement that the provider has been certified against ISO/IEC 27017 as part of an ISO/IEC 27001 ISMS, although ISO/IEC 27017 may be applied as a code of practice without certification.
 
@@ -18,17 +22,17 @@ Cloud-service providers and cloud-service customers typically operate under cont
 
 ### 1. Pin the operative edition and the date consulted
 
-Every reference to ISO/IEC 27017 in policy, customer-facing material, audit reports, control matrices, or contractual clauses should record the exact edition (for example, ISO/IEC 27017:2015) and the publication date consulted. The ISO catalogue page records the publication date, abstract, and operative edition reference, and these fields are sufficient to reconstruct the edition consulted at the time a control mapping was made.
+Every reference to ISO/IEC 27017 in policy, customer-facing material, audit reports, control matrices, or contractual clauses should record the exact edition (for example, ISO/IEC 27017:2026) and the publication date consulted. The ISO catalogue page records the publication date, abstract, and operative edition reference, and these fields are sufficient to reconstruct the edition consulted at the time a control mapping was made.
 
 ### 2. Track ISO/IEC 27017 alongside ISO/IEC 27002 and ISO/IEC 27001
 
-ISO/IEC 27017:2015 is structured as an overlay on ISO/IEC 27002 (the 2013 edition was the contemporaneous ISO/IEC 27002 edition when ISO/IEC 27017:2015 was published). The 2022 re-edition of ISO/IEC 27002 does not automatically reissue ISO/IEC 27017. Governance should record the operative edition of ISO/IEC 27002 consulted alongside the ISO/IEC 27017 edition. A claim that "ISO/IEC 27017:2015 is implemented" should specify which ISO/IEC 27002 edition provides the underlying control catalogue.
+ISO/IEC 27017:2015 was structured as an overlay on ISO/IEC 27002:2013, the contemporaneous edition when it was published; the 2026 second edition is the current text and replaces it. Governance should record the operative edition of ISO/IEC 27002 consulted alongside the ISO/IEC 27017 edition. A claim that ISO/IEC 27017 is implemented should specify the ISO/IEC 27017 edition and the ISO/IEC 27002 edition that provides the underlying control catalogue.
 
 Where ISO/IEC 27001 is the certification basis, the ISMS edition should also be recorded separately. Cross-document evidence that mixes the editions of the three standards is a frequent failure mode.
 
 ### 3. Distinguish customer controls from provider controls
 
-ISO/IEC 27017:2015 distinguishes between controls applicable to cloud-service customers and controls applicable to cloud-service providers. Both roles share most controls, but several controls are specific to one role. Governance should record the role under which each control is being claimed.
+ISO/IEC 27017 distinguishes between controls applicable to cloud-service customers and controls applicable to cloud-service providers. Both roles share most controls, but several controls are specific to one role. Governance should record the role under which each control is being claimed.
 
 A customer claim about a cloud-service provider should record the provider's published ISO/IEC 27017 attestation, the certification body that issued it, the certification cycle, and the operative ISO/IEC 27001 and ISO/IEC 27002 editions. Customer claims that rely on a provider's attestation should not overstate the scope of the attestation.
 
@@ -44,7 +48,7 @@ Conflating customer and provider responsibilities obscures accountability and we
 
 ### 5. Coordinate with ISO/IEC 27018 for PII in public clouds
 
-Cloud-service providers that process personally identifiable information (PII) as processors are typically expected to apply ISO/IEC 27018:2019 in addition to ISO/IEC 27017:2015. The two standards share many controls but ISO/IEC 27018 adds PII-specific guidance. Governance should record the operative edition of each standard.
+Cloud-service providers that process personally identifiable information (PII) as processors are typically expected to apply ISO/IEC 27018:2025 in addition to ISO/IEC 27017:2026. The two standards share many controls but ISO/IEC 27018 adds PII-specific guidance. Governance should record the operative edition of each standard.
 
 ### 6. Sequence certification transitions
 
@@ -73,7 +77,7 @@ Version-transition evidence typically includes:
 
 ## Validation
 
-Validation that cloud-security controls continue to meet ISO/IEC 27017:2015 typically draws on:
+Validation that cloud-security controls continue to meet ISO/IEC 27017 requirements (the 2026 edition for current programmes; the 2015 edition for legacy artefacts) typically draws on:
 
 - internal audits against the operative edition by auditors trained on the cloud-specific controls and the shared-responsibility model;
 - external certification audits by an accredited certification body, where the organisation elects to pursue certification;
@@ -88,7 +92,7 @@ Validation that cloud-security controls continue to meet ISO/IEC 27017:2015 typi
 Common transition failures include:
 
 - citing ISO/IEC 27017 without an edition in policy or customer-facing material;
-- pairing ISO/IEC 27017:2015 with an ISO/IEC 27002 edition from a different edition cycle without documenting the discrepancy;
+- pairing ISO/IEC 27017 with an ISO/IEC 27002 edition from a different edition cycle without documenting the discrepancy;
 - conflating customer and provider controls without recording the role under which each control is claimed;
 - making customer claims that overstate the scope of a provider's attestation;
 - failing to update the shared-responsibility model when the service offering changes;
@@ -101,13 +105,14 @@ A corrective action should document the edition under which the failure occurred
 
 ## Limitations
 
-ISO/IEC 27017:2015 is a code-of-practice standard, not a certification basis. Certification is typically assessed against ISO/IEC 27001. ISO/IEC 27017 does not on its own define which controls apply to a given organisation; applicability is decided by the customer's or provider's risk assessment and recorded in the ISMS documentation.
+ISO/IEC 27017 is a code-of-practice standard, not a certification basis. Certification is typically assessed against ISO/IEC 27001. ISO/IEC 27017 does not on its own define which controls apply to a given organisation; applicability is decided by the customer's or provider's risk assessment and recorded in the ISMS documentation.
 
 ISO/IEC 27017 does not prescribe the shared-responsibility model between customers and providers. The standard does not mandate specific technologies, deployment models (public, private, hybrid, community), or service models (IaaS, PaaS, SaaS).
 
 ## Canonical sources
 
-- ISO — ISO/IEC 27017:2015, *Information technology — Security techniques — Code of practice for information security controls based on ISO/IEC 27002 for cloud services*: https://www.iso.org/standard/43757.html
+- ISO — ISO/IEC 27017:2026, *Information security, cybersecurity and privacy protection — Information security controls based on ISO/IEC 27002 for cloud services*: https://www.iso.org/standard/27017
+- ISO — ISO/IEC 27017:2015 (withdrawn), *Information technology — Security techniques — Code of practice for information security controls based on ISO/IEC 27002 for cloud services*: https://www.iso.org/standard/43757.html
 - ISO/IEC JTC 1/SC 27 — Standing committee page on information security, cybersecurity and privacy protection: https://www.iso.org/committee/45306.html
 
 ## Scope note
