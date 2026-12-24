@@ -38,7 +38,8 @@ ISO 13849-2:2012,ISO,published,
 ISO 14000,ISO,series_label,ISO 14000 family label; family overview at https://www.iso.org/standards/popular/iso-14000-family/; no single standard with this number
 ISO 14001,ISO,exists,
 ISO 14001:2004,ISO,superseded,
-ISO 14001:2015,ISO,published,
+ISO 14001:2015,ISO,superseded,current is 2026
+ISO 14001:2026,ISO,published,
 ISO 14020,ISO,exists,
 ISO 14021,ISO,exists,
 ISO 14021:2026,ISO,published,
@@ -435,11 +436,11 @@ ISO/IEC 27014,ISO,exists,
 ISO/IEC 27014:2013,ISO,published,
 ISO/IEC 27014:2020,ISO,published,
 ISO/IEC 27017,ISO,exists,
-ISO/IEC 27017:2015,ISO,superseded,
+ISO/IEC 27017:2015,ISO,superseded,current is 2026
 ISO/IEC 27017:2026,ISO,published,
 ISO/IEC 27018,ISO,exists,
-ISO/IEC 27018:2014,ISO,published,
-ISO/IEC 27018:2019,ISO,published,
+ISO/IEC 27018:2014,ISO,superseded,current is 2025
+ISO/IEC 27018:2019,ISO,superseded,current is 2025
 ISO/IEC 27018:2025,ISO,published,
 ISO/IEC 27019,ISO,exists,
 ISO/IEC 27019:2017,ISO,published,

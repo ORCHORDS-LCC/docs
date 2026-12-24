@@ -1,22 +1,26 @@
 # ISO 14001:2015 Version Transition Governance
 
+## Status correction
+
+Earlier revisions of this card described ISO 14001:2015 as the current stable edition. The current edition is ISO 14001:2026 (fourth edition, published 2026-04); the ISO catalogue records ISO 14001:2015 (third edition, 2015-09) as withdrawn. The edition statements and the canonical sources were corrected on 2026-12-24.
+
 ## Purpose
 
-This article describes how an organisation records, governs, and transitions between editions of **ISO 14001**, *Environmental management systems — Requirements with guidance for use*. The current stable edition at the time of writing is ISO 14001:2015, the third edition, which adopts the ISO Harmonized Structure (Annex SL), introduces strategic environmental management, and replaces the 2004 edition's preventive-action clause with a structured approach to addressing risks and opportunities within the EMS.
+This article describes how an organisation records, governs, and transitions between editions of **ISO 14001**, *Environmental management systems — Requirements with guidance for use*. The current edition is ISO 14001:2026, the fourth edition, published in April 2026, which replaces ISO 14001:2015, the third edition (September 2015, now withdrawn), which adopted the ISO Harmonized Structure (Annex SL), introduced strategic environmental management, and replaced the 2004 edition's preventive-action clause with a structured approach to addressing risks and opportunities within the EMS.
 
 The article is governance guidance. It is not a substitute for the operative edition, an accredited certification body, or an organisation's environmental management system documentation.
 
 ## Scope
 
-ISO 14001 specifies the requirements for an environmental management system (EMS) that an organisation can use to enhance its environmental performance. ISO 14001:2015 supersedes ISO 14001:2004 and is structured under Annex SL, the ISO-defined template for management-system standards shared with ISO 9001 (quality), ISO 45001 (occupational health and safety), ISO/IEC 27001 (information security), and ISO/IEC 42001 (AI management).
+ISO 14001 specifies the requirements for an environmental management system (EMS) that an organisation can use to enhance its environmental performance. ISO 14001:2015 superseded ISO 14001:2004 and is structured under Annex SL, the ISO-defined template for management-system standards shared with ISO 9001 (quality), ISO 45001 (occupational health and safety), ISO/IEC 27001 (information security), and ISO/IEC 42001 (AI management). ISO 14001:2026 supersedes the 2015 edition.
 
-ISO 14001:2015 was published in September 2015. The publication date of the operative edition should be recorded alongside the edition reference in every artefact that cites the standard. Subsequent amendments, corrigenda, and interpretations should be tracked against the operative edition.
+ISO 14001:2015 was published in September 2015 and withdrawn when ISO 14001:2026 was published in April 2026. The publication date of the operative edition should be recorded alongside the edition reference in every artefact that cites the standard. Subsequent amendments, corrigenda, and interpretations should be tracked against the operative edition.
 
 ## Version governance workflow
 
 ### 1. Pin the operative edition and the date consulted
 
-Every reference to ISO 14001 in policy, environmental statements, audit reports, control matrices, or customer-facing material should record the exact edition (for example, ISO 14001:2015) and the publication date consulted. An unversioned reference loses meaning across the 2004 to 2015 transition because the clause structure, terminology, and the role of preventive action changed materially.
+Every reference to ISO 14001 in policy, environmental statements, audit reports, control matrices, or customer-facing material should record the exact edition (for example, ISO 14001:2026) and the publication date consulted. An unversioned reference loses meaning across the 2004 to 2015 and 2015 to 2026 transitions because the clause structure, terminology, and the role of preventive action changed materially.
 
 ### 2. Capture the structural transition from ISO 14001:2004
 
@@ -70,7 +74,7 @@ Version-transition evidence typically includes:
 
 ## Validation
 
-Validation that the EMS continues to meet ISO 14001:2015 requirements typically draws on:
+Validation that the EMS continues to meet ISO 14001 requirements (the 2026 edition for current programmes; the 2015 edition for legacy artefacts) typically draws on:
 
 - internal audits conducted against the operative edition by auditors trained on the new clause structure;
 - external certification audits conducted by an accredited certification body;
@@ -97,13 +101,15 @@ A corrective action should document the edition under which the failure occurred
 
 ## Limitations
 
-ISO 14001:2015 is an environmental-management-system standard. Conformance with ISO 14001 does not equate to compliance with specific environmental laws, with sectoral environmental permits, or with greenhouse-gas reporting obligations. Organisations operating in regulated sectors typically have additional environmental obligations that are governed by the operative regulatory framework rather than by ISO 14001.
+ISO 14001 is an environmental-management-system standard. Conformance with ISO 14001 does not equate to compliance with specific environmental laws, with sectoral environmental permits, or with greenhouse-gas reporting obligations. Organisations operating in regulated sectors typically have additional environmental obligations that are governed by the operative regulatory framework rather than by ISO 14001.
 
-ISO 14001:2015 does not prescribe specific environmental performance metrics or targets. The level of detail and rigour in the EMS should reflect the size, complexity, and environmental aspects of the organisation.
+ISO 14001 does not prescribe specific environmental performance metrics or targets. The level of detail and rigour in the EMS should reflect the size, complexity, and environmental aspects of the organisation.
 
 ## Canonical sources
 
-- ISO — ISO 14001:2015, *Environmental management systems — Requirements with guidance for use*: https://www.iso.org/standard/60857.html
+- ISO — ISO 14001:2026, *Environmental management systems — Requirements with guidance for use*: https://www.iso.org/standard/14001
+- ISO — ISO 14001:2026 publication announcement, April 2026: https://www.iso.org/news/2026/04/iso-14001-2026-published
+- ISO — ISO 14001:2015 (withdrawn), *Environmental management systems — Requirements with guidance for use*: https://www.iso.org/standard/60857.html
 - ISO/TC 207/SC 1 — Environmental management systems: https://www.iso.org/committee/54818.html
 
 ## Scope note

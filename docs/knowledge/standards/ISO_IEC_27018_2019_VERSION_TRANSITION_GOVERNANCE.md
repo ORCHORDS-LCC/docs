@@ -1,38 +1,42 @@
 # ISO/IEC 27018:2019 Version Transition Governance
 
+## Status correction
+
+Earlier revisions of this card described ISO/IEC 27018:2019 as the current stable edition. The current edition is ISO/IEC 27018:2025 (third edition, published 2025-08-26); the IEC webstore records ISO/IEC 27018:2019 (edition 2.0, published 2019-01-15) as withdrawn on 2025-08-26. The edition statements and the canonical sources were corrected on 2026-12-24.
+
 ## Purpose
 
-This article describes how an organisation records, governs, and transitions between editions of **ISO/IEC 27018**, *Information technology — Security techniques — Code of practice for protection of personally identifiable information (PII) in public clouds acting as PII processors*. The current stable edition at the time of writing is ISO/IEC 27018:2019, the second edition, which supersedes ISO/IEC 27018:2014 and extends the code of practice to the updated control catalogue of ISO/IEC 27002:2013.
+This article describes how an organisation records, governs, and transitions between editions of **ISO/IEC 27018**, *Information technology — Security techniques — Code of practice for protection of personally identifiable information (PII) in public clouds acting as PII processors*. The current edition is ISO/IEC 27018:2025, the third edition, published on 2025-08-26; it replaces ISO/IEC 27018:2019 (second edition, published 2019-01-15 and withdrawn on 2025-08-26), which in turn superseded ISO/IEC 27018:2014 and extended the code of practice to the updated control catalogue of ISO/IEC 27002:2013.
 
 The article is governance guidance. It is not a substitute for the operative edition, an accredited certification body, or the organisation's privacy-management documentation.
 
 ## Scope
 
-ISO/IEC 27018 is a code-of-practice standard that provides implementation guidance for the protection of personally identifiable information (PII) in public clouds acting as PII processors. The 2019 second edition is structured as an overlay on ISO/IEC 27002:2013 and ISO/IEC 27018 is commonly applied alongside ISO/IEC 27017:2015 (cloud code of practice) and ISO/IEC 27001 (information security management). It is intended primarily for cloud-service providers that act as PII processors, although some controls apply to the relationship between the provider and its PII controllers.
+ISO/IEC 27018 is a code-of-practice standard that provides implementation guidance for the protection of personally identifiable information (PII) in public clouds acting as PII processors. The 2019 second edition was structured as an overlay on ISO/IEC 27002:2013; the 2025 third edition is the current text and replaces it. ISO/IEC 27018 is commonly applied alongside ISO/IEC 27017 (cloud code of practice) and ISO/IEC 27001 (information security management). It is intended primarily for cloud-service providers that act as PII processors, although some controls apply to the relationship between the provider and its PII controllers.
 
 ISO/IEC 27018 does not on its own impose data-protection-law compliance, and a cloud-service provider that applies ISO/IEC 27018 should still satisfy the operative privacy regulation in each jurisdiction (for example, the EU GDPR, the UK GDPR, the Brazilian LGPD, the California CCPA/CPRA, or other national privacy regimes).
 
-ISO/IEC 27018:2019 was published in January 2019. The publication date of the operative edition should be recorded alongside the edition reference in every artefact that cites the standard.
+ISO/IEC 27018:2019 was published on 2019-01-15 and withdrawn on 2025-08-26, when ISO/IEC 27018:2025 was published. The publication date of the operative edition should be recorded alongside the edition reference in every artefact that cites the standard.
 
 ## Version governance workflow
 
 ### 1. Pin the operative edition and the date consulted
 
-Every reference to ISO/IEC 27018 in policy, customer-facing material, audit reports, control matrices, or contractual clauses should record the exact edition (for example, ISO/IEC 27018:2019) and the publication date consulted. An unversioned reference loses meaning across the 2014 to 2019 transition because the control catalogue, the role assignments, and the consent-and-notice guidance changed.
+Every reference to ISO/IEC 27018 in policy, customer-facing material, audit reports, control matrices, or contractual clauses should record the exact edition (for example, ISO/IEC 27018:2025) and the publication date consulted. An unversioned reference loses meaning across the 2014 to 2019 and 2019 to 2025 transitions because the control catalogue, the role assignments, and the consent-and-notice guidance changed.
 
 ### 2. Track ISO/IEC 27018 alongside ISO/IEC 27002, ISO/IEC 27017, and ISO/IEC 27001
 
-ISO/IEC 27018:2019 is structured as an overlay on ISO/IEC 27002:2013. The 2022 re-edition of ISO/IEC 27002 does not automatically reissue ISO/IEC 27018. Governance should record the operative edition of ISO/IEC 27002 consulted alongside the ISO/IEC 27018 edition. Where ISO/IEC 27017:2015 is also applied, the editions of ISO/IEC 27017 and ISO/IEC 27018 should be recorded separately.
+ISO/IEC 27018:2019 was structured as an overlay on ISO/IEC 27002:2013; ISO/IEC 27018 was re-editioned in 2025 (ISO/IEC 27018:2025, the current text). Governance should record the operative edition of ISO/IEC 27002 consulted alongside the ISO/IEC 27018 edition. Where ISO/IEC 27017 is also applied, the editions of ISO/IEC 27017 and ISO/IEC 27018 should be recorded separately.
 
 Where ISO/IEC 27001 is the certification basis, the ISMS edition should also be recorded separately. Cross-document evidence that mixes the editions of these standards is a frequent failure mode.
 
 ### 3. Distinguish PII-controller obligations from PII-processor obligations
 
-ISO/IEC 27018:2019 is principally aimed at PII processors (typically cloud-service providers). It does not on its own establish the controller obligations defined by data-protection regulation. Governance documentation should record the role of the organisation (controller, processor, or both) and should not conflate controller obligations with processor obligations.
+ISO/IEC 27018 is principally aimed at PII processors (typically cloud-service providers). It does not on its own establish the controller obligations defined by data-protection regulation. Governance documentation should record the role of the organisation (controller, processor, or both) and should not conflate controller obligations with processor obligations.
 
 ### 4. Manage consent and transparency claims carefully
 
-ISO/IEC 27018:2019 provides guidance on consent, notification, and transparency in the public-cloud PII-processor context. A provider that applies ISO/IEC 27018 should not use the standard as the basis for claims about consent management, customer notification, or transparency that exceed the operative data-protection regulation. Conflating ISO/IEC 27018 application with legal consent under the applicable privacy regime is a frequent claim-related failure mode.
+ISO/IEC 27018 provides guidance on consent, notification, and transparency in the public-cloud PII-processor context. A provider that applies ISO/IEC 27018 should not use the standard as the basis for claims about consent management, customer notification, or transparency that exceed the operative data-protection regulation. Conflating ISO/IEC 27018 application with legal consent under the applicable privacy regime is a frequent claim-related failure mode.
 
 ### 5. Distinguish ISO/IEC 27018 application from sectoral certification
 
@@ -44,7 +48,7 @@ ISO/IEC 27018 is typically applied as a code of practice and may be assessed as 
 
 ### 7. Preserve historical evidence under the edition it was created for
 
-Internal audit reports, customer-facing attestations, and contractual clauses that were assessed against ISO/IEC 27018:2014 should remain labelled with the edition under which they were created. Reinterpreting legacy findings against ISO/IEC 27018:2019 without preserving the original edition breaks traceability.
+Internal audit reports, customer-facing attestations, and contractual clauses that were assessed against ISO/IEC 27018:2014 (or the 2019 second edition) should remain labelled with the edition under which they were created. Reinterpreting legacy findings against a later edition without preserving the original edition breaks traceability.
 
 ### 8. Monitor amendments, corrigenda, and SC 27 output
 
@@ -66,7 +70,7 @@ Version-transition evidence typically includes:
 
 ## Validation
 
-Validation that PII-processor controls continue to meet ISO/IEC 27018:2019 typically draws on:
+Validation that PII-processor controls continue to meet ISO/IEC 27018 requirements (the 2025 edition for current programmes; earlier editions for legacy artefacts) typically draws on:
 
 - internal audits against the operative edition by auditors trained on the PII-processor context;
 - external certification audits by an accredited certification body, where the organisation elects to pursue certification;
@@ -81,7 +85,7 @@ Validation that PII-processor controls continue to meet ISO/IEC 27018:2019 typic
 Common transition failures include:
 
 - citing ISO/IEC 27018 without an edition in policy or customer-facing material;
-- pairing ISO/IEC 27018:2019 with an ISO/IEC 27002 edition from a different edition cycle without documenting the discrepancy;
+- pairing ISO/IEC 27018 with an ISO/IEC 27002 edition from a different edition cycle without documenting the discrepancy;
 - conflating controller and processor obligations;
 - making consent-management claims that rely on ISO/IEC 27018 application but exceed the operative data-protection regulation;
 - failing to update the controller-processor allocation matrix when the service offering changes;
@@ -94,13 +98,14 @@ A corrective action should document the edition under which the failure occurred
 
 ## Limitations
 
-ISO/IEC 27018:2019 is a code-of-practice standard, not a certification basis. Certification is typically assessed against ISO/IEC 27001. ISO/IEC 27018 does not on its own establish data-protection-law compliance, and it does not mandate specific technologies, deployment models, or service models.
+ISO/IEC 27018 is a code-of-practice standard, not a certification basis. Certification is typically assessed against ISO/IEC 27001. ISO/IEC 27018 does not on its own establish data-protection-law compliance, and it does not mandate specific technologies, deployment models, or service models.
 
-ISO/IEC 27018:2019 is principally aimed at PII processors. Cloud-service providers that act as PII controllers for their own processing activities should apply the controller obligations of the operative privacy regulation separately.
+ISO/IEC 27018 is principally aimed at PII processors. Cloud-service providers that act as PII controllers for their own processing activities should apply the controller obligations of the operative privacy regulation separately.
 
 ## Canonical sources
 
-- ISO — ISO/IEC 27018:2019, *Information technology — Security techniques — Code of practice for protection of personally identifiable information (PII) in public clouds acting as PII processors*: https://www.iso.org/standard/76559.html
+- ISO — ISO/IEC 27018:2025, *Information security, cybersecurity and privacy protection — Guidelines for protection of personally identifiable information (PII) in public clouds acting as PII processors*: https://www.iso.org/standard/27018
+- ISO — ISO/IEC 27018:2019 (withdrawn), *Information technology — Security techniques — Code of practice for protection of personally identifiable information (PII) in public clouds acting as PII processors*: https://www.iso.org/standard/76559.html
 - ISO/IEC JTC 1/SC 27 — Standing committee page on information security, cybersecurity and privacy protection: https://www.iso.org/committee/45306.html
 
 ## Scope note
