@@ -45,4 +45,4 @@ Configuration context accelerates diagnosis but does not replace engineering ana
 ## Canonical sources
 
 - International Organization for Standardization, *ISO 10007:2017 Quality management — Guidelines for configuration management*: https://www.iso.org/standard/70400.html
-- National Institute of Standards and Technology, *Guide to Integrating Forensic Techniques into Incident Response — NIST SP 800-86*: https://csrc.nist.gov/publications/detail/sp/800-86/final
+- National Institute of Standards and Technology, *Guide to Integrating Forensic Techniques into Incident Response — NIST SP 800-86*: https://csrc.nist.gov/pubs/sp/800/86/final

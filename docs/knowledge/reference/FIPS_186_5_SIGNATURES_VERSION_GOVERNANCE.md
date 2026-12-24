@@ -63,6 +63,6 @@ RFC 6979-style deterministic ECDSA (as recommended by SP 800-208) eliminates the
 - NIST SP 800-208, *Recommendation for Stateful Hash-Based Signature Schemes / deterministic ECDSA and EdDSA*: https://csrc.nist.gov/pubs/sp/800/208/final
 - FIPS 180-4, *Secure Hash Standard*: https://csrc.nist.gov/pubs/fips/180-4/upd1/final
 - NIST — CAVP/ACVP Digital Signature validation: https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program
-- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance*: https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final
+- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance*: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 
 Sources were verified on September 2, 2026.

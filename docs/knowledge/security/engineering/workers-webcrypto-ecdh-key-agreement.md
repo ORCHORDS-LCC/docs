@@ -261,4 +261,4 @@ async function selfTest() {
 - W3C Web Cryptography API spec — https://www.w3.org/TR/WebCryptoAPI/
 - Cloudflare Workers Web Crypto — https://developers.cloudflare.com/workers/runtime-apis/web-crypto/
 - RFC 5869 HKDF — https://datatracker.ietf.org/doc/html/rfc5869
-- NIST SP 800-56A Rev 3 — https://csrc.nist.gov/publications/detail/sp/800-56a/rev-3/final
+- NIST SP 800-56A Rev 3 — https://csrc.nist.gov/pubs/sp/800/56/a/r3/final

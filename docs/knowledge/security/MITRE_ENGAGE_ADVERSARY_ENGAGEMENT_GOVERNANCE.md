@@ -55,4 +55,4 @@ This article is part of the security leaf. Cross-reference: `MITRE_ATTCK_DETECTI
 - MITRE Engage — Matrix: https://engage.mitre.org/matrix/
 - MITRE ATT&CK — Enterprise Matrix: https://attack.mitre.org/matrices/enterprise/
 - MITRE Shield (archived predecessor): https://shield.mitre.org/
-- NIST SP 800-160 Vol 3 — Systems Security Engineering: https://csrc.nist.gov/pubs/sp/800/160/vol-3/final
+- NIST SP 800-160 Vol. 1 Rev. 1 — Engineering Trustworthy Secure Systems: https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final

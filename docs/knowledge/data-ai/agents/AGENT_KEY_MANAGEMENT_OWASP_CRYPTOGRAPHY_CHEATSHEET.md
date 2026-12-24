@@ -43,5 +43,5 @@ If a cryptographic test fails, stop promotion. Determine whether the failure is 
 - OWASP, *Cryptographic Storage Cheat Sheet*: https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html
 - OWASP, *Communication Security Cheat Sheet*: https://cheatsheetseries.owasp.org/cheatsheets/Communication_Security_Cheat_Sheet.html
 - OWASP, *Key Management Cheat Sheet*: https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html
-- NIST, *Recommendation for Key Management* (SP 800-57 Parts 1–3): https://csrc.nist.gov/pubs/sp/800/57
+- NIST, *Recommendation for Key Management* (SP 800-57 Parts 1–3): https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - IETF, *JSON Web Signature* (RFC 7515): https://www.rfc-editor.org/rfc/rfc7515

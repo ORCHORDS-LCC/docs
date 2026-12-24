@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-190 (September 2017); https://csrc.nist.gov/publications/detail/sp/800-190/final"
+source: "NIST SP 800-190 (September 2017); https://csrc.nist.gov/pubs/sp/800/190/final"
 ---
 
 # NIST SP 800-190 Application Container Security Guide
@@ -22,7 +22,7 @@ Reference card for NIST Special Publication 800-190, *Application Container Secu
 | Primary document | NIST SP 800-190 (September 2017) |
 | Status | Final; current edition |
 | Companion artifacts | CIS Docker Benchmark, CIS Kubernetes Benchmark, NSA/CISA Kubernetes Hardening Guide, NIST SSDF (SP 800-218), SLSA, CNCF supply-chain best practices |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-190/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/190/final |
 
 ## Plan
 

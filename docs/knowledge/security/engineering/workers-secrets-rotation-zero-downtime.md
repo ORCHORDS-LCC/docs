@@ -307,5 +307,5 @@ npx vitest run
 
 - Cloudflare Workers Secrets — https://developers.cloudflare.com/workers/configuration/secrets/
 - Cloudflare Cron Triggers — https://developers.cloudflare.com/workers/configuration/cron-triggers/
-- NIST Guidelines for Cryptographic Key Management — https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final
+- NIST Guidelines for Cryptographic Key Management — https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - Zero-Downtime Deployments — https://developers.cloudflare.com/workers/configuration/versions-and-deployments/

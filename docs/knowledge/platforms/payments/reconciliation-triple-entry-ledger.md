@@ -47,4 +47,4 @@
 ## Canonical sources
 
 1. Accounting and audit literature on triple-entry bookkeeping, summarized in academic publications and the original triple-entry proposal by Ian Grigg (Ricardian Contracts and Triple-Entry Accounting). https://iang.org/papers/triple_entry.html
-2. NIST, FIPS 180-4 Secure Hash Standard (SHS) and FIPS 202 SHA-3 Standard, defining the cryptographic primitives for transaction hashing. https://csrc.nist.gov/publications/detail/fips/180-4/final and https://csrc.nist.gov/publications/detail/fips/202/final
+2. NIST, FIPS 180-4 Secure Hash Standard (SHS) and FIPS 202 SHA-3 Standard, defining the cryptographic primitives for transaction hashing. https://csrc.nist.gov/pubs/fips/180-4/final and https://csrc.nist.gov/pubs/fips/202/final

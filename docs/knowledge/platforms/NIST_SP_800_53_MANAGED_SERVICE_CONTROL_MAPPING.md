@@ -71,7 +71,7 @@ Certain control families carry disproportionate weight when a managed service is
 ## Canonical sources
 
 - NIST SP 800-53 Rev. 5 (NIST, primary authority) — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
-- NIST SP 800-53A Rev. 5 (NIST, primary authority) — Assessing Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/a/r5/upd1/final
+- NIST SP 800-53A Rev. 5 (NIST, primary authority) — Assessing Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/a/r5/final
 
 ## Scope note
 

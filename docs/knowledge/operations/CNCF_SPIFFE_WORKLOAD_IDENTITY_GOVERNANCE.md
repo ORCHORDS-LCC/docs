@@ -53,5 +53,5 @@ This article is part of the operations leaf and pairs with zero-trust and servic
 - SPIFFE — Specifications: https://spiffe.io/docs/latest/spiffe-about/overview/
 - SPIFFE — SPIRE Documentation: https://spiffe.io/docs/latest/spire-hands-on/
 - SPIFFE — Federation: https://spiffe.io/docs/latest/architecture/federation/
-- NIST SP 800-207 — Zero Trust Architecture: https://csrc.nist.gov/publications/detail/sp/800-207/final
-- mTLS — NIST SP 800-52 Rev 2, Guidelines for the Selection and Use of Transport Layer Security (TLS) Implementations: https://csrc.nist.gov/publications/detail/sp/800-52/rev-2/final
+- NIST SP 800-207 — Zero Trust Architecture: https://csrc.nist.gov/pubs/sp/800/207/final
+- mTLS — NIST SP 800-52 Rev 2, Guidelines for the Selection and Use of Transport Layer Security (TLS) Implementations: https://csrc.nist.gov/pubs/sp/800/52/r2/final

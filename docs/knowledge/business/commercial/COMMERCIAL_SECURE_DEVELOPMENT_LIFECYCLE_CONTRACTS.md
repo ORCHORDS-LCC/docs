@@ -40,5 +40,5 @@ SSDF conformity is evidence of process discipline, not a warranty that delivered
 
 ## Canonical sources
 
-- National Institute of Standards and Technology, *Secure Software Development Framework (SSDF) Version 1.1 — NIST SP 800-218*: https://csrc.nist.gov/publications/detail/sp/800-218/final
-- National Institute of Standards and Technology, *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations — NIST SP 800-161 Rev. 1*: https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/final
+- National Institute of Standards and Technology, *Secure Software Development Framework (SSDF) Version 1.1 — NIST SP 800-218*: https://csrc.nist.gov/pubs/sp/800/218/final
+- National Institute of Standards and Technology, *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations — NIST SP 800-161 Rev. 1*: https://csrc.nist.gov/pubs/sp/800/161/r1/final

@@ -49,5 +49,5 @@ A verification matrix confirms the deliverable meets its stated requirements; it
 
 ## Canonical sources
 
-- National Institute of Standards and Technology, *Technical Guide to Information Security Testing and Assessment — NIST SP 800-115* (test-method discipline for instrumented verification): https://csrc.nist.gov/publications/detail/sp/800-115/final
+- National Institute of Standards and Technology, *Technical Guide to Information Security Testing and Assessment — NIST SP 800-115* (test-method discipline for instrumented verification): https://csrc.nist.gov/pubs/sp/800/115/final
 - International Organization for Standardization, *ISO/IEC/IEEE 15288 Systems and software engineering — System life cycle processes* (verification process taxonomy): https://www.iso.org/standard/63711.html

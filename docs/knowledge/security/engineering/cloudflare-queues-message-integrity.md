@@ -464,6 +464,6 @@ test("consumer rejects tampered payload", async () => {
 
 - Cloudflare Queues documentation: https://developers.cloudflare.com/queues/
 - Cloudflare Queues dead-letter queues: https://developers.cloudflare.com/queues/configuration/dead-letter-queues/
-- NIST SP 800-57 — Key Management Recommendations: https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final
+- NIST SP 800-57 — Key Management Recommendations: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - HMAC-SHA-256 in Web Crypto API: https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/sign
 - Zod schema validation: https://zod.dev

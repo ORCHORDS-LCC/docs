@@ -42,4 +42,4 @@ This article covers the qualification step. It does not address the technical ex
 ## Canonical sources
 
 - IETF — RFC 5070, Incident Object Description Exchange Format (IODEF): https://datatracker.ietf.org/doc/html/rfc5070
-- NIST SP 800-61 Rev. 2 — Computer Security Incident Handling Guide (incident-handling context for partner notifications): https://csrc.nist.gov/pubs/sp/800/61/r2/upd1/final
+- NIST SP 800-61 Rev. 2 — Computer Security Incident Handling Guide (incident-handling context for partner notifications): https://csrc.nist.gov/pubs/sp/800/61/r2/final

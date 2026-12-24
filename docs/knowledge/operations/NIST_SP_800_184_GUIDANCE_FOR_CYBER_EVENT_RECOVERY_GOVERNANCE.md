@@ -44,6 +44,6 @@ This article summarizes project-neutral operations use of NIST SP 800-184. It do
 
 ## Canonical sources
 
-- NIST SP 800-184 — Guide for Cybersecurity Event Recovery: https://csrc.nist.gov/publications/detail/sp/800-184/final
-- NIST SP 800-34 r1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final
+- NIST SP 800-184 — Guide for Cybersecurity Event Recovery: https://csrc.nist.gov/pubs/sp/800/184/final
+- NIST SP 800-34 r1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
 - ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements: https://www.iso.org/standard/75106.html

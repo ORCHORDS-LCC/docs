@@ -38,8 +38,8 @@ Applies to every assessment of a control baseline carried out under the studio's
 This article is part of the templates leaf. Cross-reference: NIST_SP_800_53_REV5_CONTROL_TEMPLATES_GOVERNANCE.md, ISO_15489_RECORDS_MANAGEMENT_GOVERNANCE.md, NIST_SP_800_37_RISK_MANAGEMENT_FRAMEWORK_TEMPLATE_GOVERNANCE.md.
 
 ## Canonical sources
-- NIST SP 800-53A Rev 5 — Assessing Security and Privacy Controls in Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-53a/rev-5/final
-- NIST SP 800-53 Rev 5 — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
-- NIST SP 800-37 Rev 2 — Risk Management Framework for Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-37/rev-2/final
-- NIST SP 800-137A — Managing Information Security Continuous Monitoring (ISCM) Programs: https://csrc.nist.gov/publications/detail/sp/800-137a/final
-- NIST SP 800-161 Rev 1 — Cybersecurity Supply Chain Risk Management Practices: https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/final
+- NIST SP 800-53A Rev 5 — Assessing Security and Privacy Controls in Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/a/r5/final
+- NIST SP 800-53 Rev 5 — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+- NIST SP 800-37 Rev 2 — Risk Management Framework for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/37/r2/final
+- NIST SP 800-137A — Managing Information Security Continuous Monitoring (ISCM) Programs: https://csrc.nist.gov/pubs/sp/800/137/a/final
+- NIST SP 800-161 Rev 1 — Cybersecurity Supply Chain Risk Management Practices: https://csrc.nist.gov/pubs/sp/800/161/r1/final

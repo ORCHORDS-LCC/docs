@@ -50,7 +50,7 @@ This article is part of the platforms leaf. Cross-reference: `NIST_SP_800_204_CL
 ## Canonical sources
 
 - NIST SP 800-193 — Platform Firmware Resiliency Guidelines: https://csrc.nist.gov/pubs/sp/800/193/final
-- NIST SP 800-147B — BIOS Protection Guidelines: https://csrc.nist.gov/pubs/sp/800/147b/final
+- NIST SP 800-147B — BIOS Protection Guidelines: https://csrc.nist.gov/pubs/sp/800/147/b/final
 - Trusted Computing Group — TPM 2.0 Library Specification: https://trustedcomputinggroup.org/resource/tpm-library-specification/
 - Unified Extensible Firmware Interface (UEFI) Forum — Secure Boot: https://uefi.org/specifications
-- NIST SP 800-147 — BIOS Protection Guidelines (original): https://csrc.nist.gov/publications/detail/sp/800-147/final
+- NIST SP 800-147 — BIOS Protection Guidelines (original): https://csrc.nist.gov/pubs/sp/800/147/final

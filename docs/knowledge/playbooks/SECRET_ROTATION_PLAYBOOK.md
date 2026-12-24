@@ -108,4 +108,4 @@ Rollback decisions must be made within 30 minutes of the failure. Every rollback
 - `INCIDENT_POSTMORTEM_REVIEW_PLAYBOOK.md`
 - `WORKLOAD_IDENTITY_ROTATION_PLAYBOOK.md`
 - OWASP Secrets Management Cheat Sheet: `https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html`
-- NIST SP 800-57 (Key Management): `https://csrc.nist.gov/publications/detail/sp/800-57-part-1-rev-5/final`
+- NIST SP 800-57 (Key Management): `https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final`

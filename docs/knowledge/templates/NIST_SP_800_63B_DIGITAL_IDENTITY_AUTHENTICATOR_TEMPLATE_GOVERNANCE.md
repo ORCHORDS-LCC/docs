@@ -42,4 +42,4 @@ This article is part of the templates leaf. Cross-reference: NIST_SP_800_63A_IDE
 - NIST SP 800-63-4 — Digital Identity Guidelines (Revision 4 draft): https://pages.nist.gov/800-63-4/
 - NIST SP 800-63A — Digital Identity Guidelines — Identity Proofing and Enrollment: https://pages.nist.gov/800-63-3/sp800-63a.html
 - NIST SP 800-63C — Digital Identity Guidelines — Federation and Assertions: https://pages.nist.gov/800-63-3/sp800-63c.html
-- FIPS 140-3 — Security Requirements for Cryptographic Modules: https://csrc.nist.gov/publications/detail/fips/140/3/final
+- FIPS 140-3 — Security Requirements for Cryptographic Modules: https://csrc.nist.gov/pubs/fips/140-3/final

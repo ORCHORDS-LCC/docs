@@ -100,4 +100,4 @@ Rollback of a decommission is possible only if the device is still reachable and
 - `SECRET_ROTATION_PLAYBOOK.md`
 - `INCIDENT_POSTMORTEM_REVIEW_PLAYBOOK.md`
 - ETSI EN 303 645 (Provision 11 — delete user data): `https://www.etsi.org/deliver/etsi_en/303600_303699/303645/`
-- NIST SP 800-88 Rev. 1 (Media Sanitization): `https://csrc.nist.gov/publications/detail/sp/800-88/rev-1/final`
+- NIST SP 800-88 Rev. 1 (Media Sanitization): `https://csrc.nist.gov/pubs/sp/800/88/r1/final`

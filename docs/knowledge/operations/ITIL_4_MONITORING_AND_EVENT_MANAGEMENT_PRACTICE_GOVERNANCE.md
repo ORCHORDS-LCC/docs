@@ -51,6 +51,6 @@ This article is part of the operations leaf and complements the incident managem
 
 - AXELOS, *ITIL Foundation, ITIL 4 edition* (2019), monitoring and event management practice: https://www.axelos.com/certifications/itil-service-management
 - ITIL 4 Practices — Monitoring and Event Management: https://www.axelos.com/certifications/itil-service-management/itil-4-practices
-- NIST SP 800-137 — Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-137/final
+- NIST SP 800-137 — Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/137/final
 - Google SRE Workbook, Chapter 5 — Alerting on SLOs: https://sre.google/workbook/alerting-on-slos/
 - OpenTelemetry documentation — Semantic conventions: https://opentelemetry.io/docs/specs/semconv/

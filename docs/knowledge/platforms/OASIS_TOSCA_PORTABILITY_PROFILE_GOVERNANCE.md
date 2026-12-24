@@ -54,4 +54,4 @@ This article is part of the platforms leaf. Cross-reference: `OASIS_TOSCA_SIMPLE
 - OASIS — TOSCA Version 2.0: https://docs.oasis-open.org/tosca/TOSCA/v2.0/TOSCA-v2.0.html
 - OASIS — TOSCA elevation to OASIS Open (CAMP/TOSCA interoperability): https://www.oasis-open.org/committees/tosca/
 - ISO/IEC 22123-3:2023 — Cloud computing — Part 3: Interoperability: https://www.iso.org/standard/85749.html
-- NIST SP 800-145 — The NIST Definition of Cloud Computing: https://csrc.nist.gov/publications/detail/sp/800-145/final
+- NIST SP 800-145 — The NIST Definition of Cloud Computing: https://csrc.nist.gov/pubs/sp/800/145/final

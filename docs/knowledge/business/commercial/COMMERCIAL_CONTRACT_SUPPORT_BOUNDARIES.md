@@ -43,4 +43,4 @@ Support boundaries allocate commercial obligations and do not override mandatory
 ## Canonical sources
 
 - Federal Trade Commission, *Business guidance — warranties and service contracts resources*: https://www.ftc.gov/business-guidance/resources
-- National Institute of Standards and Technology, *NIST SP 800-137 Information Security Continuous Monitoring* (operational monitoring discipline referenced for boundary measurement practice): https://csrc.nist.gov/publications/detail/sp/800-137/final
+- National Institute of Standards and Technology, *NIST SP 800-137 Information Security Continuous Monitoring* (operational monitoring discipline referenced for boundary measurement practice): https://csrc.nist.gov/pubs/sp/800/137/final

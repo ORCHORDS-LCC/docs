@@ -370,7 +370,7 @@ file /tmp/export.sql
 ## Sources
 
 - GDPR Article 17 — Right to Erasure — https://gdpr-info.eu/art-17-gdpr/
-- NIST SP 800-188: De-Identifying Government Datasets — https://csrc.nist.gov/publications/detail/sp/800-188/final
+- NIST SP 800-188: De-Identifying Government Datasets — https://csrc.nist.gov/pubs/sp/800/188/final
 - Cloudflare D1 architecture — https://developers.cloudflare.com/d1/reference/database-engine/
 - SQLite WAL mode — https://www.sqlite.org/wal.html
 - Web Crypto API AES-GCM — https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/encrypt#aes-gcm

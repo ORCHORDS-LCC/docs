@@ -45,4 +45,4 @@ This article summarizes project-neutral platform use of NIST SP 800-210. It does
 
 ## Canonical sources
 
-- NIST SP 800-210 — General Information for Cloud Computing Auditing: https://csrc.nist.gov/publications/detail/sp/800-210/final
+- NIST SP 800-210 — General Information for Cloud Computing Auditing: https://csrc.nist.gov/pubs/sp/800/210/final

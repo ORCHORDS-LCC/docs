@@ -45,5 +45,5 @@ This article summarizes project-neutral platform use of NIST SP 800-53 r5 inheri
 
 ## Canonical sources
 
-- NIST SP 800-53 r5 — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+- NIST SP 800-53 r5 — Security and Privacy Controls for Information Systems and Organizations: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - FedRAMP — Authorization Boundary and Inheritance: https://www.fedramp.gov/

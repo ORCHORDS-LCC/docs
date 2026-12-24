@@ -53,5 +53,5 @@ This article is part of the security leaf. Cross-reference: `ISO_IEC_27032_1_202
 - ISO/IEC 27032:2023 — Cybersecurity and privacy protection — Guidance for cybersecurity: https://www.iso.org/obp/ui/#iso:std:iso-iec:27032:ed-2
 - ISO/IEC 27001:2022 — Information security management systems — Requirements: https://www.iso.org/obp/ui/#iso:std:iso-iec:27001:ed-3
 - ISO/IEC 27002:2022 — Information security controls: https://www.iso.org/obp/ui/#iso:std:iso-iec:27002:ed-4
-- NIST SP 800-53 Rev 5 — Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/rev-5/final
+- NIST SP 800-53 Rev 5 — Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - ENISA — Threat Landscape: https://www.enisa.europa.eu/topics/cyber-threats/threat-landscape

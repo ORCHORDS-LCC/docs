@@ -357,4 +357,4 @@ curl -s \
 - https://developers.cloudflare.com/workers/configuration/secrets/
 - https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/secrets/
 - https://developers.cloudflare.com/workers/runtime-apis/handlers/scheduled/
-- https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final
+- https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final

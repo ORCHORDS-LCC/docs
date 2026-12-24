@@ -39,5 +39,5 @@ This article summarizes project-neutral engineering use of NIST SP 800-39. It do
 
 ## Canonical sources
 
-- NIST SP 800-39 — Managing Information Security Risk: Organization, Mission, and Information System View: https://csrc.nist.gov/publications/detail/sp/800-39/final
-- NIST SP 800-30 r1 — Guide for Conducting Risk Assessments: https://csrc.nist.gov/publications/detail/sp/800-30/rev-1/final
+- NIST SP 800-39 — Managing Information Security Risk: Organization, Mission, and Information System View: https://csrc.nist.gov/pubs/sp/800/39/final
+- NIST SP 800-30 r1 — Guide for Conducting Risk Assessments: https://csrc.nist.gov/pubs/sp/800/30/r1/final

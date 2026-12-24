@@ -61,5 +61,5 @@ Retirements take several forms and each is handled with an appropriate combinati
 
 - IETF, RFC 8594, "The Sunset DNS RR Type" and RFC 8996, "Deprecating TLS 1.0 and TLS 1.1," on graceful retirement of cryptographic artifacts: https://www.rfc-editor.org/rfc/rfc8594.html
 - ISO/IEC 20000-1:2018, "Service management," requirements for service retirement and transition: https://www.iso.org/standard/70636.html
-- NIST SP 800-57 Part 1 Rev. 5, "Recommendation for Key Management," on cryptographic key retirement and revocation: https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final
+- NIST SP 800-57 Part 1 Rev. 5, "Recommendation for Key Management," on cryptographic key retirement and revocation: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - Project Management Institute, "A Guide to the Project Management Body of Knowledge (PMBOK Guide)," 7th edition, project closure practices: https://www.pmi.org/pmbok-guide-standards

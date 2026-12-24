@@ -43,6 +43,6 @@ The loop depends on the receiving area's genuine capacity; governance can force 
 ## Canonical sources
 
 - [ISO 9001 Quality management](https://www.iso.org/iso-9001-quality-management.html) — corrective action, effectiveness verification, and records discipline.
-- [NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — follow-up, lessons-learned, and verification structure for recurring-problem handling.
+- [NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r2/final) — follow-up, lessons-learned, and verification structure for recurring-problem handling.
 
 Local procedures should track the edition in force and be reviewed when the authority replaces it.

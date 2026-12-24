@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-204A (December 2019) — Building Secure Microservices-based Applications; NIST SP 800-204B (April 2022) — Attribute-based Access Control for Microservices-based Applications; NIST SP 800-204C (October 2022) — Implementation of DevSecOps for a Microservices-based Application; NIST SP 800-204D (April 2024) — Microservices-based Application Security; https://csrc.nist.gov/publications/detail/sp/800-204a/final
+source: NIST SP 800-204A (December 2019) — Building Secure Microservices-based Applications; NIST SP 800-204B (April 2022) — Attribute-based Access Control for Microservices-based Applications; NIST SP 800-204C (October 2022) — Implementation of DevSecOps for a Microservices-based Application; NIST SP 800-204D (April 2024) — Microservices-based Application Security; https://csrc.nist.gov/pubs/sp/800/204/a/final
 ---
 
 # NIST SP 800-204D Microservices Security Governance
@@ -27,7 +27,7 @@ NIST SP 800-204 is the canonical reference for microservices security in the US 
 - **NIST SP 800-204D** — Microservices-based Application Security (April 2024).
 - No additional SP 800-204 series part had been published or drafted as of December 2026; the published parts are 800-204 (August 2019), 800-204A (December 2019), 800-204B (April 2022), 800-204C (October 2022) and 800-204D (April 2024).
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-204a/final`.
+References: `https://csrc.nist.gov/pubs/sp/800/204/a/final`.
 
 ## Microservices architecture tenets
 
@@ -115,8 +115,8 @@ Every 180 days:
 
 ## Sources
 
-- NIST SP 800-204A: `https://csrc.nist.gov/publications/detail/sp/800-204a/final`
-- NIST SP 800-204B: `https://csrc.nist.gov/publications/detail/sp/800-204b/final`
-- NIST SP 800-204C: `https://csrc.nist.gov/publications/detail/sp/800-204c/final`
+- NIST SP 800-204A: `https://csrc.nist.gov/pubs/sp/800/204/a/final`
+- NIST SP 800-204B: `https://csrc.nist.gov/pubs/sp/800/204/b/final`
+- NIST SP 800-204C: `https://csrc.nist.gov/pubs/sp/800/204/c/final`
 - NIST SP 800-204D: `https://csrc.nist.gov/pubs/sp/800/204/d/final`
 - NIST SP 800-204 (parent landing page): `https://csrc.nist.gov/publications/sp800`

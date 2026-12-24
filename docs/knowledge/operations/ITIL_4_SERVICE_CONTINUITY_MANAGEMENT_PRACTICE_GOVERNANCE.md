@@ -51,6 +51,6 @@ This article is part of the operations leaf and pairs with incident management a
 
 - AXELOS, *ITIL Foundation, ITIL 4 edition* (2019), service continuity management practice: https://www.axelos.com/certifications/itil-service-management
 - ISO 22301:2019 — Security and resilience — Business continuity management systems — Requirements: https://www.iso.org/standard/75106.html
-- NIST SP 800-34 Rev 1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/publications/detail/sp/800-34/rev-1/final
-- NIST SP 800-184 — Guide for Cybersecurity Event Recovery: https://csrc.nist.gov/publications/detail/sp/800-184/final
+- NIST SP 800-34 Rev 1 — Contingency Planning Guide for Federal Information Systems: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+- NIST SP 800-184 — Guide for Cybersecurity Event Recovery: https://csrc.nist.gov/pubs/sp/800/184/final
 - ISO/TS 22317:2021 — Security and resilience — Business continuity management systems — Guidelines for business impact analysis: https://www.iso.org/standard/79000.html

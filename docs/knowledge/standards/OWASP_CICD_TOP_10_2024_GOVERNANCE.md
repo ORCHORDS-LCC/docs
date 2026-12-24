@@ -81,4 +81,4 @@ The 2024 list supersedes the 2022 draft and aligns with the SLSA v1.0 build leve
 - Quarterly: confirm the third-party services register is current.
 - Annually: re-test the credential-hygiene and PBAC controls with a tabletop exercise.
 
-References: `https://owasp.org/www-project-top-10-ci-cd-security-risks/`, `https://slsa.dev/`, `https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final`, `https://docs.sigstore.dev/`, `https://github.com/notaryproject/specifications`.
+References: `https://owasp.org/www-project-top-10-ci-cd-security-risks/`, `https://slsa.dev/`, `https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final`, `https://docs.sigstore.dev/`, `https://github.com/notaryproject/specifications`.

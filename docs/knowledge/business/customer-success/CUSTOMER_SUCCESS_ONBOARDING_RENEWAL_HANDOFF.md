@@ -42,7 +42,7 @@ The packet reflects a point in time; it does not substitute for continuous monit
 
 ## Canonical sources
 
-- [NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — coordination, evidence preservation, and role-separation discipline transferable to account transitions.
+- [NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r2/final) — coordination, evidence preservation, and role-separation discipline transferable to account transitions.
 - [ISO 9001 Quality management](https://www.iso.org/iso-9001-quality-management.html) — documented information, retention, and control of records underpinning the packet archive.
 
 Local procedure owners should confirm the edition in force and review when the authority replaces it.

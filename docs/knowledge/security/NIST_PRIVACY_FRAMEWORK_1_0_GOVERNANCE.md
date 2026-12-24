@@ -57,6 +57,6 @@ This article is part of the security leaf. Cross-reference: `ISO_IEC_29134_2023_
 - NIST Privacy Framework v1.0 — A Tool for Improving Privacy through Enterprise Risk Management (archived): https://www.nist.gov/privacy-framework
 - NIST Privacy Framework 1.1 (current, NIST CSWP 40, 8 December 2026): https://doi.org/10.6028/NIST.CSWP.40
 - NIST Privacy Framework — Core and Profiles documentation: https://pages.nist.gov/privacy-framework/
-- NIST SP 800-37 Rev 2 — Risk Management Framework (integration model): https://csrc.nist.gov/pubs/sp/800/37/rev-2/final
+- NIST SP 800-37 Rev 2 — Risk Management Framework (integration model): https://csrc.nist.gov/pubs/sp/800/37/r2/final
 - NIST AI Risk Management Framework 1.0: https://www.nist.gov/itl/ai-risk-management-framework
 - ISO/IEC 27701:2019 — Privacy information management: https://www.iso.org/obp/ui/#iso:std:iso-iec:27701:ed-1

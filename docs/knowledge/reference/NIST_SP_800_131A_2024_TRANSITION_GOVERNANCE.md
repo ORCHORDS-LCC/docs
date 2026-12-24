@@ -45,4 +45,4 @@ This article summarizes project-neutral reference use of NIST SP 800-131A. It do
 
 ## Canonical sources
 
-- NIST SP 800-131A — Recommendation for Cryptographic Algorithm and Key Length Transitions: https://csrc.nist.gov/publications/detail/sp/800-131a/rev-2/final
+- NIST SP 800-131A — Recommendation for Cryptographic Algorithm and Key Length Transitions: https://csrc.nist.gov/pubs/sp/800/131/a/r2/final

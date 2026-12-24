@@ -49,10 +49,10 @@ The shared secret Z is an intermediate value: uniform enough for key derivation,
 
 ## Canonical sources
 
-- NIST SP 800-56A Rev 2, *Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/56a/r2/final
-- NIST SP 800-56B Rev 2, *Recommendation for Pair-Wise Key Establishment Using Integer Factorization Cryptography* (RSA counterpart): https://csrc.nist.gov/pubs/sp/800/56b/r2/final
-- NIST SP 800-56C Rev 2, *Recommendation for Key-Derivation Methods in Key Establishment Schemes*: https://csrc.nist.gov/pubs/sp/800/56c/r2/final
+- NIST SP 800-56A Rev 2, *Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/56/a/r2/final
+- NIST SP 800-56B Rev 2, *Recommendation for Pair-Wise Key Establishment Using Integer Factorization Cryptography* (RSA counterpart): https://csrc.nist.gov/pubs/sp/800/56/b/r2/final
+- NIST SP 800-56C Rev 2, *Recommendation for Key-Derivation Methods in Key Establishment Schemes*: https://csrc.nist.gov/pubs/sp/800/56/c/r2/final
 - RFC 7748, *Elliptic Curves for Security* (RFC Editor): https://www.rfc-editor.org/rfc/rfc7748
-- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/57/part1/r5/final
+- NIST SP 800-57 Part 1 Rev 5, *Key Management Guidance* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 
 Sources were verified on September 2, 2026.

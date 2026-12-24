@@ -87,8 +87,8 @@ The publication also does not, on its own, guarantee that an organization has im
 ## Canonical sources
 
 - NIST SP 800-207 — *Zero Trust Architecture*, final, August 11, 2020: https://doi.org/10.6028/NIST.SP.800-207
-- NIST Computer Security Resource Center landing page for SP 800-207: https://csrc.nist.gov/publications/detail/sp/800-207/final
-- NIST SP 800-207A — *A Zero Trust Architecture Model for Access Control in Cloud-Native Applications in Multi-Location Environments* (companion publication for cloud-native environments): https://csrc.nist.gov/publications/detail/sp/800-207a/final
+- NIST Computer Security Resource Center landing page for SP 800-207: https://csrc.nist.gov/pubs/sp/800/207/final
+- NIST SP 800-207A — *A Zero Trust Architecture Model for Access Control in Cloud-Native Applications in Multi-Location Environments* (companion publication for cloud-native environments): https://csrc.nist.gov/pubs/sp/800/207/a/final
 
 ## Scope note
 

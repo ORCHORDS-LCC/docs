@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-61 Rev. 2 (August 2012) — Computer Security Incident Handling Guide; https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final
+source: NIST SP 800-61 Rev. 2 (August 2012) — Computer Security Incident Handling Guide; https://csrc.nist.gov/pubs/sp/800/61/r2/final
 ---
 
 # NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide Governance
@@ -24,7 +24,7 @@ NIST SP 800-61 is the de-facto incident handling guide for US federal agencies a
 - **NIST SP 800-61 Rev. 2** — Computer Security Incident Handling Guide (August 2012).
 - Note: SP 800-61 Rev. 3 is in development (2026-09 status: draft). The current card tracks Rev. 2; a Rev. 3 card will follow when published.
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final`.
+References: `https://csrc.nist.gov/pubs/sp/800/61/r2/final`.
 
 ## Four-phase process
 
@@ -110,7 +110,7 @@ Every 180 days:
 
 ## Sources
 
-- NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final`
-- NIST SP 800-184 (Guide for Cybersecurity Event Recovery): `https://csrc.nist.gov/publications/detail/sp/800-184/final`
+- NIST SP 800-61 Rev. 2: `https://csrc.nist.gov/pubs/sp/800/61/r2/final`
+- NIST SP 800-184 (Guide for Cybersecurity Event Recovery): `https://csrc.nist.gov/pubs/sp/800/184/final`
 - CISA Incident Response: `https://www.cisa.gov/incident-response`
 - ENISA CSIRT services: `https://www.enisa.europa.eu/topics/csirt-cert-services`

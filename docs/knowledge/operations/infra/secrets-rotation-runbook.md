@@ -17,7 +17,7 @@ procedure. Without one, you either:
 - Rotate ad-hoc (forget a step, system goes down for hours)
 
 **Source:** NIST SP 800-57 (Key management recommendations):
-https://csrc.nist.gov/publications/detail/sp/800-57-part-1-rev-5/final
+https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 
 ## Fix
 A 7-step rotation runbook:
@@ -92,5 +92,5 @@ For each environment (dev, staging, prod):
 ## Related
 - `security/gitleaks-cloudflare-webhook.md` (prevent the leak)
 - `github/pat-self-merge-workaround.md` (uses a PAT — rotate after)
-- NIST SP 800-57: https://csrc.nist.gov/publications/detail/sp/800-57-part-1-rev-5/final
+- NIST SP 800-57: https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final
 - GH fine-grained PAT: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens

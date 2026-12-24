@@ -51,7 +51,7 @@ This article is part of the security leaf. Cross-reference: `SYSTEM_PLAN_SECURIT
 ## Canonical sources
 
 - NIST SP 800-171 Rev 3 — Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations (May 2024): https://csrc.nist.gov/pubs/sp/800/171/r3/final
-- NIST SP 800-171A Rev 3 — Assessing Security Requirements for CUI: https://csrc.nist.gov/pubs/sp/800/171a/r3/final
-- NIST SP 800-53 Rev 5 — Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/rev-5/final
+- NIST SP 800-171A Rev 3 — Assessing Security Requirements for CUI: https://csrc.nist.gov/pubs/sp/800/171/a/r3/final
+- NIST SP 800-53 Rev 5 — Security and Privacy Controls: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - NARA — CUI Registry: https://www.archives.gov/cui
 - DoD CMMC — Cybersecurity Maturity Model Certification: https://dodcio.defense.gov/cmmc/

@@ -71,7 +71,7 @@ If the session is interrupted unexpectedly, if the agent loses visibility into w
 
 ## Canonical sources
 
-- NIST SP 800-46 Rev. 2, *Guide to Enterprise Telework, Remote Access, and Bring Your Own Device (BYOD) Security*, https://csrc.nist.gov/publications/detail/sp/800-46/rev-2/final
+- NIST SP 800-46 Rev. 2, *Guide to Enterprise Telework, Remote Access, and Bring Your Own Device (BYOD) Security*, https://csrc.nist.gov/pubs/sp/800/46/r2/final
 - ISO/IEC 27001:2022, Information security management — Requirements, https://www.iso.org/standard/27001
-- NIST SP 800-53 Rev. 5, *AC-17 Remote Access* and *SC-15 Collaborative Computing Devices*, https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+- NIST SP 800-53 Rev. 5, *AC-17 Remote Access* and *SC-15 Collaborative Computing Devices*, https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 - European Data Protection Board, *Guidelines 05/2020 on consent under Regulation 2016/679*, https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en

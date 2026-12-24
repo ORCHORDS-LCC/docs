@@ -318,7 +318,7 @@ wrangler d1 execute DB --command \
 
 ## Sources
 
-- NIST SP 800-188 (2nd Public Draft, 2022): https://csrc.nist.gov/publications/detail/sp/800-188/draft
+- NIST SP 800-188 (2nd Public Draft, 2022): https://csrc.nist.gov/pubs/sp/800/188/3pd
 - NIST Privacy Framework: https://www.nist.gov/privacy-framework
 - Sweeney (1997) — k-anonymity: https://dataprivacylab.org/dataprivacy/projects/kanonymity/
 - Machanavajjhala et al. (2006) — l-diversity: https://doi.org/10.1145/1217299.1217302

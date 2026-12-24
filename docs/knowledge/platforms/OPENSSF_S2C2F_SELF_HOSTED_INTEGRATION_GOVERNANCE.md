@@ -52,6 +52,6 @@ This article is part of the platforms leaf. Cross-reference: `OPENSSF_SCORECARD_
 
 - OpenSSF S2C2F — Secure Supply Chain Consumption Framework: https://github.com/ossf/s2c2f
 - OpenSSF — Secure Supply Chain Consumption Framework specification: https://ossf.github.io/s2c2f/
-- NIST SP 800-218 — Secure Software Development Framework (SSDF): https://csrc.nist.gov/publications/detail/sp/800-218/final
+- NIST SP 800-218 — Secure Software Development Framework (SSDF): https://csrc.nist.gov/pubs/sp/800/218/final
 - SLSA v1.0 — Supply-chain Levels for Software Artifacts: https://slsa.dev/
 - OpenSSF Scorecard: https://securityscorecards.dev/

@@ -128,7 +128,7 @@ Every 180 days:
 
 - SLSA: `https://slsa.dev/`
 - SLSA v1.0 spec: `https://slsa.dev/spec/v1.0/`
-- NIST SP 800-218 SSDF: `https://csrc.nist.gov/publications/detail/sp/800-218/final`
+- NIST SP 800-218 SSDF: `https://csrc.nist.gov/pubs/sp/800/218/final`
 - in-toto: `https://in-toto.io/`
 - Sigstore cosign: `https://github.com/sigstore/cosign`
 - SLSA verifier: `https://github.com/slsa-framework/slsa-verifier`

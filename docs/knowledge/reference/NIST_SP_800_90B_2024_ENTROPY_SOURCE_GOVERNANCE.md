@@ -43,4 +43,4 @@ This article summarizes project-neutral reference use of NIST SP 800-90B. It doe
 
 ## Canonical sources
 
-- NIST SP 800-90B — Recommendation for the Entropy Sources Used for Random Bit Generation: https://csrc.nist.gov/publications/detail/sp/800-90b/final
+- NIST SP 800-90B — Recommendation for the Entropy Sources Used for Random Bit Generation: https://csrc.nist.gov/pubs/sp/800/90/b/final

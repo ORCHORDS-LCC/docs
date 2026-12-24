@@ -147,5 +147,5 @@ Every 180 days:
 
 - NIST CSF 2.0: `https://www.nist.gov/cyberframework`
 - NIST CSF 2.0 Reference Tool: `https://csrc.nist.gov/Projects/cybersecurity-framework`
-- NIST SP 800-53 Rev. 5: `https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final`
-- NIST SP 800-53B (Control Baselines): `https://csrc.nist.gov/publications/detail/sp/800-53b/final`
+- NIST SP 800-53 Rev. 5: `https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final`
+- NIST SP 800-53B (Control Baselines): `https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final`

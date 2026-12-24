@@ -56,7 +56,7 @@ The label identifies what the key is for; the context binds instance-specific da
 - NIST SP 800-108 Rev 1, *Recommendation for Key Derivation Using Pseudorandom Functions* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/108/upd1/final
 - RFC 5869, *HMAC-based Extract-and-Expand Key Derivation Function (HKDF)* (RFC Editor, IETF counterpart): https://www.rfc-editor.org/rfc/rfc5869
 - NIST SP 800-132, *Recommendation for Password-Based Key Derivation* (NIST CSRC): https://csrc.nist.gov/pubs/sp/800/132/final
-- NIST SP 800-56C Rev 2, *Recommendation for Key-Derivation Methods in Key Establishment Schemes*: https://csrc.nist.gov/pubs/sp/800/56c/r2/final
+- NIST SP 800-56C Rev 2, *Recommendation for Key-Derivation Methods in Key Establishment Schemes*: https://csrc.nist.gov/pubs/sp/800/56/c/r2/final
 - NIST — ACVP KDF validation: https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program
 
 Sources were verified on September 2, 2026.

@@ -6,7 +6,7 @@ classification: public
 last-reviewed: 2026-09-05
 review-cycle: 180 days
 next-review: 2027-03-04
-source: NIST SP 800-53 Rev. 5 (September 2020) — Security and Privacy Controls for Information Systems and Organizations; https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final
+source: NIST SP 800-53 Rev. 5 (September 2020) — Security and Privacy Controls for Information Systems and Organizations; https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 ---
 
 # NIST SP 800-53 Rev. 5 Security and Privacy Controls Governance
@@ -26,7 +26,7 @@ NIST SP 800-53 Rev. 5 is the canonical US federal security-and-privacy control c
 - **NIST SP 800-53A Rev. 5** (January 2022) — assessment procedures.
 - **NIST SP 800-53 Rev. 5 Errata** (updates).
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final`, `https://csrc.nist.gov/publications/detail/sp/800-53b/final`.
+References: `https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final`, `https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final`.
 
 ## 20 control families
 
@@ -65,7 +65,7 @@ NIST SP 800-53B defines baselines for:
 
 Each baseline selects a subset of controls and assignments.
 
-References: `https://csrc.nist.gov/publications/detail/sp/800-53b/final`.
+References: `https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final`.
 
 ## Privacy controls (PT family)
 
@@ -132,7 +132,7 @@ Every 180 days:
 
 ## Sources
 
-- NIST SP 800-53 Rev. 5: `https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final`
-- NIST SP 800-53B: `https://csrc.nist.gov/publications/detail/sp/800-53b/final`
-- NIST SP 800-53A Rev. 5: `https://csrc.nist.gov/publications/detail/sp/800-53a/rev-5/final`
+- NIST SP 800-53 Rev. 5: `https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final`
+- NIST SP 800-53B: `https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final`
+- NIST SP 800-53A Rev. 5: `https://csrc.nist.gov/pubs/sp/800/53/a/r5/final`
 - NIST OSCAL: `https://pages.nist.gov/OSCAL/`

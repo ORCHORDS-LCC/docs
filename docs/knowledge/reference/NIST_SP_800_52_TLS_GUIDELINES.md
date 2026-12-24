@@ -6,7 +6,7 @@ classification: "public"
 last-reviewed: "2026-09-05"
 review-cycle: "180 days"
 next-review: "2027-03-04"
-source: "NIST SP 800-52 Rev. 2 (August 2019); https://csrc.nist.gov/publications/detail/sp/800-52/rev-2/final"
+source: "NIST SP 800-52 Rev. 2 (August 2019); https://csrc.nist.gov/pubs/sp/800/52/r2/final"
 ---
 
 # NIST SP 800-52 TLS Guidelines
@@ -23,7 +23,7 @@ Reference card for NIST Special Publication 800-52 Revision 2, *Guidelines for t
 | Status | Final; current edition (Rev. 3 in draft as of September 2026) |
 | Supersedes | SP 800-52 Rev. 1 (April 2014) |
 | Companion artifacts | SP 800-131A (algorithm assurance), SP 800-57 (key management), RFC 8446 (TLS 1.3), CA/Browser Forum Baseline Requirements |
-| Source URL | https://csrc.nist.gov/publications/detail/sp/800-52/rev-2/final |
+| Source URL | https://csrc.nist.gov/pubs/sp/800/52/r2/final |
 
 ## Plan
 

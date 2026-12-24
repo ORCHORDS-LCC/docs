@@ -46,5 +46,5 @@ A traceability matrix documents the obligations and their evidence; it does not 
 
 ## Canonical sources
 
-- National Institute of Standards and Technology, *Secure Software Development Framework (SSDF) Version 1.1 — NIST SP 800-218*: https://csrc.nist.gov/publications/detail/sp/800-218/final
+- National Institute of Standards and Technology, *Secure Software Development Framework (SSDF) Version 1.1 — NIST SP 800-218*: https://csrc.nist.gov/pubs/sp/800/218/final
 - National Institute of Standards and Technology, *Cybersecurity Framework*: https://www.nist.gov/cyberframework
