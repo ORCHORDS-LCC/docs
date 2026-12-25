@@ -4,6 +4,71 @@ Date: 2026-08-23 / Author: example.com / Status: production
 
 ---
 
+## Status correction
+
+Earlier revisions of this card stated that the Art. 5 consent exceptions included vital
+interests, public interest and legitimate interest "as interpreted by AAIP Disposición
+11-E/2006", that sensitive data requires "explicit written consent", that every database
+holding data of Argentine residents must be registered, that access is free once per year
+with a 5-business-day response deadline, that Art. 12 requires AAIP to authorise transfers
+to non-adequate countries, and that Art. 31 provides a 5-year registration ban and statutory
+mild/serious/very serious sanction tiers. Corrected on 2026-12-25 against Law 25,326,
+Decree 1558/2001 and AAIP texts:
+
+- **Consent (Art. 5):** consent must be free, express and informed, given in writing or by
+  equivalent means. The only statutory exceptions are (a) data from unrestricted public
+  sources, (b) state functions or a legal obligation, (c) limited lists (name, national ID,
+  tax or social-security ID, occupation, date of birth, address), (d) a contractual,
+  scientific or professional relationship where necessary for its purpose, and (e) financial
+  entities under Law 21,526 (Art. 5(2)). Vital interests, public interest and legitimate
+  interest are not statutory exceptions. Disposición DNPDP 11/2006 is a data-security
+  resolution, not consent guidance.
+- **Sensitive data (Arts. 2 and 7):** racial or ethnic origin, political opinions, religious,
+  philosophical or moral convictions, union membership, health, and sexual life. Sensitive
+  data may be collected only where reasons of general interest are authorised by law or for
+  non-identifiable statistical or scientific purposes (Art. 7(2)); forming files that reveal
+  sensitive data is prohibited except for the narrow Art. 7(3) exceptions. Criminal-record
+  data is restricted to competent public authorities (Art. 7(4)). Explicit written consent
+  is not a general gateway for sensitive data, and biometric and genetic data are not
+  enumerated as sensitive.
+- **Registration (Art. 21):** public files and private files "destined to provide reports"
+  must be registered; Decree 1558/2001 Art. 1 defines the latter as files that exceed
+  exclusively personal use or whose purpose is cession or transfer of personal data. The
+  registry is the RNBD, administered by the DNPDP within AAIP; AAIP is the enforcement
+  authority.
+- **Data subject rights:** access must be answered within **10 calendar days** of formal
+  intimation (Art. 14(2)) and is free at intervals of not less than **six months** unless
+  legitimate interest is shown (Art. 14(3)). Rectification, update and suppression must be
+  carried out within **5 business days** of the claim (Art. 16(2)), with notification to
+  assignees within 5 business days (Art. 16(4)); suppression may be refused where it would
+  harm third-party rights or a legal retention duty applies (Art. 16(5)), and data must be
+  blocked and annotated during verification (Art. 16(6)). There is no general objection
+  right; Art. 27(3) lets a data subject request at any time the removal or blocking of their
+  name from advertising data banks, without a fixed statutory deadline.
+- **International transfers (Art. 12):** transfers to countries or international organisations
+  without adequate protection are prohibited; statutory exceptions are (a) international
+  judicial cooperation, (b) medical data exchange for treatment or epidemiological research,
+  (c) banking or stock-exchange transfers, (d) international treaties, and (e) intelligence
+  cooperation against organised crime, terrorism and drug trafficking (Art. 12(2)). Decree
+  1558/2001 Art. 12 adds explicit consent and public-register exceptions, and provides that
+  adequate protection may derive from law, self-regulation or contractual clauses. AAIP model
+  clauses are set out in Disposición 60-E/2016 (as amended by Resolution 34/2019), Resolution
+  198/2023 (RIPD clauses) and Resolution 188/2026 (Convention 108 clauses); other clauses must
+  be submitted to AAIP for approval within 30 calendar days of signature.
+- **AAIP adequate-country list:** EU and EEA member states, United Kingdom, Switzerland,
+  Guernsey, Jersey, Isle of Man, Faroe Islands, Andorra, New Zealand, Uruguay, Canada (private
+  sector only) and Israel (automated processing only). Japan and South Korea are not listed.
+- **Sanctions (Art. 31):** apercibimiento (warning), suspensión, multa of ARS 1,000 to ARS
+  100,000, clausura or cancelación. There is no 5-year registration ban and the law does not
+  create mild/serious/very serious tiers; Resolución AAIP 126/2024 classifies infractions and
+  grading for Laws 25,326 and 26,951, and Resolución AAIP 244/2022 caps multiple fines for the
+  same conduct at ARS 3M, 10M or 15M depending on the scale.
+- **Reform status:** as of December 2026 no reform has been enacted; the 2023 draft lost
+  parliamentary status and new bills (including 1751-D-2026 and 3397-D-2026) remain in
+  committee without an opinion.
+
+---
+
 ## Symptom / Use-case
 
 example project processes personal data of Argentine users. Argentina's Ley de Protección de Datos Personales N° 25.326 (LPDP, 2000) is enforced by the AAIP (Agencia de Acceso a la Información Pública, formerly DNPDP). Argentina holds **EU adequacy** status, meaning SCCs are not required for EU→AR transfers, and Argentine law itself restricts outbound transfers to countries without equivalent protection. A companion article (`argentina-pdpa-data-localization-workers.md`) covers data localisation only; this article covers the full LPDP compliance posture including consent, data subject rights, sensitive data, database registration, and cross-border transfer obligations.
@@ -14,12 +79,12 @@ example project processes personal data of Argentine users. Argentina's Ley de P
 
 Key LPDP pillars for a pseudonymous social platform:
 
-- **Consent** (Art. 5): must be free, express, and informed. Exceptions: contractual necessity, legal obligation, vital interests, public interest, legitimate interest (as interpreted by AAIP Disposición 11-E/2006).
-- **Sensitive data** (Art. 2 & 7): racial/ethnic origin, political opinions, religious beliefs, union membership, health, sexual life — requires explicit written consent; collection for discriminatory purposes is prohibited.
-- **Database registration** (Art. 21): every database containing personal data of Argentine residents must be registered with AAIP.
-- **Data subject rights** (Art. 14-16): access (free, once per year), rectification/update, deletion (suppresión), objection to processing.
-- **Cross-border transfers** (Art. 12): prohibited to countries without an "adequate" protection level unless AAIP grants an exception.
-- **Sanctions** (Art. 31-39): mild (warning/suspension), serious (fines), very serious (5-year registration ban, database deletion order).
+- **Consent** (Art. 5): must be free, express, and informed, given in writing or by equivalent means. The statutory exceptions are limited to the five cases in Art. 5(2): unrestricted public sources, state functions or legal obligation, limited contact/identity lists, a necessary contractual/scientific/professional relationship, and financial entities under Law 21,526.
+- **Sensitive data** (Art. 2 & 7): racial or ethnic origin, political opinions, religious/philosophical/moral convictions, union membership, health, sexual life. Processable only where general-interest reasons are authorised by law or for non-identifiable statistical/scientific purposes (Art. 7(2)); forming files that reveal sensitive data is prohibited save the narrow Art. 7(3) exceptions. Criminal-record data is restricted to competent public authorities (Art. 7(4)).
+- **Database registration** (Art. 21): public files and private files destined to provide reports — including private files that exceed exclusively personal use or are meant for cession or transfer — must be registered with the RNBD administered by the DNPDP within AAIP. Data held may not go beyond what was declared (Art. 21(3)).
+- **Data subject rights** (Art. 14-16): access within 10 calendar days of formal intimation, free at intervals of not less than six months unless legitimate interest is shown; rectification, update or suppression within 5 business days of the claim, with notification to assignees within 5 business days. Art. 27(3) provides an advertising-database removal/blocking request at any time with no fixed deadline.
+- **Cross-border transfers** (Art. 12): prohibited to countries or international organisations without "adequate" protection unless an Art. 12(2) exception applies or Decree 1558/2001 Art. 12 is satisfied (explicit consent, public-register exception, or adequacy derived from law, self-regulation or contractual clauses — AAIP model clauses or clauses approved by AAIP within 30 days of signature).
+- **Sanctions** (Art. 31): warning, suspension, fine of ARS 1,000–100,000, closure or cancellation; Resolución AAIP 126/2024 grades infractions, and Resolución AAIP 244/2022 caps multiple fines for the same conduct at ARS 3M/10M/15M.
 
 ---
 
@@ -27,9 +92,10 @@ Key LPDP pillars for a pseudonymous social platform:
 
 ```typescript
 // src/ar/database-registry.ts
-// Art. 21 LPDP: every "archivo, registro, base o banco de datos" holding personal
-// data of Argentine residents must be formally registered with AAIP.
-// Registration is done via AAIP's online portal: https://www.argentina.gob.ar/aaip
+// Art. 21 LPDP + Decree 1558/2001 Art. 1: public files and private files "destined to provide
+// reports" (files exceeding exclusively personal use or meant for cession/transfer of personal
+// data) must be registered with the RNBD, administered by the DNPDP within AAIP.
+// Registration is done via AAIP's online portal: https://www.argentina.gob.ar/aaip/datospersonales/tramites
 // This module produces the registration manifest to submit.
 
 export interface RegistrationManifest {
@@ -63,8 +129,11 @@ export function buildRegistrationManifest(): RegistrationManifest {
 
 ```typescript
 // src/ar/consent.ts
-// Consent must be: libre (free), expresa (express), informada (informed).
-// For sensitive data: also written (escrita).
+// Consent must be: libre (free), expresa (express), informada (informed), in writing or by
+// equivalent means (Art. 5(1)). Art. 5(2) lists the only exceptions to consent.
+// Sensitive data is NOT processable on consent alone: Art. 7(2) requires general-interest
+// reasons authorised by law or non-identifiable statistical/scientific purposes; Art. 7(3)
+// prohibits forming files revealing sensitive data except its narrow exceptions.
 
 export interface LPDPConsentRecord {
   account_id: string;
@@ -119,9 +188,12 @@ export async function withdrawConsent(
 
 ```typescript
 // src/ar/art14-access.ts
-// Art. 14: the data subject may request, free of charge, the information held about them.
-// The controller must respond within 5 business days of receipt of the request.
-// The right may be exercised once per calendar year (or at any time if legitimate interest shown).
+// Art. 14(2): the controller must answer an access request within 10 calendar days of
+// formal (fehaciente) intimation.
+// Art. 14(3): access is free at intervals of not less than six months unless the data
+// subject shows a legitimate interest for a shorter interval.
+
+const SIX_MONTHS = 182 * 24 * 3600;
 
 export async function fulfillAccess(
   db: D1Database,
@@ -134,11 +206,10 @@ export async function fulfillAccess(
   ).bind(accountId).first<{ requested_at: number }>();
 
   const now = Math.floor(Date.now() / 1000);
-  const ONE_YEAR = 365 * 24 * 3600;
-  if (lastRequest && now - lastRequest.requested_at < ONE_YEAR) {
+  if (lastRequest && now - lastRequest.requested_at < SIX_MONTHS) {
     return {
-      error: 'annual_limit_reached',
-      next_eligible_at: new Date((lastRequest.requested_at + ONE_YEAR) * 1000).toISOString(),
+      error: 'six_month_limit_reached',
+      next_eligible_at: new Date((lastRequest.requested_at + SIX_MONTHS) * 1000).toISOString(),
     };
   }
 
@@ -157,7 +228,7 @@ export async function fulfillAccess(
 
   return {
     law: 'Argentina LPDP 25.326 Art.14',
-    response_deadline_business_days: 5,
+    response_deadline_calendar_days: 10,
     generated_at: new Date().toISOString(),
     profile,
     consents: consents.results,
@@ -172,6 +243,11 @@ export async function fulfillAccess(
 
 ```typescript
 // src/ar/art15-16-rectification-deletion.ts
+// Art. 16(2): rectification, update or suppression must be carried out within 5 business
+// days of the claim. Art. 16(4): the controller must notify assignees within 5 business days
+// of the rectification or suppression. Art. 16(5): suppression may be refused if it would
+// harm third-party rights or a legal retention obligation applies. Art. 16(6): during
+// verification the data must be blocked and annotated.
 
 export async function rectifyData(
   db: D1Database,
@@ -188,6 +264,11 @@ export async function rectifyData(
     db.prepare(
       `INSERT INTO ar_dsr_log (account_id, right_type, requested_at) VALUES (?, 'rectification', ?)`,
     ).bind(accountId, Math.floor(Date.now() / 1000)),
+    // Art. 16(4): queue notice to assignees; must be sent within 5 business days.
+    db.prepare(
+      `INSERT INTO ar_assignee_notices (account_id, kind, created_at)
+       VALUES (?, 'rectification', ?)`,
+    ).bind(accountId, Math.floor(Date.now() / 1000)),
   ]);
 }
 
@@ -195,12 +276,16 @@ export async function deleteAccount(
   db: D1Database,
   accountId: string,
 ): Promise<{ deleted: boolean; reason?: string }> {
-  // Art. 16 par. 5: deletion may be refused if data is legally required (e.g. court order)
+  // Art. 16(5): suppression may be refused if it would harm third-party rights or a
+  // legal retention obligation applies (e.g. court order); block/annotate meanwhile (Art. 16(6)).
   const hold = await db.prepare(
     `SELECT id FROM legal_holds WHERE account_id = ? LIMIT 1`,
   ).bind(accountId).first();
 
   if (hold) {
+    await db.prepare(
+      `UPDATE accounts SET blocked = 1, blocked_at = ? WHERE id = ?`,
+    ).bind(Math.floor(Date.now() / 1000), accountId).run();
     await db.prepare(
       `INSERT INTO ar_dsr_log (account_id, right_type, requested_at, outcome)
        VALUES (?, 'deletion', ?, 'refused_legal_hold')`,
@@ -219,6 +304,11 @@ export async function deleteAccount(
     db.prepare(
       `INSERT INTO deletion_audit (account_id, law, ts) VALUES (?, 'AR-LPDP-25326', ?)`,
     ).bind(accountId, Math.floor(Date.now() / 1000)),
+    // Art. 16(4): queue notice to assignees; must be sent within 5 business days.
+    db.prepare(
+      `INSERT INTO ar_assignee_notices (account_id, kind, created_at)
+       VALUES (?, 'suppression', ?)`,
+    ).bind(accountId, Math.floor(Date.now() / 1000)),
   ]);
   return { deleted: true };
 }
@@ -230,28 +320,43 @@ export async function deleteAccount(
 
 ```typescript
 // src/ar/transfer-guard.ts
-// Art. 12 LPDP: international transfer is prohibited to countries without
-// "adequate protection" (equivalent to Argentine law) or AAIP exception.
-// Argentina itself has EU adequacy, so EU→AR flows are fine.
-// AR→third-country requires checking AAIP's approved country list.
+// Art. 12(1) LPDP: transfers to countries, international or supranational organisations
+// without adequate protection are prohibited. Art. 12(2) exceptions are only:
+//   (a) international judicial cooperation; (b) medical data exchange for treatment or
+//   epidemiological research; (c) banking/stock-exchange transfers; (d) international
+//   treaties; (e) intelligence cooperation against organised crime, terrorism and drug
+//   trafficking.
+// Decree 1558/2001 Art. 12 adds explicit consent and public-register exceptions, and lets
+// adequacy derive from law, self-regulation or contractual clauses (AAIP model clauses —
+// Disposición 60-E/2016, Resolution 198/2023, Resolution 188/2026 — or clauses submitted to
+// AAIP for approval within 30 calendar days of signature).
+// Argentina itself has EU adequacy, so EU→AR flows are covered by Decision 2003/490/EC.
 
-// AAIP Disposición 60-E/2016 — countries recognised as adequate by AAIP
+// AAIP adequate-country list (Disposición DNPDP 60/2016 as amended by Resolution AAIP 34/2019):
+// EU/EEA member states, UK, Switzerland, Guernsey, Jersey, Isle of Man, Faroe Islands,
+// Andorra, New Zealand, Uruguay, Canada (private sector only), Israel (automated processing
+// only). Japan and South Korea are NOT listed.
 const AAIP_ADEQUATE_COUNTRIES = new Set([
-  'EU', 'EEA', 'CH', 'IL', 'CA', 'NZ', 'JP', 'KR', 'UK',
+  'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE',
+  'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE',
+  'IS', 'LI', 'NO',
+  'GB', 'CH', 'GG', 'JE', 'IM', 'FO', 'AD', 'NZ', 'UY', 'CA', 'IL',
 ]);
 
 export interface TransferContext {
   destinationIso2: string;
-  hasDpa: boolean;         // Data Processing Agreement with AAIP-approved SCCs
-  hasAaipExemption: boolean;
+  hasModelClauses: boolean;   // AAIP model clauses or clauses approved by AAIP within 30 days
+  hasExplicitConsent: boolean; // Decree 1558/2001 Art. 12 exception
+  hasArt12Exception: boolean;  // Art. 12(2)(a)-(e)
 }
 
 export function assertTransferLawful(ctx: TransferContext): void {
   if (AAIP_ADEQUATE_COUNTRIES.has(ctx.destinationIso2)) return;
-  if (ctx.hasDpa) return;
-  if (ctx.hasAaipExemption) return;
+  if (ctx.hasArt12Exception) return;
+  if (ctx.hasExplicitConsent) return;
+  if (ctx.hasModelClauses) return;
   throw new Error(
-    `AR LPDP Art. 12 — Transfer to ${ctx.destinationIso2} prohibited without AAIP approval or DPA.`,
+    `AR LPDP Art. 12 — transfer to ${ctx.destinationIso2} requires adequacy, an Art. 12(2) exception, explicit consent under Decree 1558/2001 Art. 12, or AAIP model clauses/approval.`,
   );
 }
 
@@ -259,7 +364,7 @@ export async function logCrossBorderTransfer(
   db: D1Database,
   accountId: string,
   destination: string,
-  basis: string,
+  basis: 'adequacy' | 'art12_exception' | 'explicit_consent' | 'contractual_clauses',
 ): Promise<void> {
   await db.prepare(
     `INSERT INTO ar_cross_border_log (account_id, destination, basis, ts)
@@ -270,34 +375,33 @@ export async function logCrossBorderTransfer(
 
 ---
 
-## 6 — Objection Right (Art. 27 par. 3) and AAIP Complaint Intake
+## 6 — Advertising-Database Removal Requests (Art. 27 par. 3)
 
 ```typescript
-// src/ar/objection.ts
-// Art. 27(3): data subjects may object to processing for marketing/profiling.
-// Controller must cease processing within 5 business days of objection.
+// src/ar/advertising-removal.ts
+// Art. 27(3): a data subject may request at any time the removal or blocking of their name
+// from advertising data banks. Law 25,326 sets no statutory deadline for responding; do not
+// present an internal SLA as a statutory deadline. The right applies to advertising data
+// banks, not to every processing purpose.
 
-export async function recordObjection(
+export async function recordAdvertisingRemoval(
   db: D1Database,
   accountId: string,
-  purpose: string,
 ): Promise<void> {
-  const deadline = Math.floor(Date.now() / 1000) + 5 * 24 * 3600; // 5 calendar days
   await db.prepare(
-    `INSERT INTO ar_objections (account_id, purpose, objected_at, cease_by)
-     VALUES (?, ?, ?, ?)`,
-  ).bind(accountId, purpose, Math.floor(Date.now() / 1000), deadline).run();
+    `INSERT INTO ar_advertising_removals (account_id, requested_at)
+     VALUES (?, ?)`,
+  ).bind(accountId, Math.floor(Date.now() / 1000)).run();
 }
 
-export async function processingAllowed(
+export async function advertisingAllowed(
   db: D1Database,
   accountId: string,
-  purpose: string,
 ): Promise<boolean> {
-  const objection = await db.prepare(
-    `SELECT id FROM ar_objections WHERE account_id = ? AND purpose = ? LIMIT 1`,
-  ).bind(accountId, purpose).first();
-  return !objection;
+  const removal = await db.prepare(
+    `SELECT id FROM ar_advertising_removals WHERE account_id = ? LIMIT 1`,
+  ).bind(accountId).first();
+  return !removal;
 }
 ```
 
@@ -305,19 +409,19 @@ export async function processingAllowed(
 
 ## Anti-patterns
 
-- **Omitting database registration**: AAIP actively audits registered databases; operating an unregistered database is itself a violation independent of any data breach.
-- **Using opt-out consent for sensitive data**: Health, sexual life, political opinion data requires opt-in (explicit written consent). A pre-ticked checkbox is unlawful.
-- **Transferring to non-adequate countries without AAIP exception**: Unlike GDPR SCCs which are self-certifying, LPDP Art. 12 requires AAIP to explicitly authorise transfers to non-adequate countries or that the receiving country's law provides equivalent protection.
-- **Ignoring the 5-business-day response window for DSR**: GDPR practitioners often default to 30 days; Argentina's window is shorter for access (5 days) and objections (5 days to cease processing).
+- **Omitting database registration**: files within Art. 21 and Decree 1558/2001 Art. 1 must be registered with the RNBD; holding data beyond what was declared is itself a violation (Art. 21(3)).
+- **Treating consent as sufficient for sensitive data**: Art. 7(2) permits sensitive data only for general-interest reasons authorised by law or non-identifiable statistical/scientific purposes; Art. 7(3) prohibits forming files revealing sensitive data except its narrow exceptions. A pre-ticked checkbox is unlawful regardless.
+- **Treating AAIP approval as the only transfer route**: Art. 12(2) exceptions and Decree 1558/2001 Art. 12 (explicit consent, public register) and AAIP model clauses also provide routes, but non-model clauses require AAIP approval within 30 calendar days of signature.
+- **Ignoring the statutory clocks**: access is 10 calendar days from formal intimation; rectification/update/suppression is 5 business days from the claim, with assignee notice within 5 business days. There is no general 5-day deadline for access and no general objection right.
 
 ---
 
 ## Gotchas
 
-- **Annual access limit**: Art. 14 allows only one free access request per year unless the data subject demonstrates legitimate interest for more frequent requests.
-- **Sensitive data includes trade union membership**: Relevant if example project hosts labour-activism discussions and users identify themselves as members.
+- **Six-month access interval**: Art. 14(3) makes access free at intervals of not less than six months unless the data subject shows legitimate interest for a shorter interval.
+- **Sensitive data includes union membership and racial/ethnic origin**: relevant if example project hosts labour-activism or political discussions. Criminal-record data is restricted to competent public authorities (Art. 7(4)) rather than listed as sensitive; genetic and biometric data are not enumerated (reform proposals would change this).
 - **Controller ≠ processor distinction is present but less developed than GDPR**: LPDP focuses on the "responsable del archivo" (controller); processor obligations are managed by contract rather than a separate regulatory regime.
-- **Pending reform (Draft Law 2023)**: A modernisation bill updating LPDP to align more closely with GDPR is under Senate consideration as of August 2026 — monitor AAIP announcements.
+- **Reform status (December 2026)**: no reform has been enacted. The 2023 draft lost parliamentary status; bills including 1751-D-2026 and 3397-D-2026 remain in committee without an opinion — monitor AAIP announcements.
 
 ---
 
@@ -328,9 +432,9 @@ export async function processingAllowed(
 wrangler d1 execute example project_DB \
   --command "SELECT COUNT(*) FROM ar_consent_records;"
 
-# Check overdue objections (should be zero)
+# Check pending advertising-removal requests (no statutory deadline, internal SLA only)
 wrangler d1 execute example project_DB \
-  --command "SELECT account_id, purpose FROM ar_objections WHERE cease_by < unixepoch();"
+  --command "SELECT account_id, requested_at FROM ar_advertising_removals ORDER BY requested_at;"
 
 # DSR log summary
 wrangler d1 execute example project_DB \
@@ -341,7 +445,7 @@ wrangler d1 execute example project_DB \
 
 ## Related
 
-- `argentina-pdpa-data-localization-workers.md` — Data localisation obligations under LPDP
+- `argentina-pdpa-data-localization-workers.md` — Transfer and registration obligations under Law 25,326
 - `brazil-lgpd-data-subject-rights-workers-d1.md` — DSR patterns applicable to LATAM context
 - `chile-data-protection-bill-workers-d1.md` — Adjacent LATAM regime (Law 21.719)
 - `cross-border-data-transfer-mechanisms.md` — SCC and adequacy decision overview
@@ -350,8 +454,14 @@ wrangler d1 execute example project_DB \
 
 ## Sources
 
-- Argentina LPDP Law 25.326 (2000): <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/norma.htm>
+- Ley 25.326 (Argentina Personal Data Protection Law, 2000), updated text: <https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm>
+- Decreto 1558/2001 (regulatory decree), updated text: <https://www.argentina.gob.ar/normativa/nacional/decreto-1558-2001-70368/actualizacion>
 - AAIP — Agencia de Acceso a la Información Pública: <https://www.argentina.gob.ar/aaip>
-- AAIP Disposición 60-E/2016 — Transfer adequacy list
-- AAIP Disposición 11-E/2006 — Consent and legitimate interest guidance
-- EU Commission — Adequacy decision for Argentina (2003): <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003D0490>
+- AAIP international transfers page: <https://www.argentina.gob.ar/transferencias-internacionales>
+- Disposición DNPDP 60/2016 — AAIP model transfer clauses (as amended): <https://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/267922/texact.htm>
+- Resolución AAIP 34/2019 — adequate-country list update: <https://www.argentina.gob.ar/normativa/nacional/norma-320275/texto>
+- Resolución AAIP 198/2023 — RIPD model clauses: <https://servicios.infoleg.gob.ar/infolegInternet/anexos/390000-394999/391538/norma.htm>
+- Resolución AAIP 188/2026 — Convention 108 model clauses: <https://www.argentina.gob.ar/normativa/nacional/norma-432523/texto>
+- Resolución AAIP 126/2024 — classification and grading of infractions: <https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-126-2024-399750/texto>
+- Resolución AAIP 47/2018 — recommended security measures: <https://www.argentina.gob.ar/normativa/nacional/norma-312662/texto>
+- European Commission — Adequacy decision for Argentina (2003/490/EC): <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003D0490>
