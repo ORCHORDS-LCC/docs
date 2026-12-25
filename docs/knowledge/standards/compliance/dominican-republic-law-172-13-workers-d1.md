@@ -4,120 +4,137 @@ Date: 2026-08-23 / Author: example.com / Status: production
 
 ---
 
+## Status correction
+
+Corrected on 2026-12-25 against Ley No. 172-13 (promulgated 13 December 2013, G.O. No. 10737 of 15 December 2013).
+
+Earlier revisions said Law 172-13 was enacted on 13 January 2013, that it is supervised by a National Office for Data Protection ("ONAP") under the Attorney General's office, that Arts. 27–32 require registering every database with ONAP, that violations carry fines up to DOP 150,000, that Art. 9 requires written consent for sensitive data, that Arts. 15–26 give five working days to answer ARCO rights, that Art. 34 prohibits transfers to countries without adequate protection with an ONAP-approved adequacy list, and that Art. 72 criminalises aggravated violations involving sensitive data. Corrected positions:
+
+- **No general data-protection authority exists.** Law 172-13 does not create a data-protection regulator: credit bureaus (Sociedades de Información Crediticia, SIC) are supervised by the Superintendencia de Bancos (Arts. 41–43 and 81), and consumer matters fall to Pro Consumidor under Ley 358-05. There is no "ONAP" register, adequacy list or authorisation. The `onap.gob.do` and `procuraduria.gob.do` sources are removed.
+- The law was promulgated on **13 December 2013** and published in G.O. 10737 of **15 December 2013**; it applies to personal data in public or private databases throughout the national territory (Arts. 1–3).
+- Consent (Art. 5(4)) is prior, free, express and conscious, in writing or another equivalent form; Art. 27 lists the exceptions (public sources; State functions or legal obligation; marketing lists limited to biographical data; contractual, employment, professional or scientific relationship; SIC operations; law; between State bodies; public-health emergencies; anonymised data). Art. 75 prohibits forcing anyone to supply sensitive data; Art. 76 requires express **written** consent for sensitive data (political opinions, religious, philosophical or moral convictions, union affiliation, health and sexual life); Art. 77 restricts criminal-offence data to files opened after the opening of trial (*apertura a juicio*).
+- Rights (Arts. 7–16): access is answered within **5 business days** of a personal request or *acte d'huissier* (Art. 10); rectification, update or suppression within **10 business days** of the claim or notice of error (Arts. 8 and 14); in a transfer or assignment, the correction or suppression must be notified to the assignee within **5 business days** (Art. 8); cancellation leads to blocking of the data (Art. 15); damages are recoverable under common law (Art. 16).
+- Transfers (Art. 80): international transfer of data to countries or international organisations, where the data subject's consent is required, may be made only in the nine listed cases (free and conscious authorisation or law permitted; medical exchange; banking or stock transfers; international treaties; intelligence cooperation; contract or pre-contract measures; legally required public interest or judicial proceedings; international judicial assistance; request from an international body with a legitimate interest from a public registry). There is no adequacy list or authority approval.
+- Sanctions: Art. 81 administrative sanctions for SIC are imposed by the Superintendencia de Bancos (10–100 salarios mínimos); Art. 84 (10–50 salarios mínimos); Art. 85 civil; Art. 86 criminal (10–50 salarios mínimos; 6 months–2 years where a credit report is used to commit an offence; 10–100 salarios mínimos for a different use); Art. 87 (20–100 salarios mínimos and 6 months–2 years if used for an offence); Art. 88 (6 months–2 years and 100–150 salarios mínimos for violating the law or disclosing a credit report). Art. 6(22) defines *salario mínimo* as the lowest national minimum wage in the private, non-sectorised industrial, commercial and services sector. The DOP 150,000 figure is removed.
+- There is no general database-registration mandate in Law 172-13; only credit bureaus are authorised and supervised by the Superintendencia de Bancos (Arts. 41–43), and no "ONAP" exists. The `logOnapRegistration` code is replaced by consent, rights and transfer records.
+
+---
+
 ## Symptom / Use-case
-You process personal data of Dominican Republic residents and must comply with Law 172-13 on Protection of Personal Data, supervised by the National Office for Data Protection (ONAP) under the Attorney General's office, with penalties up to DOP 150,000 and criminal liability for aggravated violations.
+
+Example processes personal data of Dominican Republic residents and must comply with Ley No. 172-13 on personal data protection. There is no general data-protection regulator; the Superintendencia de Bancos supervises credit bureaus, and the law combines civil, criminal and (for credit bureaus) administrative sanctions. Workers handle rights request routing; D1 stores consent records, rights requests and transfer logs.
+
+---
 
 ## Context
-Law 172-13 (enacted 13 January 2013) is the Dominican Republic's primary data protection statute covering any automated or structured manual database containing personal data of DR residents. The law establishes ARCO rights (access, rectification, cancellation, opposition), mandates registration of personal data databases with ONAP, prohibits international transfers to countries without adequate protection, and distinguishes sensitive data (health, racial origin, religious beliefs, criminal records, political opinions, sexual life) requiring explicit consent. Workers handle ARCO request routing; D1 stores consent records, the database registry ledger, and the deletion audit trail.
 
-## Database Registration and Consent Capture
+Ley 172-13 (promulgated 13 December 2013, G.O. No. 10737 of 15 December 2013) applies to personal data in public and private databases and throughout the national territory (Arts. 1–3). Key pillars:
 
-Law 172-13 Arts. 27-32 require data controllers to register each personal data database with ONAP. Record this obligation alongside consent to give auditors a single evidence table.
+- **Consent** (Art. 5(4)): prior, free, express and conscious, in writing or equivalent form, subject to the Art. 27 exceptions.
+- **Sensitive data** (Arts. 6(8), 6(31), 75–76): racial or ethnic origin, political opinions, religious, philosophical or moral convictions, union affiliation, health and sexual life. No one may be forced to supply them; processing requires express written consent or another Art. 75 exception (statistical or scientific purposes with anonymised data). Criminal-offence data is covered separately by Art. 77.
+- **Rights** (Arts. 7–16): access within 5 business days (Art. 10); rectification, update or suppression within 10 business days (Arts. 8 and 14); notice to an assignee within 5 business days (Art. 8); blocking on cancellation (Art. 15); damages under common law (Art. 16).
+- **Transfers** (Art. 80): only for the nine listed purposes (consent or law, medical, banking/stock, treaties, intelligence, contract, public interest/judicial, judicial assistance, international body public registry).
+- **Enforcement**: Superintendencia de Bancos for credit bureaus (Art. 81); criminal and civil sanctions in Arts. 84–88.
+
+---
+
+## Consent Capture (Art. 5(4), Art. 27, Arts. 75–76)
+
+Art. 5(4) makes processing or assigning personal data unlawful without prior, free, express and conscious consent in writing or another equivalent form. Sensitive data under Art. 76 requires **express written** consent. Record the consent method and evidence, and record the Art. 27 exemption when consent is not required.
 
 ```typescript
 // src/dr-compliance.ts
-interface Env {
+export interface Env {
   DB: D1Database;
 }
 
-interface OnapRegistration {
-  database_name: string;
-  controller_name: string;
-  controller_rnc: string; // Dominican tax ID
-  purpose: string;
-  categories: string[];
-  retention_years: number;
-  international_transfers: boolean;
-  transfer_destinations: string[]; // ISO 3166-1 alpha-2 codes
-  registered_at: string;
-  onap_registration_number?: string;
-}
-
-export async function logOnapRegistration(
-  env: Env,
-  reg: OnapRegistration
-): Promise<void> {
-  await env.DB.prepare(`
-    INSERT INTO dr_database_registry
-      (database_name, controller_name, controller_rnc, purpose,
-       categories_json, retention_years, international_transfers,
-       transfer_destinations_json, registered_at, onap_reg_number)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-  `).bind(
-    reg.database_name,
-    reg.controller_name,
-    reg.controller_rnc,
-    reg.purpose,
-    JSON.stringify(reg.categories),
-    reg.retention_years,
-    reg.international_transfers ? 1 : 0,
-    JSON.stringify(reg.transfer_destinations),
-    reg.registered_at,
-    reg.onap_registration_number ?? null
-  ).run();
-}
+export type ConsentMethod = "written" | "equivalent";
 
 export async function recordDrConsent(
   env: Env,
   userId: string,
   purpose: string,
   isSensitive: boolean,
+  method: ConsentMethod,
+  consentText: string,
   ipAddress: string
 ): Promise<void> {
-  // Art. 9: sensitive data requires express, written consent
-  if (isSensitive) {
-    await env.DB.prepare(`
-      INSERT INTO dr_consents
-        (user_id, purpose, is_sensitive, consent_type,
-         consented_at, ip_address)
-      VALUES (?, ?, 1, 'express_written', ?, ?)
-    `).bind(userId, purpose, new Date().toISOString(), ipAddress).run();
-  } else {
-    await env.DB.prepare(`
-      INSERT INTO dr_consents
-        (user_id, purpose, is_sensitive, consent_type,
-         consented_at, ip_address)
-      VALUES (?, ?, 0, 'informed', ?, ?)
-    `).bind(userId, purpose, new Date().toISOString(), ipAddress).run();
+  // Art. 5(4): free, express, conscious consent in writing or equivalent form.
+  // Art. 76: sensitive data requires express WRITTEN consent.
+  if (isSensitive && (method !== "written" || !consentText.trim())) {
+    throw new Error(
+      "Ley 172-13 Art. 76: sensitive data requires express written consent; " +
+      "store the signed consent text or an equivalent written record."
+    );
   }
+
+  await env.DB.prepare(`
+    INSERT INTO dr_consents
+      (user_id, purpose, is_sensitive, consent_type, consent_text,
+       consented_at, ip_address)
+    VALUES (?, ?, ?, ?, ?, ?, ?)
+  `).bind(
+    userId,
+    purpose,
+    isSensitive ? 1 : 0,
+    isSensitive ? "express_written" : "written_or_equivalent",
+    consentText,
+    new Date().toISOString(),
+    ipAddress
+  ).run();
 }
 ```
 
-## ARCO Rights Request Handler
+```sql
+CREATE TABLE IF NOT EXISTS dr_consents (
+  id            INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id       TEXT NOT NULL,
+  purpose       TEXT NOT NULL,
+  is_sensitive  INTEGER NOT NULL DEFAULT 0,
+  consent_type  TEXT NOT NULL,   -- 'express_written' for sensitive, else 'written_or_equivalent'
+  consent_text  TEXT NOT NULL,   -- exact notice or signed reference
+  exemption     TEXT,            -- Art. 27 exception, when consent is not required
+  consented_at  TEXT NOT NULL,
+  ip_address    TEXT
+);
+```
 
-Law 172-13 Arts. 15-26 grant subjects the right to access (within 5 working days), rectify, cancel, or oppose processing. The controller must respond within the statutory window.
+---
+
+## Rights Request Handler (Arts. 7–16)
+
+Law 172-13 recognises access, rectification, cancellation/suppression and opposition (Art. 8 heading), with access answered within **5 business days** (Art. 10) and rectification, update or suppression within **10 business days** of the claim or notice of error (Arts. 8 and 14). On cancellation, Art. 15 requires the data to be blocked and retained only for the State during the limitation period. When a request involves data previously assigned or transferred, the controller must notify the assignee within **5 business days** (Art. 8).
 
 ```typescript
-// src/dr-arco.ts
-type ArcoType = 'access' | 'rectification' | 'cancellation' | 'opposition';
+// src/dr-rights.ts
+type DrRight = "access" | "rectification" | "cancellation" | "opposition";
 
-interface ArcoRequest {
-  type: ArcoType;
-  subject_id: string;
-  subject_email: string;
-  detail?: string;
-  received_at: string;
-}
-
-const DR_RESPONSE_DAYS: Record<ArcoType, number> = {
-  access: 5,         // Art. 16 — 5 working days
-  rectification: 5,  // Art. 18
-  cancellation: 5,   // Art. 22
-  opposition: 5,     // Art. 25
+const DR_RESPONSE_BDAYS: Record<DrRight, number> = {
+  access: 5,         // Art. 10
+  rectification: 10, // Arts. 8 and 14
+  cancellation: 10,  // Arts. 8 and 14
+  opposition: 10,    // Art. 8 heading lists opposition; no separate period, so use the Art. 8 reclamo period
 };
 
-export async function createArcoRequest(
+const DR_ASSIGNEE_NOTICE_BDAYS = 5; // Art. 8
+
+function addDays(iso: string, days: number): string {
+  const d = new Date(iso);
+  d.setUTCDate(d.getUTCDate() + days); // calendar proxy; use a DR business-day calendar in production (Art. 6(32))
+  return d.toISOString();
+}
+
+export async function createDrRequest(
   env: Env,
-  req: ArcoRequest
-): Promise<{ request_id: number; deadline: string }> {
-  const deadline = new Date(req.received_at);
-  // Add calendar days as a conservative proxy; implement working-days logic for production
-  deadline.setDate(deadline.getDate() + DR_RESPONSE_DAYS[req.type] + 2);
+  req: { type: DrRight; subject_id: string; subject_email: string; detail?: string; received_at: string }
+): Promise<{ request_id: number; deadline: string; assignee_notice_deadline: string }> {
+  const deadline = addDays(req.received_at, DR_RESPONSE_BDAYS[req.type]);
+  const assigneeNoticeDeadline = addDays(req.received_at, DR_ASSIGNEE_NOTICE_BDAYS);
 
   const result = await env.DB.prepare(`
-    INSERT INTO dr_arco_requests
-      (type, subject_id, subject_email, detail, received_at, deadline, status)
-    VALUES (?, ?, ?, ?, ?, ?, 'pending')
+    INSERT INTO dr_rights_requests
+      (type, subject_id, subject_email, detail, received_at, deadline, assignee_notice_deadline, status)
+    VALUES (?, ?, ?, ?, ?, ?, ?, 'pending')
     RETURNING id
   `).bind(
     req.type,
@@ -125,10 +142,15 @@ export async function createArcoRequest(
     req.subject_email,
     req.detail ?? null,
     req.received_at,
-    deadline.toISOString()
+    deadline,
+    assigneeNoticeDeadline
   ).first<{ id: number }>();
 
-  return { request_id: result!.id, deadline: deadline.toISOString() };
+  return {
+    request_id: result!.id,
+    deadline,
+    assignee_notice_deadline: assigneeNoticeDeadline,
+  };
 }
 
 export async function handleCancellationRequest(
@@ -136,7 +158,8 @@ export async function handleCancellationRequest(
   subjectId: string,
   requestId: number
 ): Promise<void> {
-  // Anonymise rather than hard-delete to preserve referential integrity
+  // Art. 15: cancellation leads to blocking; retain only what the State may need
+  // during the limitation period. Anonymise the user-facing row and keep a blocked marker.
   await env.DB.batch([
     env.DB.prepare(`
       UPDATE users
@@ -144,12 +167,13 @@ export async function handleCancellationRequest(
           name = 'REDACTED',
           phone = NULL,
           address = NULL,
+          blocked = 1,
           deleted_at = ?
       WHERE id = ?
     `).bind(new Date().toISOString(), subjectId),
 
     env.DB.prepare(`
-      UPDATE dr_arco_requests
+      UPDATE dr_rights_requests
       SET status = 'completed', completed_at = ?
       WHERE id = ?
     `).bind(new Date().toISOString(), requestId),
@@ -157,26 +181,34 @@ export async function handleCancellationRequest(
 }
 ```
 
-## International Transfer Adequacy Gate
+---
 
-Law 172-13 Art. 34 prohibits transferring personal data to countries that do not provide an adequate level of protection. Block transfers to non-adequate destinations at the Workers edge.
+## International Transfers (Art. 80)
+
+Law 172-13 has no adequacy list, no authority authorisation and no BCR regime. Art. 80 permits international transfer, where the data subject's consent is required, only in the nine listed cases. Gate transfers on a documented Art. 80 basis and evidence, not on the destination country.
 
 ```typescript
 // src/dr-transfer-gate.ts
-// Countries ONAP has recognised as adequate (illustrative — verify with current ONAP guidance)
-const DR_ADEQUATE_COUNTRIES = new Set([
-  'AR', 'UY', 'MX', 'CL', 'DO', // Latin America adequacy decisions
-  'AT', 'BE', 'BG', 'CY', 'CZ', 'DE', 'DK', 'EE', 'ES', 'FI',
-  'FR', 'GR', 'HR', 'HU', 'IE', 'IT', 'LT', 'LU', 'LV', 'MT',
-  'NL', 'PL', 'PT', 'RO', 'SE', 'SI', 'SK', // EU member states
-]);
+export type DrTransferBasis =
+  | "consent"              // Art. 80(1)
+  | "medical"              // Art. 80(2)
+  | "banking_stock"        // Art. 80(3)
+  | "treaty"               // Art. 80(4)
+  | "intelligence_coop"    // Art. 80(5)
+  | "contract"             // Art. 80(6)
+  | "public_interest"      // Art. 80(7)
+  | "judicial_assistance"  // Art. 80(8)
+  | "international_body";  // Art. 80(9)
 
-export function assertDrAdequacy(destinationIso2: string): void {
-  if (!DR_ADEQUATE_COUNTRIES.has(destinationIso2.toUpperCase())) {
+export function assertDrTransferLawful(
+  destinationIso2: string,
+  basis: DrTransferBasis | null,
+  evidence: string | null
+): void {
+  if (!basis || !evidence?.trim()) {
     throw new Error(
-      `DR Law 172-13 Art. 34: transfer to ${destinationIso2} blocked — ` +
-        'destination lacks adequate data protection. Obtain explicit consent or ' +
-        'execute a data transfer agreement approved by ONAP.'
+      `Ley 172-13 Art. 80: transfer to ${destinationIso2} requires one of the nine ` +
+      `statutory bases and documented evidence (consent, contract, treaty, and so on).`
     );
   }
 }
@@ -186,70 +218,83 @@ export async function logInternationalTransfer(
   userId: string,
   destination: string,
   purpose: string,
-  legalBasis: 'adequacy' | 'consent' | 'contract' | 'onap_authorisation'
+  basis: DrTransferBasis,
+  evidence: string
 ): Promise<void> {
+  assertDrTransferLawful(destination, basis, evidence);
   await env.DB.prepare(`
     INSERT INTO dr_transfer_log
-      (user_id, destination_country, purpose, legal_basis, transferred_at)
-    VALUES (?, ?, ?, ?, ?)
-  `).bind(userId, destination, purpose, legalBasis, new Date().toISOString()).run();
+      (user_id, destination_country, purpose, legal_basis, evidence, transferred_at)
+    VALUES (?, ?, ?, ?, ?, ?)
+  `).bind(userId, destination, purpose, basis, evidence, new Date().toISOString()).run();
 }
 ```
 
+---
+
 ## Anti-patterns
-- Processing sensitive data (health, religion, politics, sexual life) without express written consent — Art. 9
-- Failing to register personal data databases with ONAP before processing begins — Arts. 27-32
-- Responding to ARCO requests beyond the 5 working-day statutory limit — Arts. 16, 18, 22, 25
-- Transferring data to a non-adequate country via a third-party API without an ONAP-approved mechanism
-- Storing criminal-record data without the specific legal authorisation required by Art. 9(3)
-- Ignoring opposition requests when the subject objects to direct marketing — Art. 25
+
+- **Using ordinary consent for sensitive data.** Art. 76 requires express **written** consent (or an Art. 75 exception); criminal-offence data cannot be included until the opening of trial (Art. 77).
+- **Assuming an ONAP registration or approval duty.** Law 172-13 creates no general data-protection authority; only credit bureaus are supervised by the Superintendencia de Bancos (Arts. 41–43 and 81).
+- **Answering access in 10 days or rectification in 5.** Art. 10 gives **5 business days** for access, and Arts. 8 and 14 give **10 business days** for rectification or suppression; an assignee must be notified within **5 business days** (Art. 8).
+- **Gating transfers on an adequacy list.** Art. 80 lists nine permitted bases; there is no adequacy decision or authority authorisation.
+- **Ignoring the Art. 71 withdrawal/blocking right.** A data subject may request the withdrawal or blocking of their name from marketing databases at any time, and access in those cases is free of charge.
+
+---
 
 ## Gotchas
-- Law 172-13 covers both automated databases and structured manual filing systems
-- ONAP can order the blocking or cancellation of a database and impose fines up to DOP 150,000 per violation
-- Criminal liability applies to aggravated violations involving sensitive data — Art. 72
-- A data subject opposition to direct marketing must be honoured without requiring justification
-- The law pre-dates GDPR; ARCO request deadlines are shorter (5 working days) than GDPR's 30-day window
-- "Adequate protection" determination rests with ONAP, not the EU adequacy list — check ONAP guidance separately
+
+- Law 172-13 covers automated and structured manual files (Art. 6(2)) and excludes personal/domestic files, intelligence files, deceased persons and legal-person or employee contact data (Art. 4).
+- *Salario mínimo* is defined in Art. 6(22) as the lowest private-sector, non-sectorised minimum wage. Fines in Arts. 81–88 are expressed in salarios mínimos, and convictions can carry 6 months–2 years' imprisonment (Arts. 86–88).
+- The law creates no general data-protection regulator. Credit bureaus are supervised by the Superintendencia de Bancos (Arts. 41–43 and 81); consumer complaints fall to Pro Consumidor under Ley 358-05.
+- Consent to SIC credit-report queries must be express and written; users must keep the permission for six months (Art. 5(4)).
+- Law 172-13 has no breach-notification duty. Do not invent a 72-hour or 15-day regulator notice.
+
+---
 
 ## Verification
 
-```sql
--- Databases registered with ONAP
-SELECT database_name, onap_reg_number, registered_at
-FROM dr_database_registry
-ORDER BY registered_at DESC;
+1. POST `type: "access"` and confirm `deadline` is 5 days after `received_at`; `rectification` and `cancellation` should be 10 days, with `assignee_notice_deadline` 5 days.
+2. POST `type: "cancellation"` and confirm the user row is anonymised and `blocked = 1`, and the request is marked `completed`.
+3. Call `recordDrConsent` with `isSensitive: true` and `method: "equivalent"`; confirm it throws. Call it with `method: "written"` and `consentText`; confirm `consent_type = 'express_written'`.
+4. Call `assertDrTransferLawful('US', null, null)` and confirm it throws; call `logInternationalTransfer` with `basis: "contract"` and evidence, and confirm the `dr_transfer_log` row is written.
 
--- ARCO requests approaching or past deadline
+```sql
+-- Rights requests approaching or past deadline
 SELECT id, type, subject_email, received_at, deadline, status
-FROM dr_arco_requests
+FROM dr_rights_requests
 WHERE status = 'pending'
   AND deadline <= DATE('now', '+2 days')
 ORDER BY deadline ASC;
 
--- Sensitive data consents (must all be 'express_written')
+-- Sensitive data consents (must all be express_written)
 SELECT user_id, purpose, consent_type, consented_at
 FROM dr_consents
 WHERE is_sensitive = 1
   AND consent_type != 'express_written';
 
--- International transfers lacking legal basis
+-- International transfers lacking a legal basis or evidence
 SELECT user_id, destination_country, transferred_at
 FROM dr_transfer_log
-WHERE legal_basis IS NULL OR legal_basis = '';
+WHERE legal_basis IS NULL OR legal_basis = '' OR evidence IS NULL OR evidence = '';
 ```
 
+---
+
 ## Related
-- `cross-border-data-transfer-mechanisms.md`
-- `latin-america-data-protection-overview.md`
-- `gdpr-data-subject-rights-api.md`
-- `colombia-habeas-data-workers-d1-compliance.md`
-- `costa-rica-prodhab-data-protection-workers-d1.md`
-- `uruguay-law-18331-workers-d1.md`
+
+- [Cross-Border Data Transfer Mechanisms](cross-border-data-transfer-mechanisms.md)
+- [GDPR Data Subject Rights API](gdpr-data-subject-rights-api.md)
+- [Colombia Habeas Data Workers D1](colombia-habeas-data-workers-d1-compliance.md)
+- [Costa Rica PRODHAB Data Protection Workers D1](costa-rica-prodhab-data-protection-workers-d1.md)
+- [Uruguay Law 18331 Workers D1](uruguay-law-18331-workers-d1.md)
+
+---
 
 ## Sources
-- https://www.oas.org/es/sla/ddi/docs/DR-Ley172-13ProteccionDatosPersonales.pdf
-- https://onap.gob.do/
-- https://www.procuraduria.gob.do/
-- https://developers.cloudflare.com/d1/
-- https://developers.cloudflare.com/workers/
+
+- Ley No. 172-13 (G.O. No. 10737, 15 December 2013): https://www.presidencia.gob.do/sites/default/files/statics/transparencia/marco-legal/leyes/Ley-172-13.pdf
+- Superintendencia de Bancos — Ley No. 172-13: https://sb.gob.do/regulacion/leyes/ley-no-172-13-proteccion-de-los-datos/
+- Cámara de Diputados record: https://camaradediputados.gob.do/wpfd_file/no-ley-172-13-sobre-proteccion-de-datos-personales-de-fecha-13-de-diciembre-de-2013/
+- Cloudflare D1 documentation: https://developers.cloudflare.com/d1/
+- Cloudflare Workers documentation: https://developers.cloudflare.com/workers/
