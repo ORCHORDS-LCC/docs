@@ -4,13 +4,25 @@ Date: 2026-08-23 / Author: example.com / Status: production
 
 ---
 
-**Symptom / Use-case**
+## Status correction
 
-The Singapore Personal Data Protection Act 2012 (PDPA), Section 26 and the Third Schedule, prohibits transferring personal data outside Singapore unless the receiving country or organisation provides a standard of protection "comparable" to the PDPA. Organisations running Cloudflare Workers must make deliberate routing choices, implement contractual safeguards, and log transfer decisions to demonstrate compliance. This article covers the three permitted transfer mechanisms: the PDPC adequacy whitelist, binding contractual provisions (BCPs / model clauses), and Binding Corporate Rules (BCRs) — mapped to Workers, D1, and KV implementation patterns.
+Earlier revisions of this card treated section 26 of the Singapore Personal Data Protection Act 2012 (PDPA) as operating with a "Third Schedule" adequacy whitelist, listed Australia, Canada, Japan, New Zealand, South Korea, the United Kingdom and the EU/EEA as adequate destinations, described "PDPC standard contractual clauses (Singapore SCPs)" and PDPC-approved binding corporate rules, called the amending Act a "2021 PDPA amendment", said legitimate interests and business improvement sit in the Third Schedule, said a section 26(2) transit exception applies and that only deliberate outbound API calls trigger section 26. Corrected on 2026-12-25 against the PDPA 2012 as at 16 October 2026, the Personal Data Protection Regulations 2021 (S 63/2021) as at 18 December 2026, and PDPC guidance:
 
-**Context**
+- **No whitelist:** the Third and Fourth Schedules were deleted by the Personal Data Protection (Amendment) Act 2020 (Act 40 of 2020), in force 1 February 2021. Section 26(1) requires transfers to a country or territory outside Singapore to be made in accordance with requirements prescribed under the Act, to ensure a standard of protection comparable to the PDPA. Section 26(2) is the Commission's power to exempt an organisation on application by written notice, not a transit exception. The adequacy list and the "Third Schedule" references are withdrawn.
+- **Amending Act:** the amendments are from the Personal Data Protection (Amendment) Act 2020 (Act 40 of 2020), not a "2021 amendment". The 2020 Amendment Act inserted section 15A and Part 6A and took effect in stages, including 1 February 2021 and 1 October 2022.
+- **Transfer routes (Regulations 2021, Part 3):** reg 10(1) requires the transferring organisation to take appropriate steps to ascertain whether, and to ensure that, the recipient is bound by legally enforceable obligations under reg 11 — any law, a contract that requires a comparable standard and specifies the countries and territories covered (reg 11(2)), binding corporate rules used only for related recipients and specifying recipients, countries and rights/obligations (reg 11(3)), or any other legally binding instrument. A recipient holding a specified certification (APEC CBPR/PRP; Global CBPR/PRP, added by S 86/2026 with effect from 2 March 2026) is taken to be bound by legally enforceable obligations under reg 12. reg 10(2) alternative routes are individual consent (subject to reg 10(3)), deemed consent under section 15(3)–(8), necessity under specified parts of the First Schedule with reasonable steps, data in transit as defined in reg 9, and publicly available data in Singapore.
+- **No PDPC-approved SCPs or BCRs:** there are no statutory "Singapore SCPs" and no PDPC approval step for contractual clauses or BCRs. reg 11 sets the required content; PDPC publishes guidance, including on use of the ASEAN Model Contractual Clauses.
+- **Legitimate interests and business improvement:** these are in the First Schedule Part 3 (legitimate interests) and Part 5 (business improvement purposes), with additional bases in the Second Schedule; not the Third Schedule.
+- **Transit and network routing (reg 9, reg 10(2)(d)):** "data in transit" means personal data transferred through Singapore in the course of onward transportation to a country or territory outside Singapore without being accessed or used by, or disclosed to, any organisation other than the transferring organisation or its employee for transportation. Whether a transfer occurs, and whether a route is transit, is a facts-and-processing question; the claim that only deliberate outbound API calls trigger section 26 is withdrawn.
+- **Consent:** consent under reg 10(2)(a) is one alternative route, not a narrow "Third Schedule" mechanism; under reg 10(3) it is ineffective unless the individual was given a reasonable written summary of the extent of comparable protection, was not required to consent as a condition of service unless reasonably necessary, and was not given false or misleading information.
 
-Singapore's PDPA cross-border transfer obligation (Section 26) was tightened by the 2021 PDPA amendment. The PDPC published an Advisory on Transfer Limitation Obligation and a set of standard contractual provisions (Singapore SCPs) equivalent to EU SCCs. Unlike GDPR, the PDPA does not require a Transfer Impact Assessment (TIA) by law — but best practice aligns with EDPB guidance, and Singapore's PDPC Advisory recommends it. Key mechanisms: (1) adequacy determination (Third Schedule country list); (2) contractual provisions meeting PDPC standard; (3) BCRs for intra-group transfers; (4) data subject consent (narrow — impractical at scale).
+## Symptom / Use-case
+
+The Singapore Personal Data Protection Act 2012 (PDPA), section 26, prohibits transferring personal data to a country or territory outside Singapore except in accordance with prescribed requirements that ensure a standard of protection comparable to the PDPA. There is no statutory list of adequate countries. Organisations running Cloudflare Workers must identify each transfer, record the route relied on under the Personal Data Protection Regulations 2021, put the required instrument in place, and log transfer decisions to demonstrate compliance. This article maps the reg 10 routes — legally enforceable obligations and specified certifications, plus the reg 10(2) alternatives — to Workers, D1 and KV implementation patterns.
+
+## Context
+
+Section 26 of the PDPA was amended by the Personal Data Protection (Amendment) Act 2020 (Act 40 of 2020). The PDPC has not enacted a statutory adequacy whitelist; instead, reg 10(1) requires the transferring organisation to take appropriate steps to ascertain whether, and to ensure that, the recipient is bound by legally enforceable obligations (reg 11) or holds a specified certification (reg 12), or to rely on a reg 10(2) route. The PDPC Guide to Cross-Border Data Transfers (16 April 2026) and the Advisory Guidelines on Key Concepts (revised 29 April 2026) describe the expected transfer assessment even though the Act does not label it a "TIA". Key mechanisms under the Regulations: (1) legally enforceable obligations under a law, contract, BCR or other binding instrument (reg 11); (2) specified APEC/Global CBPR or PRP certifications (reg 12); (3) reg 10(2) alternatives: consent, deemed consent, necessity, transit and publicly available data.
 
 ---
 
@@ -20,12 +32,14 @@ Singapore's PDPA cross-border transfer obligation (Section 26) was tightened by 
 -- migrations/0001_transfer_register.sql
 CREATE TABLE IF NOT EXISTS transfer_decisions (
   id                TEXT PRIMARY KEY,
-  destination       TEXT NOT NULL,          -- country or organisation name
-  mechanism         TEXT NOT NULL,          -- adequacy|scp|bcr|consent
-  legal_reference   TEXT NOT NULL,          -- e.g. "Third Schedule — Australia"
-  scp_version       TEXT,                   -- PDPC SCP version if applicable
-  bcr_entity        TEXT,                   -- group entity if BCR
-  approved_at       TEXT NOT NULL,
+  recipient         TEXT NOT NULL,          -- recipient organisation name
+  destination       TEXT NOT NULL,          -- ISO 3166-1 alpha-2 country/territory code
+  mechanism         TEXT NOT NULL,          -- reg 10(1): law|contract|bcr|other_instrument|certification
+                                            -- reg 10(2): consent|deemed_consent|necessity|transit|publicly_available
+  legal_reference   TEXT NOT NULL,          -- e.g. "PDPA s.26; reg 10(1), reg 11(2)"
+  evidence_ref      TEXT NOT NULL,          -- contract/BCR/cert reference, or consent/assessment record id
+  group_entity      TEXT,                   -- group entity if mechanism = bcr
+  recorded_at       TEXT NOT NULL,
   review_due_at     TEXT NOT NULL,
   approver          TEXT NOT NULL,
   personal_data_categories TEXT NOT NULL,   -- comma-separated
@@ -49,109 +63,129 @@ CREATE INDEX IF NOT EXISTS idx_tlog_worker     ON transfer_log(worker_name);
 CREATE INDEX IF NOT EXISTS idx_tlog_ts         ON transfer_log(transferred_at);
 ```
 
-## Adequacy Whitelist Enforcement
+## Transfer Route Guard (No Adequacy Whitelist)
 
 ```typescript
-// workers/pdpa-transfer/adequacy.ts
-// Third Schedule countries as of 2026 — update when PDPC amends the list
-// https://www.pdpc.gov.sg/guidelines-and-consultation/2014/09/advisory-on-transfer-limitation-obligation
-const PDPA_ADEQUATE_COUNTRIES = new Set([
-  'AU', // Australia
-  'CA', // Canada (PIPEDA-covered organisations)
-  'JP', // Japan
-  'NZ', // New Zealand
-  'KR', // South Korea
-  'GB', // United Kingdom (post-Brexit adequacy maintained)
-]);
+// workers/pdpa-transfer/guard.ts
+// PDPA 2012 s.26; Personal Data Protection Regulations 2021 reg 10.
+// There is no statutory adequacy list: every transfer needs a recorded
+// route (reg 10(1) obligations/certification, or a reg 10(2) alternative).
+export type EnforceableMechanism = 'law' | 'contract' | 'bcr' | 'other_instrument' | 'certification';
 
-// EU/EEA — PDPC treats GDPR-equivalent as adequate on a case-by-case basis
-const EU_EEA_CODES = new Set([
-  'AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR',
-  'HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL',
-  'PT','RO','SK','SI','ES','SE',
-]);
+export type TransferMechanism =
+  | EnforceableMechanism
+  | 'consent' | 'deemed_consent' | 'necessity' | 'transit' | 'publicly_available';
 
-export function isAdequateDestination(countryCode: string): boolean {
-  return PDPA_ADEQUATE_COUNTRIES.has(countryCode) || EU_EEA_CODES.has(countryCode);
+export async function findActiveDecision(
+  env: Env,
+  params: { recipient: string; destination: string }
+): Promise<{ id: string; mechanism: TransferMechanism } | null> {
+  return env.TRANSFER_DB.prepare(`
+    SELECT id, mechanism FROM transfer_decisions
+    WHERE recipient = ?1 AND destination = ?2 AND status = 'active'
+  `).bind(params.recipient, params.destination).first();
+}
+
+export async function logTransfer(
+  env: Env,
+  decisionId: string,
+  params: {
+    workerName: string;
+    destinationUrl: string;
+    dataSubjectIdHash?: string;
+    dataFields: string[];
+  }
+): Promise<void> {
+  await env.TRANSFER_DB.prepare(`
+    INSERT INTO transfer_log (id, decision_id, worker_name, destination_url,
+                               data_subject_id, data_fields)
+    VALUES (?1,?2,?3,?4,?5,?6)
+  `).bind(
+    crypto.randomUUID(), decisionId, params.workerName,
+    params.destinationUrl, params.dataSubjectIdHash ?? null,
+    params.dataFields.join(',')
+  ).run();
 }
 
 export async function guardedTransfer(
   env: Env,
   params: {
+    recipient: string;
+    destination: string;            // country or territory of the recipient
     destinationUrl: string;
-    destinationCountry: string;
     workerName: string;
     dataFields: string[];
     dataSubjectIdHash?: string;
     payload: RequestInit;
   }
 ): Promise<Response> {
-  if (!isAdequateDestination(params.destinationCountry)) {
-    // Check for an approved SCP/BCR decision before proceeding
-    const decision = await env.TRANSFER_DB.prepare(`
-      SELECT id FROM transfer_decisions
-      WHERE destination = ?1
-        AND status = 'active'
-        AND mechanism IN ('scp','bcr','consent')
-    `).bind(params.destinationCountry).first<{ id: string }>();
-
-    if (!decision) {
-      throw new Error(
-        `PDPA S26 violation: no approved transfer mechanism for ${params.destinationCountry}`
-      );
-    }
-
-    // Log transfer under SCP/BCR decision
-    await env.TRANSFER_DB.prepare(`
-      INSERT INTO transfer_log (id, decision_id, worker_name, destination_url,
-                                 data_subject_id, data_fields)
-      VALUES (?1,?2,?3,?4,?5,?6)
-    `).bind(
-      crypto.randomUUID(), decision.id, params.workerName,
-      params.destinationUrl, params.dataSubjectIdHash ?? null,
-      params.dataFields.join(',')
-    ).run();
+  const decision = await findActiveDecision(env, {
+    recipient: params.recipient,
+    destination: params.destination,
+  });
+  if (!decision) {
+    throw new Error(
+      `PDPA s.26 / reg 10: no recorded transfer route for ${params.recipient} (${params.destination})`
+    );
   }
+
+  await logTransfer(env, decision.id, {
+    workerName: params.workerName,
+    destinationUrl: params.destinationUrl,
+    dataSubjectIdHash: params.dataSubjectIdHash,
+    dataFields: params.dataFields,
+  });
 
   return fetch(params.destinationUrl, params.payload);
 }
 ```
 
-## SCP Metadata Validation at DPA Onboarding
+## Transfer Instrument Registration (reg 11 and reg 12)
 
 ```typescript
-// workers/pdpa-transfer/scp-onboard.ts
-// Validates that a proposed transfer to a non-adequate country has an SCP in place
-interface ScpRecord {
-  organisation: string;
-  country: string;
-  scpVersion: string;             // e.g. "PDPC-SCP-2021"
-  signedAt: string;
+// workers/pdpa-transfer/register-decision.ts
+// Validates the content the Regulations require before recording a route.
+export interface TransferDecisionRecord {
+  recipient: string;
+  destination: string;
+  mechanism: TransferMechanism;
+  evidenceRef: string;            // contract/BCR/certification reference, or consent/assessment record id
+  countries: string[];            // reg 11(2)(b): contract must specify permitted countries
+  groupEntity?: string;           // reg 11(3): BCR recipient must be a related recipient
   dataCategories: string[];
   purposes: string[];
   reviewIntervalDays?: number;
 }
 
-export async function registerScpTransfer(
-  scp: ScpRecord,
+export async function registerTransferDecision(
+  record: TransferDecisionRecord,
   db: D1Database
 ): Promise<string> {
-  if (isAdequateDestination(scp.country)) {
-    throw new Error(`${scp.country} is already adequate — SCP not required`);
+  if (record.mechanism === 'contract' && record.countries.length === 0) {
+    throw new Error('Reg 11(2)(b): a contract must specify the countries and territories covered');
+  }
+  if (record.mechanism === 'bcr' && (!record.groupEntity || record.countries.length === 0)) {
+    throw new Error('Reg 11(3): BCRs must specify the related recipients and the countries covered');
+  }
+  if (record.mechanism === 'certification' && !record.evidenceRef) {
+    throw new Error('Reg 12: record the APEC or Global CBPR/PRP certification held by the recipient');
   }
 
   const id = crypto.randomUUID();
-  const reviewDays = scp.reviewIntervalDays ?? 365;
-  const reviewDue  = new Date(Date.now() + reviewDays * 86400 * 1000).toISOString();
+  const reviewDays = record.reviewIntervalDays ?? 365;
+  const reviewDue = new Date(Date.now() + reviewDays * 86400 * 1000).toISOString();
 
   await db.prepare(`
     INSERT INTO transfer_decisions
-      (id, destination, mechanism, legal_reference, scp_version,
-       approved_at, review_due_at, approver, personal_data_categories, purpose)
-    VALUES (?1,?2,'scp','PDPA 2012 S26 Third Schedule — SCP',?3,?4,?5,'DPO',?6,?7)
+      (id, recipient, destination, mechanism, legal_reference, evidence_ref, group_entity,
+       recorded_at, review_due_at, approver, personal_data_categories, purpose)
+    VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9,'DPO',?10,?11)
   `).bind(
-    id, scp.country, scp.scpVersion, scp.signedAt, reviewDue,
-    scp.dataCategories.join(','), scp.purposes.join(',')
+    id, record.recipient, record.destination, record.mechanism,
+    `PDPA 2012 s.26; reg 10; ${record.mechanism}`,
+    record.evidenceRef, record.groupEntity ?? null,
+    new Date().toISOString(), reviewDue,
+    record.dataCategories.join(','), record.purposes.join(',')
   ).run();
 
   return id;
@@ -162,29 +196,26 @@ export async function registerScpTransfer(
 
 ```typescript
 // workers/pdpa-transfer/routing.ts
-// Use Cloudflare's cf.country to restrict processing to adequate destinations
+// Use Cloudflare's cf.country only as a network-location signal; it is not
+// proof of residence (see Gotchas). The compliance decision is the recorded
+// transfer decision for the recipient's country/territory.
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const cf = (req as Request & { cf: { country: string } }).cf;
     const userCountry = cf?.country ?? 'UNKNOWN';
 
-    // Singapore-resident data must stay in adequate destinations
-    // If the request originates in SG and the downstream is non-adequate, enforce SCP
     if (userCountry === 'SG') {
       const upstreamCountry = env.UPSTREAM_COUNTRY;  // set in wrangler.toml vars
-      if (!isAdequateDestination(upstreamCountry)) {
-        // Verify an active SCP covers this transfer
-        const decision = await env.TRANSFER_DB.prepare(`
-          SELECT id FROM transfer_decisions
-          WHERE destination = ?1 AND status = 'active'
-        `).bind(upstreamCountry).first();
+      const decision = await env.TRANSFER_DB.prepare(`
+        SELECT id FROM transfer_decisions
+        WHERE destination = ?1 AND status = 'active'
+      `).bind(upstreamCountry).first();
 
-        if (!decision) {
-          return Response.json(
-            { error: 'PDPA S26: No transfer authorisation for this destination' },
-            { status: 451 }  // Unavailable For Legal Reasons
-          );
-        }
+      if (!decision) {
+        return Response.json(
+          { error: 'PDPA s.26 / reg 10: no recorded transfer route for this destination' },
+          { status: 451 }  // Unavailable For Legal Reasons
+        );
       }
     }
 
@@ -200,10 +231,10 @@ export default {
 export default {
   async scheduled(_: ScheduledEvent, env: Env): Promise<void> {
     const { results } = await env.TRANSFER_DB.prepare(`
-      SELECT id, destination, mechanism, review_due_at
+      SELECT id, recipient, destination, mechanism, review_due_at
       FROM transfer_decisions
       WHERE review_due_at < datetime('now', '+30 days') AND status = 'active'
-    `).all<{ id: string; destination: string; mechanism: string; review_due_at: string }>();
+    `).all<{ id: string; recipient: string; destination: string; mechanism: string; review_due_at: string }>();
 
     if (results.length === 0) return;
 
@@ -213,7 +244,7 @@ export default {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        message: `PDPA S26 Transfer Review Alert`,
+        message: 'PDPA s.26 / reg 10 transfer review alert',
         due_within_30_days: results.length,
         overdue: overdue.length,
         items: results,
@@ -226,15 +257,15 @@ export default {
 ## Transfer Audit Report for PDPC Inquiry
 
 ```typescript
-// Produce transfer evidence summary for PDPC inquiry response
+// Produce transfer evidence summary for a PDPC inquiry response
 export async function generateTransferReport(
   db: D1Database,
   fromDate: string
 ): Promise<Record<string, unknown>> {
   const [decisions, logs] = await Promise.all([
     db.prepare(
-      `SELECT destination, mechanism, scp_version, personal_data_categories, status
-       FROM transfer_decisions WHERE approved_at >= ?1`
+      `SELECT recipient, destination, mechanism, evidence_ref, personal_data_categories, status
+       FROM transfer_decisions WHERE recorded_at >= ?1`
     ).bind(fromDate).all(),
     db.prepare(
       `SELECT tl.destination_url, tl.data_fields, tl.transferred_at, td.mechanism
@@ -245,7 +276,7 @@ export async function generateTransferReport(
 
   return {
     report_date: new Date().toISOString(),
-    pdpa_basis: 'Section 26 and Third Schedule — Transfer Limitation Obligation',
+    pdpa_basis: 'PDPA 2012 s.26; Personal Data Protection Regulations 2021 regs 10-12',
     period_from: fromDate,
     transfer_decisions: decisions.results,
     transfer_log_sample: logs.results,
@@ -256,16 +287,17 @@ export async function generateTransferReport(
 
 **Anti-patterns**
 
-- Treating Cloudflare's global network as a "transfer" — routing through Cloudflare's edge nodes does not constitute a cross-border transfer under PDPA if the controller's data is processed in Singapore; only deliberate outbound API calls to non-adequate third parties trigger S26.
-- Using data subject consent as the default mechanism — PDPA Third Schedule consent must be freely given, specific, and informed; it is impractical for routine B2C transfers and should be the last resort, not the first.
-- Assuming GDPR adequacy decisions bind Singapore — Singapore's PDPC maintains its own whitelist; an EU adequacy decision (e.g., for Japan) does not automatically mean PDPA adequacy.
+- Treating Cloudflare's global network as never a "transfer", or assuming only deliberate outbound API calls trigger s.26. The reg 9 "data in transit" definition applies only where personal data passes through Singapore in onward transportation without being accessed or used by, or disclosed to, any organisation other than the transferring organisation or its employee for that purpose; Workers or other edge processing that accesses or uses the data falls outside it.
+- Using individual consent as the default mechanism without complying with reg 10(3): consent is ineffective unless the individual was given a reasonable written summary of the extent of comparable protection, was not required to consent as a condition of service unless the transfer is reasonably necessary to provide the product or service, and was not misled.
+- Assuming EU adequacy decisions bind Singapore. The PDPA has no adequacy list and s.26 does not cross-refer to EU decisions; assess the reg 10(1) obligations or a reg 10(2) route regardless of the destination's EU status.
 - Logging destination URLs without pseudonymising data subject identifiers — the transfer log itself becomes personal data subject to PDPA minimisation obligations.
+- Calling contractual clauses "PDPC SCPs" or treating BCRs as requiring PDPC approval — no statutory SCPs exist and reg 11(3) BCRs have no approval step.
 
 **Gotchas**
 
-- The PDPC's Third Schedule country list is not published as a machine-readable API; build a D1 table for it and create a process to update it when the PDPC Advisory is amended.
-- BCRs under PDPA require PDPC approval of the BCR framework — unlike EU BCRs approved by a lead DPA. Start the BCR approval process 6–12 months before go-live for intra-group transfers.
-- Section 26(2) exception for transit data (data merely passing through Singapore with no processing) is narrow — Cloudflare's edge processing (Workers execution) may constitute processing even if data is not stored.
+- There is no PDPC adequacy country list to keep in D1 or update. Instead, monitor the Regulations and PDPC guidance — the PDPC Guide to Cross-Border Data Transfers (16 April 2026), the Advisory Guidelines on Key Concepts (revised 29 April 2026), and guidance on the ASEAN Model Contractual Clauses — and record the basis for each transfer decision.
+- Binding corporate rules under reg 11(3) need no PDPC approval, but they can be used only for recipients related to the transferring organisation (control, common control, or direct/indirect control), must require comparable protection, and must specify the recipients, the countries and territories covered, and the rights and obligations provided. Start drafting 6–12 months before go-live for intra-group transfers.
+- Transit under reg 10(2)(d) turns on the reg 9 definition. Edge compute that runs on the data is access or use, so review each data flow's actual processing before classifying it as transit.
 - The Cloudflare `cf.country` property reflects the user's network location, not their legal residence — a Singapore resident using a VPN appears as a different country. Rely on account-level metadata, not only IP geolocation, for compliance decisions.
 
 **Verification**
@@ -273,7 +305,7 @@ export async function generateTransferReport(
 ```bash
 # Check all active transfer decisions and their mechanisms
 wrangler d1 execute TRANSFER_DB --command \
-  "SELECT destination, mechanism, review_due_at, status FROM transfer_decisions WHERE status='active';"
+  "SELECT recipient, destination, mechanism, review_due_at, status FROM transfer_decisions WHERE status='active';"
 
 # Count transfer events by destination in last 30 days
 wrangler d1 execute TRANSFER_DB --command \
@@ -294,8 +326,9 @@ wrangler d1 execute TRANSFER_DB --command \
 
 **Sources**
 
-- Singapore PDPA 2012, Section 26 and Third Schedule — Transfer Limitation Obligation
-- PDPC Advisory Guidelines on the PDPA for Selected Topics, Part 5 — Transfer of Personal Data Outside Singapore (revised 2021)
-- PDPC Standard Contractual Clauses (Singapore SCPs) — February 2022
-- PDPC Guide on Transfer of Personal Data outside Singapore (2021)
-- Cloudflare Docs — cf.country geolocation property
+- Personal Data Protection Act 2012 (2020 Revised Edition), s.26 and Part 6: https://sso.agc.gov.sg/Act/PDPA2012
+- Personal Data Protection Regulations 2021 (S 63/2021), Part 3 (regs 9–12), as at 18 December 2026: https://sso.agc.gov.sg/SL/PDPA2012-S63-2021
+- PDPC Guide to Cross-Border Data Transfers (16 April 2026): https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/guide-to-cross-border-data-transfers
+- PDPC Advisory Guidelines on Key Concepts in the PDPA (revised 29 April 2026): https://www.pdpc.gov.sg/assets/34058be5-ae13-4c40-89e6-1c945d19f65c
+- PDPC guidance on use of ASEAN Model Contractual Clauses: https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Practical-Guidance-Provided-by-PDPC/Singapore-Guidance-for-Use-of-ASEAN-MCCs---010921.pdf
+- Cloudflare Docs — Request.cf property (`cf.country`)
