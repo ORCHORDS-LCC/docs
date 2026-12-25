@@ -366,7 +366,7 @@ Compliance and management-system standards from ISO, IEC, IEEE, NIST and the rec
 - [OWASP ASVS Compliance on Cloudflare Workers](oproject-asvs-workers-security-verification.md)
 - [p2b-ranking-transparency-platform-terms](p2b-ranking-transparency-platform-terms.md)
 - [Pakistan PECA Content Moderation on Cloudflare Workers](pakistan-peca-content-moderation-workers.md)
-- [Pakistan Personal Data Protection Bill (PDPB) — Cloudflare Workers D1](pakistan-pdpb-workers-d1.md)
+- [Pakistan Personal Data Protection Bill — Readiness on Cloudflare Workers & D1](pakistan-pdpb-workers-d1.md)
 - [Panama Ley 81 Data Protection — Cloudflare Workers & D1](panama-ley-81-data-protection-workers-d1.md)
 - [payment-card-surcharge-disclosure-us](payment-card-surcharge-disclosure-us.md)
 - [PCI DSS Card Tokenization in Cloudflare Workers](workers-pci-dss-card-tokenization.md)
