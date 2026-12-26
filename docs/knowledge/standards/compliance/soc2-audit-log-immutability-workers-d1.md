@@ -2,316 +2,523 @@
 
 Date: 2026-08-23 / Author: example.com / Status: production
 
----
+## Status correction
+
+Corrected on 2026-12-26 against the AICPA 2017 Trust Services Criteria (with revised points of focus 2022), 45 CFR Part 164 Subpart C where ePHI is involved, Cloudflare D1, R2, Durable Objects, Workers limits and Cloudflare Queues documentation.
+
+Earlier revisions said a failing SOC 2 auditor finding under CC7.2 and CC9.1 requires append-only rows that application code cannot overwrite or delete, claimed the 2022 criteria update added an explicit logging-hardening expectation, used a missing `audit_log_seq` table, read the chain head outside a serialization boundary, treated R2 bucket locks as an Object Lock WORM guarantee that must be enabled at bucket creation, stored ISO text timestamps and returned whole rows from an unauthenticated evidence endpoint. Corrected positions:
+
+- **SOC 2 is an attestation engagement, not a statute**: the AICPA 2017 Trust Services Criteria (with revised points of focus 2022) are criteria used in SOC 2 examinations. Criteria relevant to this card include CC6.1 logical access security, CC7.1 detection and monitoring procedures with change-detection mechanisms, CC7.2 monitoring system components for anomalies and analysing whether they are security events, CC7.3 evaluating security events, and CC7.4 incident response. CC7.2's points of focus mention logging of unusual system activities; no criterion uses the phrase append-only, hash chain, or WORM, and CC9.1 addresses risk mitigation for business disruptions rather than log immutability. Scope the controls and evidence with the auditor and the system description; do not present local controls as quoted criteria.
+- **D1 triggers are available but are not a WORM boundary**: D1 supports SQLite `CREATE TRIGGER` statements, so `BEFORE UPDATE` and `BEFORE DELETE` abort triggers are a useful defense against accidental mutation. Anyone with schema or account access can drop a trigger or edit rows, and a D1 Workers binding does not document a read-only mode. Separate databases, least-privilege account administration, independently held anchors and review are required to support integrity assertions.
+- **Hash chains need serialization and an independent anchor**: each row's `prev_hash` must be read and written under one serialized writer. A Durable Object's `blockConcurrencyWhile` serializes calls to one object (with a 30-second timeout and reset on an uncaught callback error); the card uses a dedicated object to read the prior hash from D1 and insert the next row with `RETURNING seq`. A chain stored only in the same D1 database can be recomputed by an administrator who can rewrite every row; record periodic anchors to a destination with different administrative control.
+- **R2 is not an Object Lock WORM store**: R2 bucket locks prevent overwriting and deleting objects matching a prefix for a configured period or indefinitely, and rules can be added or removed through the dashboard, CLI or API. They are not S3 Object Lock compliance mode, they do not make objects immutable against the account that can remove the rule, and bucket lock rules can be removed before a bucket is emptied. Lifecycle rules can expire objects and bucket lock rules take precedence over lifecycle deletion. Archive copies to R2 as NDJSON with a deterministic key and record the anchor; treat bucket lock rules as a retention control, not an irreversible guarantee.
+- **Timestamps and payload limits**: use Unix seconds in D1 and convert with `datetime(..., 'unixepoch')` only for display. D1 limits include 100 bound parameters per query, 100 KB per SQL statement, 30 seconds per query, 2 MB per row, a 50 MB query result limit effective 4 November 2026, and 10 GB paid or 500 MB free per database. R2 limits include 1,024-byte object keys, 8,192 bytes of object metadata and one concurrent write per second to the same key. Keep audit payloads bounded and redact secrets and unnecessary personal data.
+- **Evidence access is itself controlled and recorded**: the prior evidence endpoint had no authentication and used `SELECT *` in the archive query. The rewrite requires a bearer token verified by SHA-256 comparison, uses explicit columns, validates the time range, records every export in `audit_evidence_exports`, and requires a recent successful chain verification before an export is treated as trusted evidence.
+- **Code and evidence**: replaced the missing sequence table, in-memory chain pattern and unauthenticated handlers with `audit_events`, `audit_anchors`, `audit_verification_runs` and `audit_evidence_exports`, a Durable Object serialized append path, a paged chain verifier, an R2 anchor writer, an authorized evidence export and six Verification SQL queries.
 
 ## Symptom / Use-case
 
-Your SOC 2 Type II auditor flags that audit logs stored in D1 can be updated or deleted by application code, failing CC7.2 (Monitoring of System Operations) and CC9.1 (Risk Mitigation). You need:
+A SOC 2 readiness review finds that audit events in a D1 database can be edited or deleted by application code, that the hash chain is computed from a read that can race with another write, and that archived evidence depends on an R2 bucket setting treated as WORM storage. You need an honest integrity design:
 
-- Append-only audit log rows that application code **cannot** overwrite or delete.
-- Cryptographic chaining so tampering is detectable.
-- Log forwarding to an out-of-band immutable store (R2 + WORM Object Lock equivalent).
-- Evidence package the auditor can inspect without touching production data.
-
----
+- Append-only behavior that raises the cost of accidental or casual mutation, while documenting that D1 is not immutable storage.
+- A serialized hash chain with a paged verifier and independent anchors.
+- An out-of-band NDJSON archive with a recorded digest and retention rules that are described accurately.
+- An authenticated evidence export that is itself recorded.
 
 ## Context
 
-SOC 2 CC7.2 requires the organization to "monitor system components for anomalies that are indicative of malicious acts, natural disasters, and errors affecting the entity's ability to achieve its objectives." Auditors interpret this to require **tamper-evident, append-only** logs. The AICPA's 2022 trust services criteria update added an explicit expectation that logging infrastructure itself be hardened against privileged-user tampering.
+The AICPA 2017 Trust Services Criteria (revised points of focus 2022) CC7.1 through CC7.4 cover detection, monitoring, evaluation of security events and incident response. CC7.2 says the entity monitors system components and their operation for anomalies and analyses whether they represent security events; its points of focus include logging of unusual system activities. The criteria do not mandate a specific log schema, hash algorithm, append-only trigger or Merkle chain. SOC 2 is an examination against criteria selected for the engagement, and management designs controls that meet its commitments and system requirements. Where the same data includes ePHI, 45 CFR 164.312(b) separately requires mechanisms that record and examine activity and 164.312(c) requires protection against improper alteration or destruction.
 
-D1 is a SQLite-based relational store. SQLite has no built-in row-level write protection, so immutability must be enforced at the application and infrastructure layer.
+Cloudflare D1 is SQLite-based. It supports `CREATE TRIGGER`, `RETURNING`, `batch()` and JSON functions, rejects transaction-control statements through bindings, and is mutable by any principal with sufficient account or schema access. Cloudflare R2 supports bucket lock rules and object lifecycle rules; neither is an Object Lock compliance mode. Cloudflare Queues provides at-least-once delivery and requires idempotent consumers; this card uses a Durable Object for serialized D1 writes instead of a queue for the chain head.
 
----
-
-## 1. Hash-Chained Audit Log Schema
+## 1. Schema — Append-Only Events, Anchors, Verification Runs and Evidence Exports
 
 ```sql
--- migrations/0001_immutable_audit_log.sql
-CREATE TABLE IF NOT EXISTS audit_log (
-  id            INTEGER PRIMARY KEY AUTOINCREMENT,
-  occurred_at   TEXT    NOT NULL DEFAULT (datetime('now')),
-  event_type    TEXT    NOT NULL,
-  actor_id      TEXT,
-  subject_type  TEXT,
-  subject_id    TEXT,
-  payload_json  TEXT    NOT NULL DEFAULT '{}',
-  prev_hash     TEXT    NOT NULL,  -- SHA-256 of previous row's own_hash
-  own_hash      TEXT    NOT NULL   -- SHA-256(id||occurred_at||event_type||payload_json||prev_hash)
+CREATE TABLE IF NOT EXISTS audit_events (
+  seq         INTEGER PRIMARY KEY AUTOINCREMENT,
+  event_id    TEXT    NOT NULL UNIQUE,
+  occurred_at INTEGER NOT NULL,
+  event_type  TEXT    NOT NULL CHECK (length(event_type) BETWEEN 1 AND 80),
+  actor_ref   TEXT    NOT NULL,
+  subject_ref TEXT,
+  payload_json TEXT   NOT NULL DEFAULT '{}',
+  prev_hash   TEXT    NOT NULL CHECK (length(prev_hash) = 64),
+  own_hash    TEXT    NOT NULL UNIQUE CHECK (length(own_hash) = 64),
+  CHECK (occurred_at > 0)
 );
 
--- Prevent DELETE and UPDATE at the SQL trigger level
-CREATE TRIGGER audit_log_no_update
-  BEFORE UPDATE ON audit_log
+CREATE INDEX IF NOT EXISTS idx_audit_events_time
+  ON audit_events (occurred_at, seq);
+
+CREATE TRIGGER IF NOT EXISTS audit_events_no_update
+BEFORE UPDATE ON audit_events
 BEGIN
-  SELECT RAISE(ABORT, 'audit_log rows are immutable');
+  SELECT RAISE(ABORT, 'audit_events is append-only');
 END;
 
-CREATE TRIGGER audit_log_no_delete
-  BEFORE DELETE ON audit_log
+CREATE TRIGGER IF NOT EXISTS audit_events_no_delete
+BEFORE DELETE ON audit_events
 BEGIN
-  SELECT RAISE(ABORT, 'audit_log rows are immutable');
+  SELECT RAISE(ABORT, 'audit_events is append-only');
 END;
+
+CREATE TABLE IF NOT EXISTS audit_anchors (
+  anchor_id      TEXT    PRIMARY KEY,
+  through_seq    INTEGER NOT NULL,
+  chain_hash     TEXT    NOT NULL CHECK (length(chain_hash) = 64),
+  anchor_target  TEXT    NOT NULL,
+  anchor_sha256  TEXT    NOT NULL CHECK (length(anchor_sha256) = 64),
+  recorded_at    INTEGER NOT NULL,
+  CHECK (through_seq > 0),
+  CHECK (recorded_at > 0)
+);
+
+CREATE TABLE IF NOT EXISTS audit_verification_runs (
+  run_id       TEXT    PRIMARY KEY,
+  started_at   INTEGER NOT NULL,
+  finished_at  INTEGER,
+  from_seq     INTEGER NOT NULL,
+  through_seq  INTEGER NOT NULL,
+  checked_rows INTEGER NOT NULL DEFAULT 0,
+  result       TEXT    NOT NULL CHECK (result IN ('valid', 'broken', 'incomplete')),
+  broken_seq   INTEGER,
+  CHECK (checked_rows >= 0)
+);
+
+CREATE TABLE IF NOT EXISTS audit_evidence_exports (
+  export_id    TEXT    PRIMARY KEY,
+  requested_by TEXT    NOT NULL,
+  from_time    INTEGER NOT NULL,
+  to_time      INTEGER NOT NULL,
+  row_count    INTEGER NOT NULL CHECK (row_count >= 0),
+  chain_valid  INTEGER NOT NULL CHECK (chain_valid IN (0, 1)),
+  exported_at  INTEGER NOT NULL,
+  CHECK (to_time >= from_time)
+);
 ```
 
----
-
-## 2. Hash-Chain Insert Helper
+## 2. TypeScript — Serialized Append, Paged Verification, R2 Anchors and Evidence Export
 
 ```typescript
-// lib/audit-log.ts
-import { createHash } from "node:crypto"; // available in Workers via Crypto Web API
+import { DurableObject } from 'cloudflare:workers';
 
-const GENESIS_HASH = "0000000000000000000000000000000000000000000000000000000000000000";
-
-async function sha256(data: string): Promise<string> {
-  const buf = await crypto.subtle.digest(
-    "SHA-256",
-    new TextEncoder().encode(data)
-  );
-  return Array.from(new Uint8Array(buf))
-    .map((b) => b.toString(16).padStart(2, "0"))
-    .join("");
-}
-
-export interface AuditEntry {
-  eventType: string;
-  actorId?: string;
-  subjectType?: string;
-  subjectId?: string;
-  payload?: Record<string, unknown>;
-}
-
-export async function appendAuditLog(
-  entry: AuditEntry,
-  db: D1Database
-): Promise<void> {
-  // Fetch the hash of the last row (serialized to avoid race conditions)
-  const last = await db
-    .prepare(
-      "SELECT id, own_hash FROM audit_log ORDER BY id DESC LIMIT 1"
-    )
-    .first<{ id: number; own_hash: string }>();
-
-  const prevHash = last?.own_hash ?? GENESIS_HASH;
-  const occurredAt = new Date().toISOString();
-  const payloadJson = JSON.stringify(entry.payload ?? {});
-
-  // Tentative own_hash (id is auto-assigned, use a placeholder then update)
-  // Pattern: insert with temporary hash, read back the id, recompute with real id, update hash field.
-  // Since triggers block UPDATE, we must compute the hash before insert using a sequence trick.
-
-  // Workaround: use a separate sequence table for deterministic next ID
-  const { results: seqResult } = await db
-    .prepare("INSERT INTO audit_log_seq DEFAULT VALUES RETURNING id")
-    .all<{ id: number }>();
-  const nextId = seqResult[0].id;
-
-  const ownHash = await sha256(
-    `${nextId}|${occurredAt}|${entry.eventType}|${payloadJson}|${prevHash}`
-  );
-
-  await db
-    .prepare(
-      `INSERT INTO audit_log
-         (id, occurred_at, event_type, actor_id, subject_type, subject_id,
-          payload_json, prev_hash, own_hash)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
-    )
-    .bind(
-      nextId,
-      occurredAt,
-      entry.eventType,
-      entry.actorId ?? null,
-      entry.subjectType ?? null,
-      entry.subjectId ?? null,
-      payloadJson,
-      prevHash,
-      ownHash
-    )
-    .run();
-}
-```
-
----
-
-## 3. Chain Integrity Verifier
-
-```typescript
-// workers/audit-log-verify.ts
-export async function verifyAuditChain(
-  db: D1Database
-): Promise<{ valid: boolean; brokenAt?: number }> {
-  const GENESIS =
-    "0000000000000000000000000000000000000000000000000000000000000000";
-  const { results } = await db
-    .prepare(
-      `SELECT id, occurred_at, event_type, payload_json, prev_hash, own_hash
-       FROM audit_log ORDER BY id ASC`
-    )
-    .all<{
-      id: number;
-      occurred_at: string;
-      event_type: string;
-      payload_json: string;
-      prev_hash: string;
-      own_hash: string;
-    }>();
-
-  let expectedPrev = GENESIS;
-
-  for (const row of results) {
-    if (row.prev_hash !== expectedPrev) {
-      return { valid: false, brokenAt: row.id };
-    }
-    const recomputed = await sha256(
-      `${row.id}|${row.occurred_at}|${row.event_type}|${row.payload_json}|${row.prev_hash}`
-    );
-    if (recomputed !== row.own_hash) {
-      return { valid: false, brokenAt: row.id };
-    }
-    expectedPrev = row.own_hash;
-  }
-
-  return { valid: true };
-}
-
-async function sha256(data: string): Promise<string> {
-  const buf = await crypto.subtle.digest(
-    "SHA-256",
-    new TextEncoder().encode(data)
-  );
-  return Array.from(new Uint8Array(buf))
-    .map((b) => b.toString(16).padStart(2, "0"))
-    .join("");
-}
-```
-
----
-
-## 4. Offload to R2 for Out-of-Band Immutability
-
-```typescript
-// workers/audit-log-archive.ts — scheduled: "0 0 * * *"
 export interface Env {
   DB: D1Database;
   AUDIT_BUCKET: R2Bucket;
+  AUDIT_CHAIN: DurableObjectNamespace<AuditChainDO>;
+  AUDITOR_TOKEN_SHA256: string;
 }
 
-export default {
-  async scheduled(_event: ScheduledEvent, env: Env): Promise<void> {
-    const yesterday = new Date();
-    yesterday.setDate(yesterday.getDate() - 1);
-    const dateKey = yesterday.toISOString().split("T")[0]; // e.g. "2026-08-22"
+export interface AuditEventInput {
+  eventId?: string;
+  occurredAt?: number;
+  eventType: string;
+  actorRef: string;
+  subjectRef?: string | null;
+  payload?: Record<string, unknown>;
+}
 
-    const { results } = await env.DB.prepare(
-      `SELECT * FROM audit_log
-       WHERE date(occurred_at) = ?
-       ORDER BY id ASC`
-    )
-      .bind(dateKey)
-      .all();
+interface AuditRow {
+  seq: number;
+  event_id: string;
+  occurred_at: number;
+  event_type: string;
+  actor_ref: string;
+  subject_ref: string | null;
+  payload_json: string;
+  prev_hash: string;
+  own_hash: string;
+}
 
-    if (results.length === 0) return;
+export interface VerificationResult {
+  valid: boolean;
+  brokenSeq?: number;
+  checked: number;
+  lastSeq: number;
+  lastHash: string;
+}
 
-    const jsonl = results.map((r) => JSON.stringify(r)).join("\n");
-    const key = `audit-logs/${dateKey}.jsonl`;
+const GENESIS_HASH = '0'.repeat(64);
+const EVENT_ID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const EVENT_TYPE_PATTERN = /^[a-z0-9][a-z0-9_.-]{0,79}$/;
+const ACTOR_PATTERN = /^[A-Za-z0-9_.:@| -]{1,128}$/;
 
-    // R2 Object Lock (if enabled on bucket) provides WORM guarantee
-    await env.AUDIT_BUCKET.put(key, jsonl, {
-      httpMetadata: { contentType: "application/x-ndjson" },
-      customMetadata: {
-        rowCount: String(results.length),
-        archivedAt: new Date().toISOString(),
-        law: "SOC2-CC7.2",
-      },
+export async function sha256Hex(value: string): Promise<string> {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(digest))
+    .map((byte) => byte.toString(16).padStart(2, '0'))
+    .join('');
+}
+
+function canonicalEvent(event: {
+  eventId: string;
+  occurredAt: number;
+  eventType: string;
+  actorRef: string;
+  subjectRef: string | null;
+  payloadJson: string;
+  prevHash: string;
+}): string {
+  return [
+    event.eventId,
+    String(event.occurredAt),
+    event.eventType,
+    event.actorRef,
+    event.subjectRef ?? '',
+    event.payloadJson,
+    event.prevHash,
+  ].join('\n');
+}
+
+function validateEventInput(input: AuditEventInput): void {
+  if (!EVENT_TYPE_PATTERN.test(input.eventType)) throw new Error('invalid event type');
+  if (!ACTOR_PATTERN.test(input.actorRef)) throw new Error('invalid actor reference');
+  if (input.subjectRef && !ACTOR_PATTERN.test(input.subjectRef)) throw new Error('invalid subject reference');
+  if (input.eventId && !EVENT_ID_PATTERN.test(input.eventId)) throw new Error('invalid event id');
+  if (input.occurredAt !== undefined && (!Number.isInteger(input.occurredAt) || input.occurredAt <= 0)) {
+    throw new Error('invalid occurred_at');
+  }
+}
+
+export class AuditChainDO extends DurableObject<Env> {
+  async append(input: AuditEventInput): Promise<{ seq: number; eventId: string; ownHash: string }> {
+    validateEventInput(input);
+    const eventId = input.eventId ?? crypto.randomUUID();
+    const occurredAt = input.occurredAt ?? Math.floor(Date.now() / 1000);
+    const actorRef = input.actorRef;
+    const subjectRef = input.subjectRef ?? null;
+    const payloadJson = JSON.stringify(input.payload ?? {});
+    if (new TextEncoder().encode(payloadJson).byteLength > 16_384) {
+      throw new Error('payload exceeds 16 KiB');
+    }
+
+    let result: { seq: number; eventId: string; ownHash: string } | null = null;
+    let failure: unknown = null;
+
+    await this.ctx.blockConcurrencyWhile(async () => {
+      try {
+        const last = await this.env.DB.prepare(
+          'SELECT seq, own_hash FROM audit_events ORDER BY seq DESC LIMIT 1',
+        ).first<{ seq: number; own_hash: string }>();
+        const prevHash = last?.own_hash ?? GENESIS_HASH;
+        const ownHash = await sha256Hex(canonicalEvent({
+          eventId,
+          occurredAt,
+          eventType: input.eventType,
+          actorRef,
+          subjectRef,
+          payloadJson,
+          prevHash,
+        }));
+        const row = await this.env.DB.prepare(
+          `INSERT INTO audit_events
+             (event_id, occurred_at, event_type, actor_ref, subject_ref, payload_json, prev_hash, own_hash)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+           RETURNING seq`,
+        ).bind(
+          eventId,
+          occurredAt,
+          input.eventType,
+          actorRef,
+          subjectRef,
+          payloadJson,
+          prevHash,
+          ownHash,
+        ).first<{ seq: number }>();
+        if (!row) throw new Error('append did not return a sequence');
+        result = { seq: row.seq, eventId, ownHash };
+      } catch (error) {
+        failure = error;
+      }
     });
 
-    console.log(`[AUDIT-ARCHIVE] ${results.length} rows archived to ${key}`);
-  },
-};
+    if (failure) throw failure;
+    if (!result) throw new Error('append did not complete');
+    return result;
+  }
+}
+
+export async function appendAuditEvent(env: Env, input: AuditEventInput) {
+  const id = env.AUDIT_CHAIN.idFromName('primary-soc2-audit-chain');
+  return env.AUDIT_CHAIN.get(id).append(input);
+}
+
+export async function verifyAuditChain(db: D1Database, pageSize = 500): Promise<VerificationResult> {
+  let afterSeq = 0;
+  let expectedPrev = GENESIS_HASH;
+  let checked = 0;
+
+  for (;;) {
+    const { results } = await db.prepare(
+      `SELECT seq, event_id, occurred_at, event_type, actor_ref, subject_ref,
+              payload_json, prev_hash, own_hash
+       FROM audit_events
+       WHERE seq > ?
+       ORDER BY seq ASC
+       LIMIT ?`,
+    ).bind(afterSeq, pageSize).all<AuditRow>();
+
+    if (results.length === 0) break;
+
+    for (const row of results) {
+      if (row.prev_hash !== expectedPrev) {
+        return { valid: false, brokenSeq: row.seq, checked, lastSeq: afterSeq, lastHash: expectedPrev };
+      }
+      const recomputed = await sha256Hex(canonicalEvent({
+        eventId: row.event_id,
+        occurredAt: row.occurred_at,
+        eventType: row.event_type,
+        actorRef: row.actor_ref,
+        subjectRef: row.subject_ref,
+        payloadJson: row.payload_json,
+        prevHash: row.prev_hash,
+      }));
+      if (recomputed !== row.own_hash) {
+        return { valid: false, brokenSeq: row.seq, checked, lastSeq: afterSeq, lastHash: expectedPrev };
+      }
+      expectedPrev = row.own_hash;
+      afterSeq = row.seq;
+      checked += 1;
+    }
+    if (results.length < pageSize) break;
+  }
+
+  return { valid: true, checked, lastSeq: afterSeq, lastHash: expectedPrev };
+}
+
+export async function verifyAndRecord(db: D1Database): Promise<VerificationResult> {
+  const runId = crypto.randomUUID();
+  const startedAt = Math.floor(Date.now() / 1000);
+  const result = await verifyAuditChain(db);
+  await db.prepare(
+    `INSERT INTO audit_verification_runs
+       (run_id, started_at, finished_at, from_seq, through_seq, checked_rows, result, broken_seq)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+  ).bind(
+    runId,
+    startedAt,
+    Math.floor(Date.now() / 1000),
+    1,
+    result.lastSeq,
+    result.checked,
+    result.valid ? 'valid' : 'broken',
+    result.brokenSeq ?? null,
+  ).run();
+  return result;
+}
+
+export async function archiveAuditSegment(
+  env: Env,
+  throughSeq: number,
+): Promise<{ anchorId: string; objectKey: string; rows: number; sha256: string } | null> {
+  const { results } = await env.DB.prepare(
+    `SELECT seq, event_id, occurred_at, event_type, actor_ref, subject_ref,
+            payload_json, prev_hash, own_hash
+     FROM audit_events
+     WHERE seq <= ?
+     ORDER BY seq ASC
+     LIMIT 2000`,
+  ).bind(throughSeq).all<AuditRow>();
+  if (results.length === 0) return null;
+
+  const body = results.map((row) => JSON.stringify(row)).join('\n') + '\n';
+  const digest = await sha256Hex(body);
+  const objectKey = `audit-archive/${String(results[0].seq).padStart(12, '0')}-${String(results[results.length - 1].seq).padStart(12, '0')}.ndjson`;
+  const lastRow = results[results.length - 1];
+  const stored = await env.AUDIT_BUCKET.put(objectKey, body, {
+    httpMetadata: { contentType: 'application/x-ndjson' },
+    customMetadata: {
+      throughSeq: String(lastRow.seq),
+      chainHash: lastRow.own_hash,
+      sha256: digest,
+    },
+  });
+  if (!stored) throw new Error('R2 archive write returned null');
+
+  const anchorId = crypto.randomUUID();
+  await env.DB.prepare(
+    `INSERT INTO audit_anchors
+       (anchor_id, through_seq, chain_hash, anchor_target, anchor_sha256, recorded_at)
+     VALUES (?, ?, ?, ?, ?, ?)`,
+  ).bind(
+    anchorId,
+    lastRow.seq,
+    lastRow.own_hash,
+    objectKey,
+    digest,
+    Math.floor(Date.now() / 1000),
+  ).run();
+  return { anchorId, objectKey, rows: results.length, sha256: digest };
+}
+
+function timingSafeHexEqual(left: string, right: string): boolean {
+  if (left.length !== right.length) return false;
+  let difference = 0;
+  for (let index = 0; index < left.length; index += 1) {
+    difference |= left.charCodeAt(index) ^ right.charCodeAt(index);
+  }
+  return difference === 0;
+}
+
+async function authorizeAuditor(request: Request, env: Env): Promise<boolean> {
+  const header = request.headers.get('Authorization');
+  if (!header || !header.startsWith('Bearer ')) return false;
+  const digest = await sha256Hex(header.slice(7).trim());
+  return timingSafeHexEqual(digest, env.AUDITOR_TOKEN_SHA256.toLowerCase());
+}
+
+export async function exportAuditEvidence(request: Request, env: Env): Promise<Response> {
+  if (!(await authorizeAuditor(request, env))) {
+    return new Response('Unauthorized', { status: 401 });
+  }
+  const url = new URL(request.url);
+  const from = Number(url.searchParams.get('from'));
+  const to = Number(url.searchParams.get('to'));
+  if (!Number.isInteger(from) || !Number.isInteger(to) || from <= 0 || to < from || to - from > 366 * 86400) {
+    return Response.json({ error: 'invalid time range' }, { status: 400 });
+  }
+
+  const verification = await verifyAuditChain(env.DB);
+  const { results } = await env.DB.prepare(
+    `SELECT seq, event_id, occurred_at, event_type, actor_ref, subject_ref,
+            own_hash, prev_hash
+     FROM audit_events
+     WHERE occurred_at >= ? AND occurred_at <= ?
+     ORDER BY seq ASC
+     LIMIT 1000`,
+  ).bind(from, to).all<Omit<AuditRow, 'payload_json'>>();
+  const exportId = crypto.randomUUID();
+  await env.DB.prepare(
+    `INSERT INTO audit_evidence_exports
+       (export_id, requested_by, from_time, to_time, row_count, chain_valid, exported_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`,
+  ).bind(
+    exportId,
+    'auditor-token',
+    from,
+    to,
+    results.length,
+    verification.valid ? 1 : 0,
+    Math.floor(Date.now() / 1000),
+  ).run();
+
+  return Response.json({
+    exportId,
+    range: { from, to },
+    verification,
+    rowCount: results.length,
+    rows: results,
+  });
+}
 ```
 
----
+## 3. Verification
 
-## 5. Evidence Export for Auditor
-
-```typescript
-// workers/audit-evidence.ts — internal-only endpoint, IP-restricted
-export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
-    const url = new URL(request.url);
-    const from = url.searchParams.get("from") ?? "2026-01-01";
-    const to = url.searchParams.get("to") ?? new Date().toISOString();
-
-    const { results } = await env.DB.prepare(
-      `SELECT id, occurred_at, event_type, actor_id, subject_type,
-              subject_id, own_hash, prev_hash
-       FROM audit_log
-       WHERE occurred_at BETWEEN ? AND ?
-       ORDER BY id ASC`
-    )
-      .bind(from, to)
-      .all();
-
-    const integrity = await verifyAuditChain(env.DB);
-
-    return new Response(
-      JSON.stringify({ integrity, rowCount: results.length, rows: results }),
-      { headers: { "Content-Type": "application/json" } }
-    );
-  },
-};
+```sql
+WITH ordered AS (
+  SELECT
+    seq,
+    prev_hash,
+    LAG(own_hash) OVER (ORDER BY seq) AS previous_hash
+  FROM audit_events
+)
+SELECT seq, prev_hash, previous_hash
+FROM ordered
+WHERE prev_hash <> COALESCE(previous_hash, '0000000000000000000000000000000000000000000000000000000000000000')
+ORDER BY seq
+LIMIT 50;
 ```
 
----
+```sql
+SELECT own_hash, COUNT(*) AS copies
+FROM audit_events
+GROUP BY own_hash
+HAVING COUNT(*) > 1
+LIMIT 50;
+```
+
+```sql
+SELECT
+  (SELECT COALESCE(MAX(seq), 0) FROM audit_events) AS latest_seq,
+  (SELECT COALESCE(MAX(through_seq), 0) FROM audit_anchors) AS anchored_seq,
+  (SELECT COALESCE(MAX(seq), 0) FROM audit_events)
+    - (SELECT COALESCE(MAX(through_seq), 0) FROM audit_anchors) AS unanchored_rows;
+```
+
+```sql
+SELECT run_id, started_at, through_seq, result, broken_seq, checked_rows
+FROM audit_verification_runs
+WHERE result <> 'valid'
+   OR finished_at IS NULL
+   OR checked_rows = 0
+ORDER BY started_at DESC
+LIMIT 50;
+```
+
+```sql
+SELECT e.export_id, e.requested_by, e.from_time, e.to_time, e.row_count, e.exported_at
+FROM audit_evidence_exports e
+WHERE e.chain_valid = 0
+   OR NOT EXISTS (
+     SELECT 1
+     FROM audit_verification_runs v
+     WHERE v.result = 'valid'
+       AND v.finished_at BETWEEN e.exported_at - 3600 AND e.exported_at
+   )
+ORDER BY e.exported_at DESC
+LIMIT 50;
+```
+
+```sql
+SELECT
+  date(occurred_at, 'unixepoch') AS day,
+  event_type,
+  COUNT(*) AS event_count
+FROM audit_events
+GROUP BY day, event_type
+ORDER BY day DESC, event_count DESC
+LIMIT 100;
+```
 
 ## Anti-patterns
 
-- **Relying solely on D1 triggers for immutability**: Triggers can be dropped by a privileged migration; pair with out-of-band R2 archival.
-- **Using sequential timestamps as chain anchors**: Clocks can be manipulated; use the auto-increment `id` as the primary chain anchor, not the timestamp.
-- **Storing sensitive PII in payload_json unredacted**: Audit logs may be exported to auditors — pseudonymize subject identifiers.
-- **Verifying chain only on demand**: Run `verifyAuditChain` on a daily schedule and alert on any failure; do not wait for the annual audit.
-
----
+- Treating D1 triggers as immutable storage: triggers are schema objects that can be dropped, and privileged principals can still rewrite rows. Pair triggers with least-privilege administration, separate databases and independently held anchors.
+- Computing the next hash from a separate SELECT outside a serialized writer, or keeping the chain head only in Durable Object memory. Use one serialized Durable Object per chain and read the prior hash from D1 inside `blockConcurrencyWhile`.
+- Calling an R2 bucket lock rule an Object Lock compliance mode or assuming it cannot be removed. Rules can be removed and are not a substitute for an independently controlled anchor.
+- Writing raw personal data, credentials or clinical payloads into audit payloads. Store opaque references and redact secrets.
+- Using `SELECT *` in archive or evidence queries, accepting string ISO timestamps, or leaving the evidence endpoint unauthenticated.
+- Returning an auditor report when the most recent chain verification is stale or failed; the export evidence is incomplete.
 
 ## Gotchas
 
-- **D1 SQLite WAL mode**: D1 manages WAL internally; you cannot set `PRAGMA journal_mode=DELETE` to disable WAL. The trigger-based immutability is the correct layer.
-- **Batch inserts break the chain**: Each `appendAuditLog` call must be serialized; concurrent calls race on `prev_hash`. Use a D1 Durable Object or queue to serialize inserts under high throughput.
-- **R2 Object Lock is bucket-level**: Enable Object Lock on the archive bucket at creation time — it cannot be added retroactively.
-- **`RETURNING` clause in D1**: Available from SQLite 3.35+; D1 supports it. Use it for the sequence trick shown above.
-
----
-
-## Verification
-
-```bash
-# Trigger integrity check manually
-wrangler d1 execute DB --command \
-  "SELECT id, own_hash, prev_hash FROM audit_log ORDER BY id DESC LIMIT 5;"
-
-# Confirm triggers exist
-wrangler d1 execute DB --command \
-  "SELECT name, sql FROM sqlite_master WHERE type='trigger' AND tbl_name='audit_log';"
-
-# List archived objects in R2
-wrangler r2 object list AUDIT_BUCKET --prefix audit-logs/
-```
-
----
+- `blockConcurrencyWhile` has a 30-second timeout and resets the object if its callback throws. The example catches errors inside the callback and rethrows after the block so validation failures do not reset the object; a genuine storage failure propagates to the caller, which must retry safely.
+- D1 may commit a write even if the caller times out waiting for the response. Use an idempotency key or unique event ID if retrying an insert; `audit_events.event_id` is unique and repeated inserts fail rather than duplicating a row.
+- `RETURNING seq` on an `INTEGER PRIMARY KEY AUTOINCREMENT` table gives the durable row order without a separate sequence table. Do not rely on timestamps for chain order; clocks can be adjusted and requests can be delayed.
+- R2 object keys are limited to 1,024 bytes and object metadata to 8,192 bytes. R2 allows one concurrent write per second to the same key; deterministic archive keys must be written by one serialized job.
+- Bucket lock rules can be removed and a bucket cannot be emptied while any lock rule exists. Lifecycle expiration still runs after a bucket lock expires; review both rules against the documented retention schedule.
+- A chain verified only up to a point does not prove that later rows were not deleted. Compare the maximum sequence with the latest anchor and alert when unanchored rows grow or an anchor is overdue.
 
 ## Related
 
-- `soc2-cc7-system-operations.md` — Broader CC7 monitoring controls
-- `soc2-evidence-collection-automation.md` — Automated evidence gathering
-- `audit-log-mandatory.md` — General audit logging policy
-- `iso-27001-continuous-monitoring-automation-workers-d1.md` — ISO 27001 continuous monitoring
-
----
+- [SOC 2 CC7 system operations](soc2-cc7-system-operations.md)
+- [SOC 2 evidence collection automation](soc2-evidence-collection-automation.md)
+- [Audit log mandatory](audit-log-mandatory.md)
+- [ISO 27001 continuous monitoring automation with Workers and D1](iso-27001-continuous-monitoring-automation-workers-d1.md)
+- [Immutable audit log storage in R2 with Workers](workers-audit-log-immutable-r2.md)
+- [Access control audit logging in Workers](workers-access-control-audit.md)
+- [HIPAA immutable access log with D1 and Workers](hipaa-immutable-access-log-d1-workers.md)
 
 ## Sources
 
-- AICPA Trust Services Criteria 2022: https://www.aicpa.org/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022
-- CC7.2 Monitoring of System Operations: AICPA TSC §CC7.2
-- R2 Object Lock (WORM): https://developers.cloudflare.com/r2/buckets/bucket-locks/
-- Cloudflare D1 SQL support: https://developers.cloudflare.com/d1/sql-api/
+- AICPA 2017 Trust Services Criteria (with revised points of focus 2022): https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022
+- AICPA Trust Services Criteria resource page: https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022
+- Cloudflare R2 bucket locks: https://developers.cloudflare.com/r2/buckets/bucket-locks/
+- Cloudflare R2 object lifecycles: https://developers.cloudflare.com/r2/buckets/object-lifecycles/
+- Cloudflare R2 platform limits: https://developers.cloudflare.com/r2/platform/limits/
+- Cloudflare D1 platform limits: https://developers.cloudflare.com/d1/platform/limits/
+- Cloudflare D1 SQL statements: https://developers.cloudflare.com/d1/sql-api/sql-statements/
+- Cloudflare D1 Workers binding API: https://developers.cloudflare.com/d1/worker-api/d1-database/
+- Cloudflare Durable Objects state API: https://developers.cloudflare.com/durable-objects/api/state/
+- Cloudflare Workers limits: https://developers.cloudflare.com/workers/platform/limits/
+- Cloudflare Queues delivery guarantees: https://developers.cloudflare.com/queues/reference/delivery-guarantees/
+- eCFR 45 CFR Part 164: https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164
